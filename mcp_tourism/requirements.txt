@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+pydantic
+neo4j
+requests
+pandas
+tqdm
+python-dotenv
+numpy
+SQLAlchemy==2.0.36
+PyYAML
+memorisdk
+passlib[bcrypt]
+bcrypt==4.0.1
+email-validator
+python-multipart
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1+cpu
+sentence-transformers==2.7.0
+transformers
+faiss-cpu

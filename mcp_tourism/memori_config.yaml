@@ -1,0 +1,5 @@
+memori:
+  namespace: tourism_vn
+  database_connect: sqlite:///data/memori.db
+  conscious_ingest: true
+  auto_ingest: false

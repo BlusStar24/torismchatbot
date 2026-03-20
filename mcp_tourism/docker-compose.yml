@@ -1,0 +1,101 @@
+version: "3.9"
+
+services:
+  # MCP Cypher — NLP → Cypher
+  mcp_cypher:
+    build:
+      context: ./mcp-neo4j/servers/mcp-neo4j-cypher
+      dockerfile: Dockerfile
+    container_name: mcp_cypher
+    environment:
+      - NEO4J_URI=neo4j+s://6fafdf0c.databases.neo4j.io
+      - NEO4J_USERNAME=neo4j
+      - NEO4J_PASSWORD=nK65ad5YFHOa4VINXGa372Mjc504r32yQOA4KZld15I
+      - NEO4J_DATABASE=neo4j
+      - NEO4J_TRANSPORT=http
+      - NEO4J_MCP_SERVER_HOST=0.0.0.0
+      - NEO4J_MCP_SERVER_PORT=8000
+      - NEO4J_MCP_SERVER_PATH=/mcp/
+      - NEO4J_MCP_SERVER_ALLOW_ORIGINS=*
+      - NEO4J_MCP_SERVER_ALLOWED_HOSTS=mcp_tourism,mcp_cypher,localhost,127.0.0.1
+      - FAST_MCP_STATELESS_HTTP=true
+      - LLAMA4_ASK_URL=${LLAMA4_ASK_URL:-}
+    ports:
+      - "8020:8000"
+    volumes:
+      - ./data:/app/data
+      - ./mcp-neo4j/servers/mcp-neo4j-cypher/src:/app/src
+
+  # MCP Data Modeling — quét schema Aura
+  mcp_data_modeling:
+    build:
+      context: ./mcp-neo4j/servers/mcp-neo4j-data-modeling
+      dockerfile: Dockerfile
+    container_name: mcp_data_modeling
+    environment:
+      - NEO4J_URI=neo4j+s://6fafdf0c.databases.neo4j.io
+      - NEO4J_USERNAME=neo4j
+      - NEO4J_PASSWORD=nK65ad5YFHOa4VINXGa372Mjc504r32yQOA4KZld15I
+      - NEO4J_DATABASE=neo4j
+      - NEO4J_TRANSPORT=http
+      - NEO4J_MCP_SERVER_ALLOW_ORIGINS=*
+      - NEO4J_MCP_SERVER_ALLOWED_HOSTS=mcp_tourism,mcp_data_modeling,localhost,127.0.0.1
+    ports:
+      - "8010:8000"
+    volumes:
+      - ./data:/app/data
+      - ./mcp-neo4j/servers/mcp-neo4j-data-modeling/src:/app/src
+
+  mcp_agot:
+    build:
+      context: ./Adaptive-Graph-of-Thoughts-MCP-server
+      dockerfile: Dockerfile
+    container_name: mcp_agot
+    environment:
+      - NEO4J_URI=neo4j+s://6fafdf0c.databases.neo4j.io
+      - NEO4J_USERNAME=neo4j
+      - NEO4J_PASSWORD=nK65ad5YFHOa4VINXGa372Mjc504r32yQOA4KZld15I
+      - NEO4J_DATABASE=neo4j
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - LLAMA4_ASK_URL=${LLAMA4_ASK_URL:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-none}
+      - LOG_LEVEL=INFO
+    ports:
+      - "8040:8000"
+    volumes:
+      - ./Adaptive-Graph-of-Thoughts-MCP-server/config:/app/config
+
+    # Cách hoạt động với docker-compose thường
+    mem_limit: 8g
+    mem_reservation: 6g
+
+  # 🌐 App chính
+  mcp_tourism:
+    build: .
+    container_name: mcp_tourism
+    depends_on:
+      - mcp_cypher
+      - mcp_data_modeling
+    environment:
+      - DATABASE_URL=sqlite:///data/memori.db
+      - LLAMA4_ASK_URL=${LLAMA4_ASK_URL:-}
+      - LLAMA4_EMBED_URL=${LLAMA4_EMBED_URL:-}
+      - CF_ACCOUNT_ID=${CF_ACCOUNT_ID}
+      - MCP_CYPHER_URL=http://mcp_cypher:8000/mcp/
+      - MCP_MODELING_URL=http://mcp_data_modeling:8000/mcp/
+      - MCP_AGOT_URL=http://mcp_agot:8000/mcp/
+      - MEMORI_DB=sqlite:////app/memori/memori.db
+      - CLOUDINARY_CLOUD_NAME=dbwdohabb
+      - CLOUDINARY_API_KEY=148323513295899
+      - CLOUDINARY_API_SECRET=B8o-DFsn-S6m8gDIXGKKKbOJ03g
+    volumes:
+      - ./data:/app/data
+      - .:/app
+      - ./memori:/app/memori
+
+    ports:
+      - "8000:8000"
+
+volumes:
+  neo4j_data:

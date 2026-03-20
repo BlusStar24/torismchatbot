@@ -1,0 +1,32 @@
+# VCS
+.git
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node / tooling artifacts
+node_modules/
+.cache/
+dist/
+build/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local env / secrets
+.env
+.env.*
+
+# Additional projects not needed for the API build
+Adaptive-Graph-of-Thoughts-MCP-server/
+frontend/
+mcp-neo4j/

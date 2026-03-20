@@ -1,0 +1,882 @@
+﻿hotel_id;name;address;latitude;longitude;province_id;destination_id
+1;Khách Sạn Đức Thái;Hà Nội;21.0340035;105.8471444;1;1
+2;Khách Sạn Prince;Hà Nội;21.0273109;105.8435309;1;1
+3;Somerset Grand Hanoi;49, Phố Hai Bà Trưng, Hoàn Kiếm, Hà Nội, Hà Nội;21.0258326;105.8463672;1;1
+4;Thành Công;Hà Nội;21.0137437;105.8132213;1;1
+5;Khách Sạn Đông Á;Hà Nội;21.0353948;105.8533211;1;1
+6;Thu Giang Guest House;Hà Nội;21.0316783;105.8479749;1;1
+7;Real Darling Cafe Guesthouse;Hà Nội;21.0326388;105.8495639;1;1
+8;Khách Sạn Classic 2;49, Lương Ngọc Quyến, Hà Nội;21.0346495;105.8517404;1;1
+9;Khách Sạn Indochina Queen;Hà Nội;21.0354757;105.8527489;1;1
+10;Khách Sạn Hanoi Backpackers;Hà Nội;21.0293871;105.8480711;1;1
+11;Khách Sạn Hanoi Phoenix II;Hà Nội;21.0354506;105.8525879;1;1
+12;Phu Hoa;16, Lương Văn Can, Hà Nội, 100000;21.0334478;105.8500291;1;1
+13;Khách Sạn Little Hanoi Diamond;11, Bát Đàn, Hà Nội;21.033677;105.8476149;1;1
+14;Khách Sạn Little Hanoi;Hà Nội;21.0349399;105.8469714;1;1
+15;Prince Hotel;Hà Nội;21.0347507;105.8516905;1;1
+16;Khách Sạn Classic;41, Hàng Bè, Hà Nội;21.032831;105.8539652;1;1
+17;Prince 57 Hotel;Hà Nội;21.0326352;105.8539615;1;1
+18;Khách Sạn Hanoi Youth;Hà Nội;21.0331149;105.8504878;1;1
+19;Tien Thuy Hotel;Hà Nội;21.0321235;105.8549831;1;1
+20;Khách Sạn Hanoi Gecko 2;Hà Nội;21.0334005;105.85244;1;1
+21;Khách Sạn Golden Lotus;Hà Nội;21.0308292;105.8493639;1;1
+22;Zephyr Hotel;Hà Nội;21.0256167;105.8514292;1;1
+23;Khách Sạn Bạch Tùng Điệp;Hà Nội;21.0329471;105.847996;1;1
+24;Khách Sạn Camellia;Hà Nội;21.033588;105.852824;1;1
+25;Khách Sạn Hanoi Gecko III;Bát Đàn, Hà Nội;21.0336704;105.8473559;1;1
+26;The Drift Backpackers Hostel;Hà Nội;21.0191472;105.8484037;1;1
+27;Khách Sạn Maison D'Hanoi;Hà Nội;21.0311045;105.8494873;1;1
+28;Rising Dragon;Hà Nội;21.0324116;105.8539573;1;1
+29;Khách Sạn Hanoi Elegance 2;Hà Nội;21.0346906;105.8535697;1;1
+30;Sunshine Palace;Hà Nội;21.0350341;105.8533618;1;1
+31;Thang Long Opera Hotel;Hà Nội;21.0282015;105.8574589;1;1
+32;Khách Sạn Joseph's;Hà Nội;21.0282816;105.8483502;1;1
+33;Khách Sạn Boutique;Hà Nội;21.0379401;105.8518102;1;1
+34;Khách Sạn Blue Star;Bát Đàn, Hà Nội;21.0336734;105.8474742;1;1
+35;Khách Sạn Hanoi Cozy 2;Hà Nội;21.0327548;105.8537342;1;1
+36;Sheraton Hanoi;Hà Nội;21.0597444;105.8320123;1;1
+37;Khách Sạn Thaison I;7-9, Phố Hàng Vôi, Hà Nội;21.0305739;105.8564189;1;1
+38;Khách Sạn Hà Nội Emerald;109, Mã Mây, Hà Nội;21.0339948;105.8535544;1;1
+39;Sunshine 2;Hà Nội;21.0343564;105.8533288;1;1
+40;Khách Sạn Especen;22, Phố Hàng Bè, Hà Nội;21.0333592;105.8537508;1;1
+41;Khách Sạn Bamboo;32, Phố Hàng Bè, Hà Nội;21.0331185;105.8537687;1;1
+42;Khách Sạn Golden Wings;106, Mã Mây, Hà Nội;21.0340122;105.8532958;1;1
+43;Khách Sạn Friendly;68, Mã Mây, Hà Nội;21.0347247;105.8533643;1;1
+44;Khách Sạn Hoà Bình Palace;27, Hàng Bè, Hà Nội;21.0330675;105.8539845;1;1
+45;Khách Sạn Allura;8, Hàng Bạc, Hà Nội;21.0338753;105.8536358;1;1
+46;Khách Sạn Golden Wings II;99, Mã Mây, Hà Nội;21.0341376;105.8535652;1;1
+47;Salute Hotel;7, Phố Hàng Dầu, Hà Nội;21.0319667;105.8540409;1;1
+48;Phú Long Hotel;12, Phố Cầu Gỗ, Hà Nội;21.0323049;105.8534066;1;1
+49;Khách Sạn Hanoi A1;Hà Nội;21.0320927;105.8536784;1;1
+50;Khách Sạn Indochina;Hà Nội;21.0315137;105.8547329;1;1
+51;Khách Sạn Asia Palace;Phố Hàng Tre, Hà Nội;21.0317015;105.8556478;1;1
+52;Khách Sạn Gia Bảo Grand;38, Phố Lò Sũ, Hà Nội;21.0314953;105.8549091;1;1
+53;Khách Sạn Hanoi Elegance;Hà Nội;21.0314996;105.854844;1;1
+54;Khách Sạn Hanoi Happy;Lò Sũ, Hà Nội;21.0314439;105.8552823;1;1
+55;Khách Sạn Boss;20, Lò Sũ, Hà Nội;21.0314436;105.8552453;1;1
+56;Khách Sạn Astoria;Hà Nội;21.0292242;105.8454081;1;1
+57;Trang An;Hà Nội;21.0321562;105.85026;1;1
+58;Khách Sạn Nam Hải;55, Đường Thành, Hà Nội;21.0312401;105.8472175;1;1
+59;PAN;Hà Nội;21.0286011;105.8437682;1;1
+60;Khách Sạn Hanoi Stars;Hà Nội;21.0337024;105.8542552;1;1
+61;Khách Sạn Bảo Anh;29, Phố Phủ Doãn, Hà Nội;21.0294692;105.8479138;1;1
+62;Rose Hotel;59, Đường Thành, Hà Nội;21.0311286;105.8472821;1;1
+63;Trung Nam Hải;27, Phố Phủ Doãn, Hà Nội;21.029546;105.8479124;1;1
+64;Nhà Khách Hanoi Brother Inn;21, Bát Đàn, Hoàn Kiếm, Hà Nội;21.0336722;105.8474267;1;1
+65;Khách Sạn Hanoi Backpackers Palace;21a, Bát Đàn, Hà Nội;21.0336742;105.8475063;1;1
+66;Rainbow Homestay;18b, Phố Tông Đản;21.0268165;105.8575022;1;1
+67;Khách Sạn Hanoi Spark;16, Phố Hàng Thùng, Hà Nội;21.0323652;105.8547395;1;1
+68;Khách Sạn Cozy;58, Hàng Bè, Hà Nội;21.0324325;105.8537078;1;1
+69;Khách Sạn Hanoi Orchid;49, Hàng Bè, Hà Nội;21.0327409;105.8539635;1;1
+70;Khách Sạn Charming;Hà Nội;21.0319242;105.8479383;1;1
+71;Khách Sạn Hanoi Eclipse;34, Hàng Quạt, Hà Nội;21.0328812;105.8495832;1;1
+72;Vanmieu Hotel;54b, Phố Quốc Tử Giám, Hà Nội;21.0266394;105.8370864;1;1
+73;Khách Sạn Hanoi Deluxe;Hà Nội;21.0346071;105.8472826;1;1
+74;Khách Sạn Heart;Hà Nội;21.0315071;105.8505621;1;1
+75;Khách Sạn Golden Sunrise;Hà Nội;21.0314747;105.850246;1;1
+76;Khách Sạn Morning Star;Hà Nội;21.0317073;105.8507545;1;1
+77;Win Hotel;34, Hàng Hành, Hà Nội;21.0314317;105.8502016;1;1
+78;Royal Hotel;19, Phố Hàng Cháo, Đống Đa, Hà Nội, 100000;21.0295866;105.8349908;1;1
+79;Especen Hotel;28, Thọ Xương, Hoàn Kiếm, Hà Nội, Hà Nội, 110214;21.029055;105.8485059;1;1
+80;Silk Path;195-199, Phố Hàng Bông, Hà Nội;21.0288266;105.844549;1;1
+81;Rising Dragon Villa;43, Phố Bát Sứ, Hà Nội;21.0345522;105.8474998;1;1
+82;Khách Sạn Little Hanoi 2;32, Phố Lê Thái Tổ, Hà Nội;21.0272638;105.850907;1;1
+83;Khách Sạn Golden LakeView;Hà Nội;21.0315942;105.8507125;1;1
+84;Hanoi Blue Sky;Hà Nội;21.0369374;105.8472445;1;1
+85;Khách Sạn Calypso Grand;27, Phố Cửa Đông, Hà Nội;21.0344421;105.8462418;1;1
+86;Khách Sạn La Dolce Vita;Phố Hàng Bồ, Hà Nội;21.0338037;105.8489454;1;1
+87;Khách Sạn Danly;22, Phố Đào Tấn, Hà Nội;21.0326893;105.8088142;1;1
+88;Khách Sạn Mai;Hà Nội;21.0332046;105.846031;1;1
+89;Khách Sạn Green Diamond;96, Hàng Bạc, Hà Nội;21.0340919;105.8515126;1;1
+90;Media Central;108, Phố Hàng Bạc, Hoàn Kiếm, Hà Nội, Hà Nội;21.0341357;105.8513362;1;1
+91;Khách Sạn Asian Ruby;22a, Lương Ngọc Quyến, Hà Nội;21.0346357;105.852058;1;1
+92;Khách Sạn Hanoi Moment;15, Phố Hàng Cân, Hà Nội;21.0346758;105.8497899;1;1
+93;Nhà Hàng Essence;22, Ngô Hai Tuong, Hà Nội;21.0345271;105.852037;1;1
+94;Khách Sạn Indochina Queen II;67, Thuốc Bắc, Hà Nội;21.0346204;105.8481915;1;1
+95;Oscar Hotel;Hàng Thiếc, Hà Nội;21.0333615;105.8479638;1;1
+96;Quoc Hoa Hanoi Hotel;10, Bát Đàn, Hà Nội;21.0338392;105.8476882;1;1
+97;Khách Sạn Golden Sun Palace;33, Hàng Quạt, Hà Nội;21.0326664;105.8496242;1;1
+98;Victory Hotel;3, Hàng Quạt, Hà Nội;21.0329421;105.8502358;1;1
+99;Rainbow Hotel;20, Phố Hàng Cân, Hà Nội;21.0348688;105.8495282;1;1
+100;Khách Sạn A25;38, Hàng Thiếc, Hà Nội;21.0331192;105.8477167;1;1
+101;Khách Sạn Đông Thanh;Hà Nội;21.034422;105.8463831;1;1
+102;Ngog Mai Hotel;Hà Nội;21.0344071;105.8464358;1;1
+103;Khách Sạn First Eden;45B, Phố Hàng Bún, Quận Ba Đình, Hà Nội;21.0417959;105.8451291;1;1
+104;Khách Sạn Green Park;48, Phố Trần Nhân Tông, Hà Nội;21.0171605;105.848638;1;1
+105;Khách Sạn Hanoi Holiday Silver;Hà Nội;21.0295372;105.8488609;1;1
+106;Khách Sạn Hanoi 3B;Hà Nội;21.0342102;105.8535067;1;1
+107;Khách Sạn Friendly Backpacker;Hà Nội;21.0346404;105.8544732;1;1
+108;Khách Sạn Golden Cyclo;25-27, Ngõ Trạm, Hang Bong Street, Hà Nội;21.030567;105.845517;1;1
+109;Khách Sạn Art Trendy;6A, Hàng Bút, Hà Nội, 10000;21.0349537;105.8480111;1;1
+110;Tu Linh Palace Hotel;2B, Hàng Gà, Hà Nội, 10000;21.0364254;105.8470343;1;1
+111;Khách Sạn Cầu Giấy;Hà Nội;21.0325542;105.7992324;1;1
+112;Santa Barbara Hotel;23, Phố Quán Thánh, Hà Nội;21.0411871;105.8444866;1;1
+113;Khách Sạn Hồ Hoàn Kiếm;Hà Nội;21.0305634;105.8495539;1;1
+114;Khách Sạn Moon View;Phố Cửa Bắc, Hà Nội;21.042821;105.8428755;1;1
+115;Khách Sạn Marriotte Ibiz City Hotel;49, Lương Ngọc Quyến, Hà Nội;21.0347635;105.8518089;1;1
+116;Nhà Khách Madam Moon 2;Hà Nội;21.0315703;105.8506713;1;1
+117;Nhà Khách Hanoi Guesthouse;Hà Nội;21.0344162;105.8535098;1;1
+118;Khách Sạn Golden Time 2;Hà Nội;21.0307922;105.8547077;1;1
+119;Khách Sạn Hanoi Golden Moon;65, Phố Nguyễn Hữu Huân, Hoan Kiem, Hà Nội, Vietnam;21.0327085;105.8545846;1;1
+120;Khách Sạn Medallion;Hà Nội;21.0360324;105.8532614;1;1
+121;Lavender Central Hotel;39, Phố Hàng Bạc, Hoàn Kiếm, Hà Nội, 1000;21.0337956;105.8530368;1;1
+122;Oriental Suites Hotel;58, Hàng Đào, Hoàn Kiếm, Hà Nội, 111000;21.0330899;105.8510332;1;1
+123;Khách Sạn Art Boutique;65, Phố Hàng Điếu, Hoan Kiem, Hà Nội;21.0323445;105.8469581;1;1
+124;Hanoi La Palm Premier Hotel & Spa;35, Phố Hàng Quạt, Hà Nội, 11015;21.0325304;105.8493275;1;1
+125;Nhà Khách May De Ville Backpacker;1 Hai Tuong Lane, 22 Ta Hien Str., Hoan Kiem, Hanoi, Hà Nội;21.0342697;105.8520063;1;1
+126;The Palmy Hotel & Spa;04, Bảo Khánh, Hà Nội;21.0305847;105.8501334;1;1
+127;Khách Sạn Aurora;Hà Nội;21.0349803;105.8531725;1;1
+128;Tirant Hotel;Hà Nội;21.0331407;105.8524023;1;1
+129;Khách Sạn Hanoi Holiday Gold;24, Phố Hàng Mành, Hà Nội;21.0317751;105.8482993;1;1
+130;Khách Sạn Box;16, Hàng Buồm, Hà Nội;21.03609;105.8525434;1;1
+131;Nhà Khách Drift Backpackers;45, Phố Bát Sứ, Hà Nội;21.0345089;105.84749;1;1
+132;Khách Sạn Little Hanoi 1;Hà Nội;21.0349064;105.8469543;1;1
+133;Nhà Khách Green Hanoi Backpackers;Hà Nội;21.0294153;105.8489147;1;1
+134;Street Backpackers Hostel;Hà Nội;21.0296822;105.8490443;1;1
+135;Khách Sạn Hanoi Light;11, Nhà Chung Alley, Hanoi, Hà Nội, Hanoi, 100000;21.0284128;105.8500004;1;1
+136;Khách Sạn Rendezvous;37, Hàng Điếu, Hà Nội;21.0331384;105.8470696;1;1
+137;Khách Sạn Camel City;Hà Nội;21.0353948;105.8525004;1;1
+138;Khách Sạn Mercure;Hà Nội;21.0261665;105.8416648;1;1
+139;Khách Sạn Hanoi Rocks;Hà Nội;21.0359034;105.8499502;1;1
+140;Nhà Khách Hanoi Lucky;Hà Nội;21.0352497;105.847496;1;1
+141;Khách Sạn Ga;50, Hang Bac Street, Hà Nội;21.0343472;105.8526691;1;1
+142;Khách Sạn Hanoi Imperial;44, Hàng Hành, Hà Nội;21.0312566;105.849998;1;1
+143;Khách Sạn Blues;Hà Nội;21.0349105;105.8536082;1;1
+144;Khách Sạn Golden Diamond;10, Đường Trần Nhật Duật, Hà Nội;21.0391927;105.8511387;1;1
+145;Khách Sạn Central Backpackers;Hà Nội;21.0304607;105.8488039;1;1
+146;Splendid Star Grand Hotel;14, Thọ Xương, Hà Nội;21.0291318;105.8487007;1;1
+147;Skyline Hotel;16-20, Ngõ Trung Yên, Hà Nội;21.0335223;105.8524153;1;1
+148;Khách Sạn New Amely & Resident;Lô 10C, ngõ 63, Đường Lê Đức Thọ, Nam Từ Liêm, Hanoi, 100000;21.0290827;105.769259;1;1
+149;Symphony Hotel;Hà Nội;21.0322714;105.8487166;1;1
+150;Khách Sạn Hanoi Old Town;Hà Nội;21.036835;105.8497883;1;1
+151;Nhà Khách Hanoi Culture;28, Phố Bát Sứ, Hà Nội;21.034931;105.8474364;1;1
+152;Khách Sạn Hanoi Traveller;11, Phố Hàng Mành, Hà Nội;21.0318635;105.8483885;1;1
+153;Khách Sạn Central Backpackers - Old Town;Hà Nội;21.0376823;105.8520814;1;1
+154;Khách Sạn Hanoi Alibaba;Hà Nội;21.0327185;105.8537322;1;1
+155;Khách Sạn Và Spa Matilda Boutique;73, Mã Mây, Hoan Kiem, Hà Nội;21.0345574;105.8535202;1;1
+156;Nhà Khách Murray's;Hà Nội;21.0451166;105.8159394;1;1
+157;Nhà Khách Jacks;Hà Nội;21.0392752;105.8160157;1;1
+158;Khách Sạn Hanoi Serenity Diamond;1E, Phố Cửa Đông, Hà Nội;21.0344096;105.8467548;1;1
+159;Oasis Hotel;19, Láng Hạ, Hà Nội;21.0210013;105.8183853;1;1
+160;Khách Sạn Luxury;Hà Nội;21.0300134;105.8481407;1;1
+161;Khách Sạn La Siesta;94, Phố Mã Mây, Hà Nội, 11010;21.0342811;105.8533216;1;1
+162;Khách Sạn Hanoi Party Backpacker;6c, Đường Thành, Hà Nội;21.0330335;105.8460897;1;1
+163;Nhà Khách Happy Moon;Hà Nội;21.0382343;105.8470258;1;1
+164;Khách Sạn Somerset Grand Hà Nội;49, Phố Hai Bà Trưng, Hà Nội;21.0262404;105.8458094;1;1
+165;Khách Sạn Mimi;13, Đường Nguyễn Khang, Hà Nội, 84;21.020348;105.8007275;1;1
+166;Riverside;Hà Nội;21.0338284;105.8540754;1;1
+167;Nhà Khách Nexy;12, Phố Tô Tịch, Hà Nội;21.0326122;105.8501435;1;1
+168;Hanoi Backpackers Hostel Downtown;9, Mã Mây, Hà Nội;21.036074;105.8532099;1;1
+169;Vietnam backpackers hostel;48, Ngõ Huyện, Hà Nội;21.0295297;105.8484496;1;1
+170;Khách Sạn Apt Ez;Hà Nội;21.0293318;105.8437457;1;1
+171;Smart Hotel;Hà Nội;21.0325525;105.7898087;1;1
+172;Khách Sạn Hanoi Street;Hà Nội;21.0292917;105.8438984;1;1
+173;Khách Sạn Camellia 4;Hà Nội;21.0347412;105.851258;1;1
+174;Khách Sạn Asia Backpacker;127, Hàng Bạc, Hà Nội;21.0339514;105.8516392;1;1
+175;Khách Sạn Hanoi Friends Inn;46, Phố Hàng Gà, Hà Nội;21.0350153;105.8470454;1;1
+176;Gowhere Hanoi;1B, Phố Quốc Tử Giám, Dong Da, Hà Nội, HN, 100000;21.0259464;105.8379641;1;1
+177;Khách Sạn Toàn Thắng;227, Phan Dang Luu;21.081243;105.905685;1;1
+178;Khách Sạn Hanoi Old Centre;Hàng Hành, Hà Nội;21.0314694;105.850497;1;1
+179;Khách Sạn Hà Nội 123;34, Nam Ngư, Hà Nội;21.0265829;105.8424048;1;1
+180;Khách Sạn B&B;Phố Hàng Thùng, Hà Nội;21.0322584;105.8549018;1;1
+181;Khách Sạn Hanoi Old Quarter Boutique;20, Đào Duy Từ, Hà Nội, 111501;21.0368593;105.8524202;1;1
+182;Khách Sạn Hanoi Charm;1b, Phố Tô Tịch, Hà Nội, 100000;21.032895;105.8501494;1;1
+183;Khách Sạn Madam Moon;Hà Nội;21.031524;105.8505913;1;1
+184;Tomodachi House;5, Phố Tống Duy Tân, Hà Nội;21.0295113;105.8439755;1;1
+185;Khách Sạn Lele & Frog;3D, Phố Tống Duy Tân, Hà Nội;21.0297333;105.844296;1;1
+186;Old Quarter View Hanoi Hostel;3, Ngõ Nội Miếu;21.0346395;105.8509525;1;1
+187;Khách Sạn Luxury Backpacker;56, Ngõ Huyện, Hà Nội;21.0293883;105.8481465;1;1
+188;Nhà Lâm;25, Ngọc Thụy, Hà Nội;21.0612905;105.8638221;1;1
+189;nhà cô Hường;Hà Nội;21.0608539;105.8638136;1;1
+190;nhà Der;Hà Nội;21.0631262;105.878681;1;1
+191;Khách Sạn La Siesta Trendy;12, Phố Nguyễn Quang Bích;21.0322779;105.8457887;1;1
+192;Khách Sạn Golden Snake;45, Ngõ Huyện, Hà Nội;21.0292494;105.8481334;1;1
+193;Khashc Sạn Fantasea;Hà Nội;21.032621;105.8466932;1;1
+194;Khach Sạn Sao Băng;61/2, Ngõ 61 Lạc Trung, Hà Nội;21.0028522;105.8667059;1;1
+195;Pod hotel Hanoi;Hà Nội;21.0371003;105.8511156;1;1
+196;Khách sạn Bình Minh;21, Ngõ 84 Ngọc Khánh, Quận Ba Đình, Hà Nội;21.0260095;105.8160956;1;1
+197;Khách Sạn Green Street;21, Mã Mây, Hà Nội;21.0356102;105.8533151;1;1
+198;Khách Sạn Hanoi Heart;Hà Nội;21.0327685;105.8504022;1;1
+199;Thanh Binh Hotel;81, Hàng Đào, Hà Nội;21.0328004;105.8514379;1;1
+200;Khách Sạn Emerald Waters & Spa;Hà Nội;21.0349625;105.8503869;1;1
+201;Nhà trọ bác Hoà;Yên Xá, Hà Nội;20.9685224;105.7949389;1;1
+202;Nhà carot;16, Đường An Dương Vương, Hà Nội;21.0886548;105.8006979;1;1
+203;Khách Sạn Hoa Trà;Phố Lãn Ông;21.0353254;105.8493216;1;1
+204;Khách Sạn Hanoi Impressive;54-56, Phố Ấu Triệu, Hoàn Kiếm, Hà Nội, Hanoi;21.0285359;105.8482354;1;1
+205;Soft pillow hostel;9, Phố Tống Duy Tân, Hà Nội;21.0292555;105.8437402;1;1
+206;North Hotel №2;5B, Ngõ Tâm Thường, Hà Nội, 100000;21.0315599;105.8478692;1;1
+207;Khách Sạn Hanoi Focus;4, Phố Tô Tịch, Hà Nội, 100000;21.0328135;105.8500162;1;1
+208;Nhà Khách Flipside;23, Bát Đàn, Hoàn Kiếm, Hà Nội;21.0336712;105.8473904;1;1
+209;Nhà 22 an xá;22 /108, An Xá;21.0436577;105.8510948;1;1
+210;Khách Sạn Golden Holiday;43, Hàng Đồng;21.0358209;105.8478557;1;1
+211;Khách Sạn Hanoi Fantasy;78b, Phố Hàng Nón;21.0324764;105.8482285;1;1
+212;Khách Sạn Airbnb;11/33B, Phố Phạm Ngũ Lão;21.022611;105.8594376;1;1
+213;Khách Sạn Morning;Hàng Hành;21.0316062;105.8507332;1;1
+214;Khách Sạn Hanoi Massive;38, Ngõ Huyện, 844;21.0295534;105.848525;1;1
+215;Hanoi Panda Hotel;9a, Hàng Mắm;21.0337894;105.854991;1;1
+216;Nhà Phú Ngọc;22 Tân Hồng - tổ 85 - KT - HN;20.9926319;105.8257517;1;1
+217;Khách Sạn Ats;33b, Phạm Ngũ Lão;21.0200525;105.8601709;1;1
+218;Maya Boutique Hotel;18, Đào Duy Từ, 111501;21.0369127;105.852404;1;1
+219;Paradise Boutique Hotel;62, Hàng Bạc, Hà Nội;21.0339811;105.8524431;1;1
+220;Serene Boutique;18a, Phố Bát Sứ;21.0351499;105.8474121;1;1
+221;trung văn;62, Trung Văn;20.9910797;105.7926402;1;1
+222;Pillow Backpacker Hostel;11, Hai Tuong;21.0343615;105.8521987;1;1
+223;Khách Sạn Hanoi Bella Rosa;21, Phố Cầu Gỗ, Hà Nội;21.0321562;105.8533235;1;1
+224;Nhà Khách Hanoi Lucky 2;91, Hàng Mã;21.0365271;105.8468653;1;1
+225;Khác Sạn Cocoon Inn;116-118, Hàng Buồm, Hoàn Kiếm, Hà Nội;21.0355063;105.8503886;1;1
+226;Nhà Khách Dreamcatcher;21b, Ha Hoi, Hoan Kiem;21.0212785;105.8474164;1;1
+227;Khách Sạn Golden Charm;24, Hang Quat;21.032931;105.8497236;1;1
+228;Khách Sạn Bodega;133, Phố Hàng Bông;21.0294113;105.8457184;1;1
+229;Nhà ở;Trần Đăng Ninh;21.0380116;105.7937978;1;1
+230;Khách Sạn Helios Legend;2D, Đường Thành;21.0333758;105.8459461;1;1
+231;Khách Sạn Hanoi Golden;51, Nguyễn Siêu;21.0363074;105.8509473;1;1
+232;Khách Sạn Hanoi La Storia;45, Hàng Đồng;21.0357127;105.847721;1;1
+233;Khách Sạn Douceur de l'aube;25, Phố Yên Ninh;21.0431653;105.8441778;1;1
+234;Signature Inn;31-33, Hàng Đồng;21.0359663;105.8477799;1;1
+235;Khách Sạn Inearth;36D, Phố Dịch Vọng Hậu, Cầu Giấy, Hà Nội, Hà Nội, 10000;21.0325773;105.7873161;1;1
+236;Khách Sạn La Belle Vie;Phố Nguyễn Trường Tộ;21.0429057;105.8439397;1;1
+237;Khách Sạn Blue 29;3/325, Phố Giảng Võ, Đống Đa, Hà Nội, Hanoi, 100000;21.0237006;105.8205593;1;1
+238;Nhà khách VNUA;NA, Đường T, Gia Lâm, Hà Nội, Hà Nội;21.0069962;105.9334536;1;1
+239;Khách Sạn Quê Hương;Lô B6, B6, Hoàng Mai, Hà Nội;20.973466;105.8364802;1;1
+240;Khách Sạn Hanoi Emotion;26, Ngõ Hàng Bột, Đống Đa, Hà Nội, 100000;21.0292439;105.8343303;1;1
+241;Khách Sạn Hanoi Passion Suite;72, Đường Trần Nhật Duật;21.0378996;105.8523642;1;1
+242;Khách Sạn TravelBox;61A, Lương Ngọc Quyến, 10000;21.0346972;105.8513194;1;1
+243;Khách Sạn Antique Angel;40, Hàng Đồng;21.0357504;105.8475761;1;1
+244;Nhà Khách Dream Backpacker;Phố Hàng Vải;21.0353698;105.8478291;1;1
+245;The First Pub & Hostel;1B, Phố Chân Cầm;21.0304001;105.848699;1;1
+246;Little Charm;44, Phố Hàng Bồ, Hoàn Kiếm, Hà Nội, 100000;21.0340172;105.8493961;1;1
+247;Khách Sạn Centre Point Hà Nội;25, Hàng Hành;21.0314469;105.850458;1;1
+248;The Artisan Lakeview Hotel;23B, Hàng Hành;21.0314959;105.8505427;1;1
+249;Khách Sạn Hanoi Stella;36, Phố Hàng Tre;21.0320281;105.8555718;1;1
+250;Khách Sạn Backpackers Downtown;9, Mã Mây, Hà Nội;21.036097;105.8532381;1;1
+251;Khách Sạn & Căn Hộ Lyn Luxury;39, Phố Quảng Khánh;21.0607878;105.8193781;1;1
+252;Khách Sạn Babylon Garden Inn;Hàng Chiếu;21.03708;105.8509872;1;1
+253;Khách Sạn Hanoi Friendly House;95B/95, Võ Chí Công, 100000;21.0686025;105.8077767;1;1
+254;QUTANG HANOI DREAM HOMESTAY;40, Phố Lý Nam Đế;21.0313498;105.843954;1;1
+255;Hanoi Hotel Royal;26, Phat Loc, Hà Nội;21.0347188;105.8539766;1;1
+256;Nhà Khách H&H;38, Hàng Rươi;21.036765;105.8478292;1;1
+257;Khách Sạn D'annam;28, Lương Văn Can;21.0332291;105.8502009;1;1
+258;Tony house hostel;209, Vệ Hồ, 100000;21.0672179;105.8115302;1;1
+259;Khách Sạn Hanoi Buddy Inn;68, Phố Hàng Bồ, 10000;21.0339204;105.8486352;1;1
+260;May Flower;11, Hàng Rươi, Hoàn Kiếm, Hà Nội, Ha Noi;21.0370283;105.848014;1;1
+261;ハッピーハウス;70, Hàng Bạc;21.0340127;105.8521938;1;1
+262;Joye Hotel;47, Lương Ngọc Quyến;21.0347504;105.8518391;1;1
+263;Shendo’s Penthouse;12, Ngõ Thanh Miến;21.0293399;105.8378576;1;1
+264;Hanoi Little Town;77, Hàng Lược;21.0370945;105.8485393;1;1
+265;Phòng khép kín;943, Trần Khánh Dư, 110070;21.022849;105.8613124;1;1
+266;Khách Sạn Backy;3, Phố Hàng Tre;21.0336279;105.8550515;1;1
+267;Khách Sạn Mỹ Vân;7, Phố Lê Văn Hưu, 100000;21.0179262;105.8544434;1;1
+268;Khách Sạn Hằng My;41, Hang Quat;21.032496;105.8492523;1;1
+269;Khách Sạn Kalon;49, Thọ Lão;21.0115753;105.8588794;1;1
+270;Khách Sạn Conifer Grand;42, Thọ Xương, Hà Nội;21.0289149;105.8482786;1;1
+271;OYO 210 Saki Hotel;28 Pho Dich Vong Hau;21.0329883;105.7875764;1;1
+272;Khách Sạn Dragon;Ngõ 60 Đường Khuê;21.035148;105.7714799;1;1
+273;Khách Sạn Hoàng Anh;Ngõ 28 Đường Khuê;21.0357833;105.7716425;1;1
+274;Khách Sạn Adamas Hanoi;55, Phố Nguyễn Trường Tộ;21.0421795;105.8455937;1;1
+275;Khách Sạn Hải Nam;9, Phố Nguyễn Trường Tộ;21.0419654;105.8468758;1;1
+276;Thang Long Espana Hotel;Phố Nguyễn Trường Tộ;21.0422934;105.8451417;1;1
+277;SkyLark Hotel;15, Phố Phan Đình Phùng, Quận Ba Đình, Hà Nội;21.0399953;105.8452644;1;1
+278;Nhà Khách Happy Feet;8, Ngõ Đào Duy Từ;21.0353391;105.8523831;1;1
+279;Sunway Hanoi;19, Phạm Đình Hổ, Hai Bà Trưng, Hà Nội, Hà Nội, 100000;21.0162522;105.8571655;1;1
+280;Khách Sạn Âu Cơ Art Classic;52-54, Ngõ Huyện, Hoàn Kiếm, Hà Nội, Hà Nội;21.0295393;105.8481716;1;1
+281;Khách Sạn La Maison D'orient;26, Ngõ Huyện;21.0298354;105.8485193;1;1
+282;Song S;Ngõ 67 B Lý Nam Đế, 100000;21.034145;105.8451236;1;1
+283;Nhà nghỉ Huyền Trang;Ngõ 35, Phố Trần Thái Tông;21.0348971;105.7895133;1;1
+284;Khách Sạn Buffalo;44;21.0347401;105.851285;1;1
+285;The Q Boutique;22, Phố Nguyễn Hữu Huân, Hà Nội;21.0346916;105.8542148;1;1
+286;RedDoorz @ Tong Duy Tan;9, Phố Tống Duy Tân;21.0292875;105.8436695;1;1
+287;nhom6,T01-20, nhà trọ;64, Cầu Vồng, Bắc Từ Liêm, Phường Đức Thắng, Hà Nội, 100000;21.0765259;105.7725839;1;1
+288;nhom6,T01-18, nhà trọ;54;21.0770022;105.7733783;1;1
+289;Khách Sạn Hana;148, Phố Phan Kế Bính, Ba Đình, Hà Nội, Hà Nội;21.036281;105.8082493;1;1
+290;Khách Sạn Hoa Dương;1;21.0338425;105.8552115;1;1
+291;Khu tập thể 23B Hàng Tre;23B, Phố Hàng Tre, 100000;21.0321451;105.8556616;1;1
+292;Le Jardin Hotel & Spa;46A Nguyễn Trường Tộ, Quận Ba Đình;21.0430496;105.8438519;1;1
+293;The Nest Homestay;Số 18A, ngách 62, ngõ 29 Khương Hạ, Đống Đa;20.9896807;105.8147173;1;1
+294;Somerset Hoa Binh Hanoi;106, Đường Hoàng Quốc Việt, Cầu Giấy, Hà Nội;21.0465195;105.7950819;1;1
+295;Hai Bay;27, Phố Hàng Bông;21.0308515;105.8485437;1;1
+296;Mina Hotel & Spa;40, Phố Hàng Buồm;21.0361526;105.8517615;1;1
+297;Grand Plaza Hanoi Hotel;117, Đường Trần Duy Hưng, Cầu Giấy, Hà Nội, Hà Nội;21.0074185;105.7968704;1;1
+298;Hotel Hoàng Thắng;11, Ngách 467/139/34 Lĩnh Nam;20.985829;105.884038;1;1
+299;Hanoi Aria Central Hotel & Spa;45, Đường Lê Duẩn, Hoàn Kiếm, Hà Nội, Hà Nội;21.0268455;105.8416146;1;1
+300;Feliz hostel;50, Phố Hàng Bạc;21.0338255;105.8527109;1;1
+301;Top Floor Hostel;Apt 503, 59 Trang Thi Cau Thang #3, Tang 5, 503 Stairwell #3, 5th Floor, Hanoi City, Hà Nội 111000, Vietnam;21.0277295;105.8451111;1;1
+302;Nhà Phố Hà Nội 437 Hồng Hà Sinsoledad;437, Đường Hồng Hà, Quận Hoàn Kiếm, Hà Nội, Hà Nội, 10000;21.03648;105.8542595;1;1
+303;Drift Backpackers Hostel;38, Phố Ấu Triệu;21.028807;105.8485993;1;1
+304;Madelise Palace Hotel;116-118;21.035517;105.850451;1;1
+305;Mia’s Hoàn Kiêm;1A, Nguyễn Văn Tố;21.0316787;105.8459293;1;1
+306;Holiday Suites Hotel&Spa;5 P. Nguyễn Siêu, Hàng Buồm, Hoàn Kiếm, Hà Nội, Vietnam, Nguyễn Siêu, Hoàn Kiếm, Hà Nội, Hà Nội, 10000;21.0367433;105.8523734;1;1
+307;L7 Hotels by Lotte West Lake Hanoi;Ngõ 683 Lạc Long Quân, Tây Hồ, Hà Nội, Hà Nội;21.0748062;105.8123756;1;1
+308;Hanoi Central Star;71, Phố Hàng Lược, Hanoi;21.0371777;105.8484718;1;1
+309;Golden Silk Hotel;Phố Hàng Gai;21.0314609;105.8493899;1;1
+310;Nhà nghỉ Minh Vũ;64, Ngõ 61 Phạm Tuấn Tài, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0453466;105.7845821;1;1
+311;Nhà nghỉ Thủy Tiên;1, Phố Đặng Thùy Trâm, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0457341;105.7844441;1;1
+312;Nhà nghỉ Sao Mai;19, Đường Đặng Thùy Trâm, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0450362;105.7846101;1;1
+313;Nhà nghỉ Hạ Vy 2;6, Ngách 61/21 Phạm Tuấn Tài, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0447268;105.785526;1;1
+314;Nhà nghỉ Nhuệ Giang;10, Ngõ 39 Phạm Tuấn Tài, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0446009;105.7857891;1;1
+315;Nhà nghỉ Đại Dương;1, Ngõ 39 Phạm Tuấn Tài, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0444944;105.7861678;1;1
+316;Nhà nghỉ Đình Phùng;10, Ngõ 33 Phạm Tuấn Tài, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0443369;105.7859323;1;1
+317;Nhà nghỉ Hải Yến;6, Ngõ 26 Đặng Thùy Trâm, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0443874;105.7846306;1;1
+318;Nhà nghỉ Hoa Hồng;21, Ngõ 6 Trần Quốc Hoàn, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0424022;105.7872974;1;1
+319;NNT Hotel;43, Ngõ 6 Trần Quốc Hoàn, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0422792;105.7869705;1;1
+320;Hotel An Hưng;2, Ngõ 33 Phạm Tuấn Tài, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0441975;105.7861397;1;1
+321;Nhà nghỉ Sơn Thuỷ;6, Ngõ 33 Phạm Tuấn Tài, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0441967;105.7860589;1;1
+322;HANA Stay;Ngõ 6 Trần Quốc Hoàn, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0427389;105.7870023;1;1
+323;Nhà nghỉ Minh Hà;6, Ngõ 62 Đặng Thuỳ Trâm, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0434583;105.7860567;1;1
+324;Nhà nghỉ Quang Vinh;10, Ngõ 62 Đặng Thuỳ Trâm, Quận Cầu Giấy, Hà Nội, Hà Nội;21.0434049;105.7860048;1;1
+325;Nhà nghỉ Hạ Vy;5, Ngõ 9 Đặng Thùy Trâm, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0455221;105.7846706;1;1
+326;Minh Long Hotel;9, Ngõ 53 Phạm Tuấn Tài, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0449513;105.7860471;1;1
+327;Nhà nghỉ Hoa Quỳnh;1, Ngách 421/2 Hoàng Quốc Việt, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0456828;105.7858379;1;1
+328;Mai Villa;1, Ngõ 12 Phạm Tuấn Tài, Quận Cầu Giấy, Hà Nội, Hà Nội;21.042411;105.7865747;1;1
+329;Nhà nghỉ Mai Xuân;1, Ngách 2/21 Đặng Thùy Trâm, Quận Bắc Từ Liêm, Hà Nội, Hà Nội;21.0450759;105.7835132;1;1
+330;Au Coeur d'Hanoi Hotel;Phố Hàng Bè;21.032385;105.8537954;1;1
+331;Ngọc Linh Hotel;140, Phố Triệu Việt Vương, Hai Bà Trưng, Hà Nội, Hà Nội;21.0141617;105.8503075;1;1
+332;ZEDD HOTEL HA NOI;26/1, ngõ 44 Đỗ quang, Cầu Giấy, Hà Nội, Hà Nội, 10000;21.0104971;105.7976913;1;1
+333;NT Elysian Hotel;13, Phố Hàng Chiếu;21.0371792;105.8518554;1;1
+334;The Comb Hostel;35;21.0380037;105.8478459;1;1
+335;Kingdom Hotel;4;21.0350202;105.853015;1;1
+336;Khach San;23-25;21.0364933;105.8516265;1;1
+337;Classy Boutique Hotel;21;21.0360741;105.8487942;1;1
+338;Amira Hotel Hanoi;1;21.0363065;105.8507373;1;1
+339;Carillon Boutique Hotel;35;21.0359308;105.8477681;1;1
+340;Vacanza Premier Hotel;1;21.0353571;105.8481543;1;1
+341;Sol Flora;24;21.0354901;105.8479426;1;1
+342;Golden Sail Hotel;55, Phố Hàng Buồm;21.0357668;105.8515879;1;1
+343;Classy Holiday Hotel;49;21.0352693;105.8488745;1;1
+344;Khách sạn An;10, Phố Hàng Giấy, Quận Hoàn Kiếm, Hà Nội, Hà Nội;21.0396246;105.8477139;1;1
+345;Hà Nội Posh Boutique;4A, Phố Hàng Giấy, Quận Hoàn Kiếm, Hà Nội, Hà Nội;21.0398034;105.8477526;1;1
+346;Royal Palace Hotel;95, Phố Hàng Bông;21.0299524;105.8466987;1;1
+347;Amara;18, Phố Hàng Quạt;21.0329655;105.8498347;1;1
+348;Scent Premium;31, Hàng Hành;21.0313517;105.8503184;1;1
+349;Golden Sail Hotel & Spa;55, Phố Hàng Buồm;21.0357637;105.8515223;1;1
+350;Minasi premium Hotel;57, Phố Nguyễn Trường Tộ;21.0421882;105.8455611;1;1
+351;Lakeside House 2;P. Đội Cấn, 10000;21.0358146;105.8278108;1;1
+352;A25 Hotel - 23 Quan Thanh;23, Phố Quán Thánh;21.0412233;105.8444571;1;1
+353;Amazing stay- homestay, city view, near center Hanoi, NK Cau Giay;91b Nguyễn Khang, Cau Giay, Ханой, Вьетнам;21.0190151;105.8012974;1;1
+354;InterContinental Hanoi Landmark72;E6, Đường Phạm Hùng, Khu đô thị mới Cầu Giấy, Cầu Giấy, Hà Nội, Hà Nội;21.0169899;105.7836904;1;1
+355;NB Hostel;17B, Ngõ 9 Phố Đặng Thai Mai, Tây Hồ, Hà Nội;21.0629582;105.827684;1;1
+356;Euphoria Hotel / Label6 Studio;15F, Ngõ 9 Phố Đặng Thai Mai, Tây Hồ, Hà Nội;21.0631866;105.827599;1;1
+357;Fraser Suites;51, Đ. Xuân Diệu, Tây Hồ, Hà Nội;21.0641144;105.8277191;1;1
+358;22Land Residence Hotel 2;2, Phố Nguyễn Đình Hoàn, 10000;21.0458397;105.8049916;1;1
+359;22Housing Moon Westlake Residence;185a, Phố Trích Sài;21.0527053;105.8124844;1;1
+360;DE LA SOIE Hotel & Travel;111, Phố Hàng Đào, 100000;21.0323531;105.8514105;1;1
+361;My House Hotel;350, Đường Trần Khát Chân;21.0094118;105.858114;1;1
+362;Atlantis Motel & Apartment;123, Nguyễn Thái Học;21.0300999;105.836998;1;1
+363;Singita Classy Boutique Hotel & Travel;Phố Đường Thành;21.0326087;105.8463273;1;1
+364;Hanoi EcoStay 2;8A/50, Ngõ Đào Duy Từ;21.035347;105.852547;1;1
+365;Hong Ngoc Dynastie Hotel & Spa;30-34, Phố Hàng Mành;21.0315321;105.8483464;1;1
+366;Chung cư mini;64, Ngách 66/18 Phố Dịch Vọng Hậu;21.0330947;105.7840536;1;1
+367;AMI Old Quarter hotel;55, Phố Hàng Quạt;21.0324091;105.8487216;1;1
+368;Nesta - The Grand Haonam;83, Phố Hào Nam;21.0239821;105.8262223;1;1
+369;Rebel Rooster Hostel Hanoi;3C, Phố Tống Duy Tân;21.029596;105.8440677;1;1
+370;Hanoi Amber Hotel;8/50, Dao Duy Tu Street;21.0353134;105.8522786;1;1
+371;Eliana Premio Hotel;108, Phố Hàng Bông;21.0298343;105.8463;1;1
+372;Căn Hộ Dịch Vụ Daeha;360, Phố Kim Mã, TP. Hà Nội;21.0314941;105.8114227;1;1
+373;Huong’s Family Homestay;91 A, Ngõ 91A Lý Nam Đế;21.0316117;105.8444998;1;1
+374;Sammy;1;11.9356437;108.4328188;44;3
+375;Trung Cang;4A;11.9446225;108.4402837;44;3
+376;Khải Hoàng;5A;11.9469993;108.4401599;44;3
+377;Như Anh;33;11.9571563;108.4456868;44;3
+378;Thúy Trân;4F;11.9449404;108.4399819;44;3
+379;Hàng Không;40;11.9375179;108.4441963;44;3
+380;Thảo Liên;9A1;11.9463029;108.4396725;44;3
+381;Empress;5;11.9421727;108.4387255;44;3
+382;HP Village;2B;11.9342423;108.4307348;44;3
+383;Resort Hoàng Anh Da Lat;3;11.9463556;108.4591415;44;3
+384;Minh Tâm;20;11.9332768;108.4560234;44;3
+385;Saigon-Dalat;2;11.9392953;108.4296304;44;3
+386;Muong Thanh Holiday Da Lat Hotel;42, Phan Bội Châu, Đà Lạt, Lâm Đồng, 670000;11.9437523;108.4399969;44;3
+387;Villa Hotel 28;28;11.9393823;108.4576892;44;3
+388;Ngọc Lan;42;11.9407414;108.4363634;44;3
+389;Dalat Central Hostel;80-82, Ba Tháng Hai;11.9419763;108.4337231;44;3
+390;Dreams Hotel;151, Phan Đình Phùng;11.9459106;108.434674;44;3
+391;Dalat Smile;+84 91 2526379;11.953097;108.434007;44;3
+392;Hotel Trang Anh;1a, Ho Tung Mau, Dalat;11.9375547;108.4393834;44;3
+393;Green Leaves Guest House;54, Hải Thượng, Dalat;11.9435041;108.4311996;44;3
+394;Etape Dalat;7 Cô Loa, Cổ Loa, Phong 2, Da Lat, Lam Dong, 611017;11.9547402;108.43541;44;3
+395;Tiny Tigers;77, Đoàn Thị Điểm;11.938445;108.4315894;44;3
+396;YOLO Camping House;27B, 3/4, Đà Lạt, Lâm Đồng;11.92686;108.4470509;44;3
+397;Pizza Tet Hostel;A19, Trần Lê;11.9374665;108.427719;44;3
+398;Thien kim guest house;64, Tô Ngọc Vân;11.9424241;108.4322954;44;3
+399;My Dream 1;Phan Đình Phùng;11.947281;108.43559;44;3
+400;Green Valley Hotel;75C, An Bình, Phường 3;11.9253627;108.4370453;44;3
+401;The Old House Hostel;304, Hai Bà Trưng;11.9520203;108.4317179;44;3
+402;Nam Quang Hotel;30, Hà Huy Tập;11.935604;108.4407098;44;3
+403;Hai Long Vuong Hotel;Lo 6 Khu Quy Hoach, Tran Le,;11.9387889;108.4266661;44;3
+404;Dalat Alan Hostel;Nguyễn Thị Nghĩa;11.9512093;108.4393687;44;3
+405;Lá Xanh;Ba Tháng Hai;11.9420782;108.433392;44;3
+406;Ngôi Nhà Xanh;B26, Khu Quy Hoạch Hoàng Văn Thụ, Đà Lạt, Lâm Đồng, 670000;11.937455;108.4286845;44;3
+407;Khach San Cam Ly;62, Hoàng Văn Thụ;11.9410826;108.4225881;44;3
+408;Minh Trang 10$;Nguyễn Chí Thanh;11.9400182;108.4358646;44;3
+409;Mooka's Home;P2, Cổ Loa;11.9549549;108.4355077;44;3
+410;Khách sạn Hoàng hậu;8 A phường 03, Hồ Tùng Mậu;11.9381176;108.4398918;44;3
+411;Pretty Backpackers House;3/14, Hai Bà Trưng, Dalat, lâm đồng, 670000;11.9437898;108.431363;44;3
+412;Hòa Bình Hotel 2;64-67, Trương Công Định;11.9441909;108.4343108;44;3
+413;Nha Kim Cuong;191 (79), Bùi Thị Xuân, Đà Lạt, Đà Lạt, Lâm Đồng;11.9520432;108.4391749;44;3
+414;NN Nhật Nam;6/3, Bà Triệu, Đà Lạt, Lâm Đồng;11.9385976;108.4345716;44;3
+415;Da Lat;C13, Hoàng Văn Thụ;11.9373899;108.4286786;44;3
+416;Backpackers Paradise hotel;C13, Hoàng Văn Thụ;11.9374375;108.4286158;44;3
+417;Lucky D's Hostel;66/6, Nguyễn Văn Trỗi;11.9460536;108.4363221;44;3
+418;Nhà nghỉ ATP ĐÀ LẠT;46, Phạm Ngọc Thạch, 670000;11.9445354;108.4314868;44;3
+419;Le Soleil Dalat Homestay;4B, Nguyễn Lương Bằng, Dalat, Lam Dong;11.9528354;108.4362423;44;3
+420;Bike Homestay;39, Yet Kieu;11.9466527;108.4253974;44;3
+421;Cherry villa & Bungalow;279, Tô Hiến Thành, 670000;11.9286698;108.4430775;44;3
+422;Mộc 1988;46/9, Hùng Vương;11.9490528;108.4680922;44;3
+423;The Shelter;36, Triệu Việt Vương, 67000;11.9247839;108.4362405;44;3
+424;Gia Phạm;g5b, Mạc Đĩnh Chi, 650000;11.9401742;108.4265842;44;3
+425;iColors Dalat Hostel;23, Đặng Thái Thân;11.9295163;108.449563;44;3
+426;Cozy Nook Hostel 2;45/5a, Phan Đình Phùng, 670000;11.9428602;108.4331707;44;3
+427;Leo's Family hostel;D58, Hoàng Văn Thụ;11.9375628;108.4292722;44;3
+428;Amour Dalat Hotel;18, Nguyễn Văn Trỗi;11.9450795;108.4356538;44;3
+429;Hana;3, Lê Quí Đôn;11.9409363;108.4311056;44;3
+430;Khách sạn Ladalat;106A, Mai Anh Đào;11.9774298;108.4505526;44;3
+431;Mom House Da Lat;B23, Tô Vĩnh Diện, Da Lat, 670000;11.9556502;108.4236974;44;3
+432;"chị Tùng;Chị Tùng";21A, Trần Khánh Dư;11.9602534;108.4412388;44;3
+433;KS Lê Đại Hành;Lê Đại Hành;11.9371907;108.4375944;44;3
+434;Ks Lê Đại Hành 2;Lê Đại Hành;11.941756;108.4367031;44;3
+435;Vie Dallat;14C, Đống Đa;11.9241195;108.4428484;44;3
+436;Melody Hotel;29A, 3/4, Đà Lạt, Lâm Đồng;11.9256275;108.4471828;44;3
+437;Banyan House;94, Lý Tự Trọng, dalat, dalat, 67000;11.9465137;108.4394239;44;3
+438;Khách sạn Chuông;42/11, Hà Huy Tập, 670000;11.9350878;108.4403824;44;3
+439;Tia Du Homestay;60, Đống Đa;11.9263312;108.4398455;44;3
+440;Beginning Homestay;1/5, Lữ Gia, Đà Lạt, Lâm Đồng, 670000;11.9544232;108.4636456;44;3
+441;Nón Lá Guest House;70/18/3, Nguyễn Văn Trỗi, Đà Lạt, Lâm Đồng, 670000;11.9470449;108.4376049;44;3
+442;Tigon Dalat Hostel;13/1, Khởi Nghĩa Bắc Sơn, Dalat;11.9361052;108.4507471;44;3
+443;Nguyen Minh Hostel;9 Bis, Hải Thượng, 670000;11.9428365;108.430937;44;3
+444;The Green House;12B1, La Sơn Phu Tử;11.9541427;108.4312995;44;3
+445;Villa De's Vins;112 Hoàng Hoa Thám, P10, Dalat;11.9306056;108.4641928;44;3
+446;Casanova Dalat Hotel & Coffee;24, Lương Thế Vinh, 670000;11.9330791;108.4415044;44;3
+447;S7 Cozy Boutique Hotel;52, Lương Thế Vinh;11.9319783;108.4422217;44;3
+448;khách sạn 110;110, Nguyễn Văn Trỗi;11.9484263;108.4372087;44;3
+449;Le Hoang Villa;76, Yersin, Đà Lạt, Lâm Đồng, 670000;11.9419168;108.4519891;44;3
+450;Xavia hotel dalat;58, Nguyễn Thị Nghĩa, Đà lạt, Lâm Đồng, 610000;11.9491818;108.4396201;44;3
+451;Thanh Loan 2;32, Lê Văn Tám;11.9381622;108.4557578;44;3
+452;Your Home;713, Phan Đình Phùng, LÂM ĐỒNG;11.9481507;108.4347453;44;3
+453;Homestay Nhà Bống;164/39 - Hẻm 119, Nguyễn Trung Trực, Đà Lạt, Lâm Đồng, 67000;11.9290346;108.4343346;44;3
+454;Khách sạn Thanh Thanh Nhàn;F5, Mạc Đĩnh Chi, Da Lat, Lâm Đồng, 66115;11.9402735;108.4269793;44;3
+455;Hè Maison Home & Cafe;57/15/5, Khe Sanh, Đà Lạt, Lâm Đồng, 670000;11.9299827;108.4617086;44;3
+456;Clivia Hotel;26A, Nguyễn Trãi, Đà Lạt, Lâm Đồng, 66117;11.941794;108.4528246;44;3
+457;DALAT STREAM HOTEL;03, Ngõ Yên Bình, Da Lat, Lâm Đồng, 67000;11.9401819;108.4254482;44;3
+458;Khải Duy;8/1, Nam Kỳ Khởi Nghĩa;11.9409284;108.435735;44;3
+459;Zen Valley;38 phường 10, Khe Sanh;11.9296473;108.4590738;44;3
+460;The Wonderwall;43/48/6, Trịnh Hoài Đức, 670000;11.9477041;108.4828438;44;3
+461;Nolly House;21a/2, Đặng Thái Thân, Thành Phố Đà Lạt, Lâm Đồng, 66116;11.9296248;108.4488009;44;3
+462;Pinus CASA;H32 KQH, Phạm Hồng Thái, Thành phố Đà Lạt, Lâm Đồng, 66100;11.9410831;108.455264;44;3
+463;John Cafe and Beer;5, Mạc Đĩnh Chi, 63000;11.9408455;108.426535;44;3
+464;Dalat Sa - LemonGrass;83/2, Phan Dinh Phung, Ward 1;11.9438583;108.4336182;44;3
+465;Together is Home;50, Thủ Khoa Huân;11.9403721;108.4340613;44;3
+466;Hải Đường Hotel;32, Bà Triệu, Đà Lạt, Lâm Đồng;11.9374061;108.4335914;44;3
+467;GÓC HIÊN NHÀ - ĐÀ LẠT;lô E 29 khu quy hoạch, Phạm Hồng Thái, Thành phố Đà Lạt, Lâm Đồng;11.9426813;108.456862;44;3
+468;Đà Lạt Lahana Hotel;126, Tô Hiến Thành;11.9296191;108.4431527;44;3
+469;Rose Valley Hotel Da Lat Vietnam;36, Ngô Thì Sĩ;11.9312842;108.4253918;44;3
+470;D. House Đà Lạt Homestay;131, Hoàng Hoa Thám, 67000;11.9307059;108.4642924;44;3
+471;Làng Kò Hơ;84F, Nguyễn Chí Thanh;11.9398949;108.4346185;44;3
+472;Mộc Trà Hotel;Bà Triệu;11.9366572;108.4330553;44;3
+473;CC Xanh Xanh;15B (103), Nguyễn Lương Bằng, Phuong 2, Da Lat, Lam Dong, 670000;11.9531417;108.4362576;44;3
+474;VMT Hotel & Villa;244/1, Yersin;11.9501968;108.4570863;44;3
+475;An Phu Hotel;187, Hai Bà Trưng, Đà Lạt, Lâm Đồng, 670000;11.9474572;108.4336787;44;3
+476;Dalat Note Hostel;33, Bà Triệu;11.9373821;108.4342906;44;3
+477;Ký túc xá Nguyễn Hoàng;2, Nguyễn Hoàng;11.982089;108.4258573;44;3
+478;Trâng Phó;222/18, Hai Bà Trưng;11.9468577;108.4340604;44;3
+479;Legume;39A, Bạch Đằng;11.9626373;108.4248875;44;3
+480;Dalat Eden;4a, Ankroet;11.9726458;108.4193921;44;3
+481;Tiny Tigers Hostel;4, Khu quy hoạch Hoàng Văn Thụ, 67000;11.9374063;108.4291947;44;3
+482;The Lake House Dalat;Tuyen Lam Marina, Đà Lạt;11.9003969;108.4342281;44;3
+483;Đồng Đức Hostel;36/4, Thông Thiên Học;11.9528778;108.4379023;44;3
+484;Da Lat View;91, Cổ Loa;11.9536617;108.4339261;44;3
+485;Làng Bên Phô;40, Xô Viết Nghệ Tỉnh;11.9732726;108.4273565;44;3
+486;Homestay Da Lat - The November Stay;31, Xô Viết Nghệ Tĩnh, Đà Lạt, Lâm Đồng, 670000;11.9656203;108.4333829;44;3
+487;Yên Homestay in Da Lat;9, Phê Thạch;11.9343961;108.4192577;44;3
+488;Khách Sạn Riverside Saigon;Tôn Đức Thắng;10.7738686;106.7063202;50;4
+489;Khách Sạn Dragon Palace;173, Đường Phạm Ngũ Lão;10.7689864;106.6941859;50;4
+490;Khách Sạn White Lotus;6a, Thi Sách;10.7776953;106.7055012;50;4
+491;Khách Sạn Aquari;9, Thi Sách;10.7773747;106.705354;50;4
+492;Khách Sạn Royal Lotus;24, Thi Sách;10.7789255;106.7041427;50;4
+493;Khách Sạn Ngọc Minh;18, Đông Du;10.7771111;106.7054161;50;4
+494;Khách Sạn King Star;18, Cao Bá Quát;10.7780677;106.7041264;50;4
+495;Khách Sạn May;28-30, Thi Sách;10.7778185;106.7007546;50;4
+496;Khách Sạn Sun Flower;11b, Thái Văn Lung;10.7790752;106.7046764;50;4
+497;Khách Sạn Oscar;68a, Nguyễn Huệ;10.7747783;106.7033841;50;4
+498;Khách Sạn Little Saigon Boutique;36 Bis/2, Lê Lợi, Ho Chi Minh City;10.7746121;106.7002663;50;4
+499;Khách Sạn Saigon River;58, Mạc Thị Bưởi, Ho Chi Minh City, Ben Nghe Ward, Dist. 1;10.7753807;106.7047107;50;4
+500;Khách Sạn Elegant;122F-122F1, Bùi Thị Xuân, Ho Chi Minh City;10.7697367;106.6882034;50;4
+501;Khách Sạn Roseland Point;Hồ Tùng Mậu;10.771829;106.703755;50;4
+502;Khách Sạn Âu Lạc;Hồ Tùng Mậu;10.772093;106.7036766;50;4
+503;Khách Sạn Tư Trung;12, Phan Huy ích;10.8441378;106.6398967;50;4
+504;Tan Hoang Long Hotel;84, Mạc Thị Bưởi, District 1, Ho Chi Minh City, Vietnam;10.774799;106.7041338;50;4
+505;Khách Sạn Liên Phương;261, Hai Bà Trưng, 3, Phường 6;10.7876735;106.6920492;50;4
+506;Khách Sạn PP BackPackers;283/41, Phạm Ngũ Lão, 1, HoChiMinh Cit, 70000;10.7673302;106.6908055;50;4
+507;Khách Sạn Sunny;54, Đặng Dung;10.792368;106.6882328;50;4
+508;Khách Sạn Aston;27, Đường Bùi Viện;10.7672561;106.6938225;50;4
+509;Khách Sạn An An;40, Đường Bùi Viện;10.7677791;106.6945052;50;4
+510;Khách Sạn Yến Trang 2;40/29, Bui Vien;10.7682818;106.6939965;50;4
+511;Khách Sạn Hạnh Phúc;18, Đường Bùi Viện;10.7678727;106.694807;50;4
+512;Khách Sạn Beautiful;40/27, Bui Vien;10.7681899;106.6940516;50;4
+513;Khách Sạn Kiên;40/23;10.7681;106.694112;50;4
+514;Khách Sạn Cam;40/31;10.7683559;106.6939604;50;4
+515;Khách Sạn Lan Anh;252, Đề Thám, Ho Chi Minh City;10.7681847;106.6937352;50;4
+516;Khách Sạn EdenStar Sài Gòn;38, Bùi Thị Xuân, District 1, Saigon;10.7718739;106.6900291;50;4
+517;Khách Sạn Hoàng Oanh;12, Đào Duy Anh, Ho Chi Minh City;10.80711;106.676693;50;4
+518;Khách Sạn Ngọc Vàng;54/3, Đào Duy Anh, Ho Chi Minh City;10.8068746;106.6766023;50;4
+519;Khách Sạn Ngọc Châu;18, Thích Quảng Đức, Ho Chi Minh City;10.8041413;106.6839271;50;4
+520;Khách Sạn Văn Khang;168, Đào Duy Anh, Ho Chi Minh City;10.8080348;106.6742571;50;4
+521;Khách Sạn Hương Mai 2;112, Đào Duy Anh, Ho Chi Minh City;10.8072996;106.6753438;50;4
+522;Khách Sạn Ngọc Vũ;14/5, Hẻm 14 Đào Duy Anh, Ho Chi Minh City;10.8064603;106.6775558;50;4
+523;Khách Sạn Sông Thương;8, Đào Duy Anh, Ho Chi Minh City;10.8056323;106.6779387;50;4
+524;Khách Sạn Trăng Mật;46, Đào Duy Anh, Ho Chi Minh City;10.8062988;106.6769728;50;4
+525;Khách Sạn N Dung;185, Hẻm 28 Bùi Viện, Ho Chi Minh City;10.7687425;106.6940811;50;4
+526;Khách Sạn Long;373/10, Pham Ngu Lao St.;10.766669;106.6896699;50;4
+527;Khách Sạn Khói;373/11, Pham Ngu Lao St;10.7667992;106.6896673;50;4
+528;Khách Sạn The Reverie SaiGon;22-36, Nguyễn Huệ;10.7738731;106.704865;50;4
+529;Khách Sạn GK Central;92-94, Ly Tu Trong;10.7744943;106.6975843;50;4
+530;Khách Sạn The Town House 50;50E, Bùi Thi Xuân Street;10.7717535;106.6897307;50;4
+531;Khách Sạn Cap Town;Ho Chi Minh City;10.772061;106.6952015;50;4
+532;Khách Sạn 4 Sao New Pacific;12 этажей + ресторан, Kỳ Ðồng;10.78384;106.6828613;50;4
+533;Khách Sạn Eden Garden 2;"28/12;175/21, 175/21 Pham Ngu Lao Street, Pham Ngu Lao Ward, District 1, Ho Chi Minh City, 70000";10.7682418;106.6945397;50;4
+534;Khách Sạn Vitamin Smile;96, Đường Ðề Thám;10.7643179;106.6953625;50;4
+535;Khách Sạn Hong Kong Kaiteki;22, Đường Bùi Viện;10.7678485;106.6947713;50;4
+536;Khách Sạn Ava 2;126, Ðề Thám, HO CHI MINH;10.7647192;106.6950915;50;4
+537;Khách Sạn Vinh;269, Đường Ðề Thám;10.7685232;106.693335;50;4
+538;Khách Sạn Sunrise Central;135-137, Lý Tự Trọng, 1, Ho Chi Minh City, 70000;10.7737761;106.6969229;50;4
+539;Nhà Khách Diệp Anh;241/31, Hẻm Phạm Ngũ Lão;10.7677112;106.6927005;50;4
+540;Khách Sạn Hương Sen;66-70, Ðồng Khởi;10.7751112;106.7044078;50;4
+541;Khách Sạn Misu Home;258/109 Tran Hung Dao;10.7609409;106.6876518;50;4
+542;Khách Sạn Lê Duy;18-20, Đường Nguyễn Thái Học;10.770762;106.6936694;50;4
+543;Khách Sạn Cát Huy;353/28, Pham Ngu Lao;10.766569;106.690292;50;4
+544;Chung cư Mỹ An;Đường số 19;10.8259219;106.7209535;50;4
+545;Khách Sạn Inn Saigon;200, Lê Lai;10.7687943;106.6905611;50;4
+546;Chung cư Him Lam Nam Khánh;209, Đường số 1011;10.7342172;106.6677012;50;4
+547;Khách Sạn Mai Yến;94, Hồ Bá Kiện;10.7817062;106.668381;50;4
+548;Khách Sạn Himalaya Phoenix Saigon;7/12, Nguyễn Trãi;10.7705584;106.6930431;50;4
+549;Khách Sạn The Spring;44, Lê Thanh Ton;10.778942;106.7030687;50;4
+550;Nhat Anh hotel;Tây Thạnh;10.8110328;106.6199531;50;4
+551;Khách Sạn Yến;Hẻm 40 Bùi Viện;10.7682867;106.6941009;50;4
+552;Khách Sạn Blue River 2;54, Ký Con;10.7664022;106.6996139;50;4
+553;Khách Sạn Hoàng Long;39, Đường số 7, Ấp 4B, Xã Bình Hưng, Huyện Bình Chánh, Ho Chi Minh;10.733188;106.6901635;50;4
+554;Khác Sạn Minh Minh Tâm;709, Lê Hồng Phong;10.7709448;106.6726;50;4
+555;Khách Sạn Phương Anh;383, Sư Van Hạnh;10.767744;106.6711983;50;4
+556;Khách Sạn Bel Ami;Lý Thường Kiệt;10.7869069;106.6531977;50;4
+557;Khách Sạn Trần Huy;60, Phạm Văn Chiêu;10.8526713;106.6534701;50;4
+558;Khách Sạn Giang Home;Bùi Minh Trực;10.7356774;106.6593621;50;4
+559;Khách Sạn Saigon Friends;120/1, Lê Lai;10.7696409;106.6920702;50;4
+560;Khách Sạn La Felix;287 - 289, Đường Phạm Ngũ Lão;10.7675926;106.6907033;50;4
+561;CTY TNHH TM KHOI KY SON;245/2/19, Bình Lợi;10.833398;106.7034724;50;4
+562;Khách Sạn Anpha Boutique;202, Đường Lê Thánh Tôn;10.7728676;106.697015;50;4
+563;Khách Sạn Lê Ngân Phụng;79, Hoa Sữa, 70000;10.7994489;106.691242;50;4
+564;Khách Sạn Eden Garden;18/12 Pham Ngu Lao Street, Pham Ngu Lao Ward, District 1, Ho Chi Minh City, 70000;10.768162;106.6945829;50;4
+565;Khách Sạn Green Suites;102/1, Cống Quỳnh;10.7650428;106.6912251;50;4
+566;Khách Sạn Nguyệt Vân;59/10, Đường Hồ Hảo Hớn;10.7617934;106.691406;50;4
+567;Khách Sạn Hà Oanh;Đường Nguyễn Văn Lượng;10.838769;106.6716016;50;4
+568;Khách Sạn The Landmark;5B, Tôn Ðức Thắng;10.7781086;106.7061218;50;4
+569;Khách Sạn Thanh Long;262 Bis, Âu Cơ. Quận 11;10.7704304;106.650936;50;4
+570;Khách Sạn Phong Phú;Số Nhà 24, Đường Ông Ích Khiêm;10.7653838;106.6464589;50;4
+571;Khách Sạn Hồng Nam;Số 262 Bis, Đường Lạc Long Quân;10.7661099;106.6423358;50;4
+572;Khách sạn Phương Vy;Số Nhà 895, 3 Tháng 2;10.7629047;106.6584279;50;4
+573;Khách Sạn Kim Hương;Số nhà 122, Đường Trần Quý;10.7592294;106.6562423;50;4
+574;Khách sạn Phương Loan;Số Nhà 847, 3 Tháng 2;10.763312;106.6591468;50;4
+575;Khách Sạn Ngọc Thanh Vân;709, Phạm Văn Bạch, 70000;10.8299632;106.6416087;50;4
+576;Khách Sạn Thanh Vy;Số nhà 61, Âu Cơ;10.7704573;106.6508045;50;4
+577;Khách Sạn Thanh Loan;Số nhà 45 Q, Đường Ông Ích Khiêm;10.7659087;106.6446124;50;4
+578;Khách Sạn Le Le;171, Đường Phạm Ngũ Lão;10.7689685;106.6941923;50;4
+579;thuận đức;219/26, Pham Ngu Lao, Stadtbezirk 1;10.7678112;106.6929571;50;4
+580;Khách Sạn - Bar SIGOONG;92, Ðề Thám, Quan 1, Ho Chi Minh City, 70000;10.7642722;106.6953956;50;4
+581;Khách Sạn Hoàng Nam;111, Đường Trần Hưng Ðạo;10.7523812;106.6670749;50;4
+582;Khách Sạn Tyna;50, Đường Cô Giang;10.7637329;106.6954621;50;4
+583;Khách Sạn Sakura Saigon;39/26, Nguyen Trai Street;10.7703076;106.692773;50;4
+584;Khách Sạn Saigon Backpackers - Cống Quỳnh;200, Đường Cống Quỳnh, Quan 1, Ho Chi Minh City;10.7663255;106.6894493;50;4
+585;Khách Sạn California;Hẻm 171 Cô Bắc;10.7625023;106.6927382;50;4
+586;Khách Sạn Snow House;373/19, Hẻm 373 Phạm Ngũ Lão, HoChiMinh Cit, 70000;10.7666652;106.6897823;50;4
+587;Khách Sạn Little Brick;18, Bùi Thị Xuân, Quan 1, Saigon;10.7721864;106.6903094;50;4
+588;Cho Thuê Căn Hộ Khách Sạn An Nhiên 1;62/9, Ðiện Biên Phủ;10.7913245;106.6976414;50;4
+589;Khách Sạn Duy Tân;88 đường số 9, Phạm Hùng;10.7346023;106.6736535;50;4
+590;Khách Sạn Bed Station;35/6, Bùi Viện;10.7668813;106.6937385;50;4
+591;Khách Sạn Lily's;35/5, Bùi Viện;10.7668923;106.693791;50;4
+592;Khách Sạn Graceful Saigon;63, Đường Bùi Viện;10.7670171;106.6931591;50;4
+593;Khách Sạn & Cafe Like;37, Hẻm 150 Nguyễn Trãi;10.770278;106.6897844;50;4
+594;Khách Sạn Sasa;100/2, Tran Hung Dao, Ho Chi Minh City;10.7667087;106.6939549;50;4
+595;Khách Sạn Alleyway;Luong Huu Khanh Street;10.768441;106.6877961;50;4
+596;Khách Sạn Minh Tâm;278, Đường Cộng Hòa, Tan Binh, Ho Chi Minh City, Ho Chi Minh, 700000;10.8021474;106.6471412;50;4
+597;Khách Sạn Platinum;270, Lê Thánh Tôn;10.7719161;106.6955768;50;4
+598;Khách Sạn Sunland;302, Đường Võ Văn Kiệt;10.7622555;106.6961083;50;4
+599;Camelia Central Saigon Hotel;19, Đông Du, Quận 1, Thành phố Hồ Chí Minh;10.7761911;106.7048364;50;4
+600;Khách Sạn Lala;373/30, Hẻm 373 Phạm Ngũ Lão;10.7666012;106.6898714;50;4
+601;Căn hộ cho thuê;297/22, Hẻm 297 Hậu Giang Phường 5 Quận 6, 750510;10.7491045;106.6417544;50;4
+602;Khách Sạn K2;193, Đường Bùi Viện;10.7658748;106.6910519;50;4
+603;Khách Sạn Thanh Liêm;217/19, Đường Ðề Thám;10.7677464;106.6933762;50;4
+604;Khách Sạn Cao Sơn;212, Phan Xích Long;10.7976719;106.6902386;50;4
+605;Khách Sạn Hoàng Ngân;29-31, Bùi Thị Xuân;10.7714947;106.6900677;50;4
+606;Khách Sạn Queen Ann;86-88, Bùi Thị Xuân;10.7710074;106.6894162;50;4
+607;Khách Sạn Du Xuân;3, Trần Khắc Chân, Ho Chi Minh City;10.7922033;106.6912585;50;4
+608;Khách Sạn Khói 2;49, Hẻm 373 Phạm Ngũ Lão;10.7663971;106.6901566;50;4
+609;Khách Sạn Hotel Des Arts Saigon;76 78 Nguyen Thi Minh Khai Str, District 3, phường 6, Quận 3, Hồ Chí Minh 070000, Vietnam;10.7820238;106.6971407;50;4
+610;Khách Sạn Rou;37B, Đường Cô Bắc;10.765266;106.6953264;50;4
+611;Khách Sạn Vỹ Dạ;33/1, Nguyễn Trung Trực, District 1, Ho Chi Minh City;10.775039;106.6977604;50;4
+612;Nhà Khách Kings Valley;262/9, Lê Văn Sỹ;10.7876494;106.6812643;50;4
+613;Khách Sạn Punto;135/23 Tran Hung Dao, district 1;10.766273;106.6952375;50;4
+614;Khách Sạn Khánh Nguyên;Hẻm 7A Thành Thái;10.771437;106.6621087;50;4
+615;Khách Sạn Minh Hiếu;791, Lê Hồng Phong;10.7725544;106.6720547;50;4
+616;Khách Sạn Linh Giang 2;855, Lê Hồng Phong;10.7729391;106.6718683;50;4
+617;Khách Sạn Hoa Hướng Dương;839, Lê Hồng Phong;10.7729891;106.671828;50;4
+618;Khách Sạn E;28/5, Do Quang Dau, 70000;10.7673825;106.6914225;50;4
+619;Khách Sạn White Lion;15, Đường Cao Thắng, Ho Chi Minh City;10.7689872;106.6832351;50;4
+620;Khách Sạn Nguyễn Hương;4;10.7976475;106.7301158;50;4
+621;Khách Sạn Jan Central Park;96/7, Le Lai;10.7701082;106.6932297;50;4
+622;Khách Sạn Kim Khởi;Đường Phạm Ngũ Lão;10.7685407;106.6930816;50;4
+623;Khách Sạn Bích Duyên;283/4, Phang Ngu Lao;10.7674363;106.6911432;50;4
+624;Khách Sạn Tesla;242/3, Hẻm Bùi Viện;10.7660154;106.6906175;50;4
+625;YÊN Living Binh Thanh;57B, Hẻm 30 Đường Nguyễn Cửu Vân, Bình Thạnh, Ho Chi Minh City, 700000;10.7973141;106.7082817;50;4
+626;Khách Sạn Thanh Tùng;80/13, Hẻm 80 Gò Dầu;10.7967439;106.6260862;50;4
+627;Khách Sạn The Moana House;20/24, Cô Bắc, Phú Nhuận, Ho Chi Minh City;10.7961605;106.6828425;50;4
+628;Khách Sạn OYO 111 Apa Saigon;15/1, Bà Lê Chân, 1, Ho Chi Minh City;10.7912595;106.6900134;50;4
+629;Nhà Khách Saigon Home;142/14, 142/14 Võ Văn Kiệt,Phường Nguyễn Thái Bình,Quận 1;10.76543;106.6992368;50;4
+630;Khách Sạn OYO 103;21/24, Hẻm 21 Trường Sơn, TanBinh, Ho Chi Minh Ciry;10.8069539;106.6635094;50;4
+631;Khách Sạn Camila;Sông Đà;10.806389;106.6648704;50;4
+632;Khách Sạn Thái Anh 1;97, Hoa Lan, 700000;10.7972794;106.6893767;50;4
+633;Khách Sạn Thái Anh 2;64/20, Cù Lao, 700000;10.7971736;106.6886218;50;4
+634;Khách Sạn Sophia;36-38, Thai Van Lung;10.7802793;106.7036344;50;4
+635;Khách Sạn Nana;2, Hẻm 493 Lê Đức Thọ;10.8453139;106.6714791;50;4
+636;Khách Sạn Dola;205/26, Đường Bùi Viện;10.7656334;106.6912519;50;4
+637;Jan Hostel;100/2A3, Hẻm 100 Trần Hưng Đạo;10.7661636;106.6932995;50;4
+638;Khách Sạn Uts;185, 70000;10.7662423;106.6882738;50;4
+639;Khách Sạn Little Saigon;C51B1, Hẻm 212 B, 1, Ho Chi Minh City, 70000;10.7644128;106.685082;50;4
+640;Nhà Khách QMQ;1/31, Phó Ðức Chính, 70000;10.7669309;106.7009128;50;4
+641;Thủ Đức Garden Homes;27, Đường số 3;10.838412;106.7128286;50;4
+642;Nhà Khách Jackma;60D, Hẻm 818/61 Xô viết Nghệ Tĩnh;10.8100828;106.7171685;50;4
+643;Nhà Khách P.I.P Houses;02, Hẻm 418 Võ Văn Tần;10.7698037;106.6838687;50;4
+644;Khách Sạn Anh Duy;103, Đường Nguyễn Công Trứ, Quận 1, Ho Chi Minh City;10.7692252;106.7025594;50;4
+645;Phòng trọ Hoa Xuân 1;46/35, Thạnh Lộc 15, 12, Hồ Chí Minh, Hồ Chí Minh;10.8631022;106.685785;50;4
+646;Phòng Trọ;46/17, Thạnh Lộc 15, 12, Hồ Chí Minh, Hồ Chí Minh;10.8632301;106.6855742;50;4
+647;Khách Sạn Tân Bình;Đường Cống Lở;10.8258527;106.6329719;50;4
+648;Khách Sạn Bảo Đăng;224, Đường Trịnh Đình Trọng;10.7760318;106.640815;50;4
+649;Khách Sạn Di Tân;Đường Trịnh Đình Trọng;10.7760035;106.6414993;50;4
+650;Khách Sạn Phương Phi;Đường Âu Cơ;10.7801007;106.6441027;50;4
+651;Khách Sạn Đầm Sen;335, Đường Khuông Việt;10.7696717;106.6378713;50;4
+652;Khách Sạn Thanh Trinh;337, Đường Khuông Việt;10.7696006;106.6378927;50;4
+653;Khách Sạn Chùy Ngọc;Đường Thạch Lam;10.7770522;106.6306635;50;4
+654;Khách Sạn Hoàng Quân;Đường Thạch Lam;10.7771243;106.6307566;50;4
+655;Khách Sạn Eden;90, Đường số 8;10.8402192;106.6627622;50;4
+656;Khách Sạn Hiền Hòa;139, Đường Nguyễn Văn Khối;10.8423313;106.6583566;50;4
+657;Khách Sạn Vẫn Thỉnh;141, Đường Nguyễn Văn Khối;10.8423432;106.6582493;50;4
+658;Khách Sạn Quỳnh Vân;Đường Nguyễn Văn Lượng;10.8384048;106.6729787;50;4
+659;Khách Sạn A&E;Đường Lê Đức Thọ;10.8352028;106.6812882;50;4
+660;Khách Sạn Ánh Linh;Đường Lê Đức Thọ;10.8361617;106.6809958;50;4
+661;Khách Sạn Common inn;260, Lý Tự Trọng;10.7718218;106.6938178;50;4
+662;Khách Sạn Saigon Old Town;219/18, Phạm Ngũ Lão;10.7678584;106.6928607;50;4
+663;Cà Phê - Khách Sạn M.O.M;39A, Cô Bắc;10.7651932;106.6952692;50;4
+664;Khách Sạn Jungle House;373/40, Phạm Ngu Lao Street, 710000;10.7665399;106.6898554;50;4
+665;Khách sạn La Vela Sài Gòn;280, Nam Kỳ Khởi Nghĩa;10.7889207;106.6855343;50;4
+666;Khách Sạn Linh Đan;12/7 - 12/9, Hẻm 12 Cù Lao;10.7965324;106.6895008;50;4
+667;Khách Sạn Sài Gòn 1979;190, Đường Cống Quỳnh;10.7662437;106.6895683;50;4
+668;Khách Sạn Anh Thiên;35e, Nguyễn Trung Trực;10.774771;106.6973558;50;4
+669;Khách Sạn Travel Home;217/29/1, Hẻm Ðề Thám;10.7676544;106.6932483;50;4
+670;Khách Sạn Hello SaiGon;58/3 Nguyễn Hiền,  Ho-Chi-Minh-Stadt , Vietnam;10.7716836;106.6809315;50;4
+671;Khách Sạn Holiday Inn & Suites Saigon Airport;18, Đường Cộng Hòa, Tân Bình, Ho Chi Minh City, Hồ Chí Minh, 70000;10.8017599;106.6550628;50;4
+672;Phòng cho thuê;6, Tứ Hải, Tân Bình, Thành phố Hồ Chí Minh, Thành phố Hồ Chí Minh, 72117;10.7845174;106.6570313;50;4
+673;Khách Sạn Hải Vân;168-170-172, Đường số 79, Quận 7, Phường Tân Quy, TP.HCM, 700000;10.7409435;106.7050279;50;4
+674;Calista Sai gon hotel;Lý Tự Trọng;10.7723776;106.6948546;50;4
+675;Phòng trọ Hoa Xuân;46/35, Đường Thạnh Lộc 15, 12, Hồ Chí Minh, Hồ Chí Minh;10.8631109;106.6858062;50;4
+676;Khách sạn Cali;300, Phan Xích Long, Phú Nhuận, Thành phố Hồ Chí Minh, Hồ Chí Minh, 700000;10.7985659;106.6884303;50;4
+677;NATURAL HOUSE hostel;39, Đường Hùng Vương;10.7633355;106.678264;50;4
+678;Saigon Gao Hostel;Hẻm 373 Phạm Ngũ Lão;10.7665962;106.6898057;50;4
+679;ICON Saigon - LifeStyle Design Hotel;65-67, Hai Bà Trưng;10.7769449;106.7045389;50;4
+680;Rustic Maison;44, Đường Nguyễn Phi Khanh, 90000;10.7918414;106.6944484;50;4
+681;LEHA Saigon Hotel;9, Nguyễn Văn Mại, Quan Tan Binh, Ho Chi Minh Ciry, 72100;10.8060049;106.6638135;50;4
+682;SINGITA SAIGON Boutique Hotel;84a, Đường Bùi Thị Xuân;10.7710357;106.6894844;50;4
+683;Nhà Trịnh Công Sơn;47C, Hẻm 47 Phạm Ngọc Thạch;10.784535;106.6928473;50;4
+684;Hostel TK24B/9;TK24B/9, Đường Nguyễn Cảnh Chân, Quận 1, Thành phố Hồ Chí Minh, 700000;10.7568374;106.6892893;50;4
+685;Hostel TK24B/9Bis Ben Chuong Duong;TK24B/9is, Ben Chuong Duong, Quận 1, Thành phố Hồ Chí Minh, 700000;10.7569369;106.6894286;50;4
+686;Viet Dream Hostel;112, Bùi Viện, Quận 1, Phường Phạm Ngũ Lão, Q1;10.7669644;106.6928145;50;4
+687;Hotel Sai Gon;13, Hẻm 40 Bùi Viện, Quận 1, Ho Chi Minh City;10.7679172;106.6942428;50;4
+688;H79 Hotel;7B, Cộng Hòa;10.8006565;106.6601291;50;4
+689;9 Hostel&Suites;90D, Le Lai;10.7700587;106.6936894;50;4
+690;Northern Hostel;14/26, Do Quang Dau;10.7666165;106.6916243;50;4
+691;Home Tea An;29/14a, Yên Thế;10.8116844;106.6676996;50;4
+692;KTX - SLEEP BOOX;126/10, Hẻm 126 Nguyễn Du, Gò Vấp, Phường 7, Hồ Chí Minh;10.8273489;106.686647;50;4
+693;LaCa Hostel;84/34, Hẻm 84 Bùi Viện, Phường Phạm Ngũ Lão, Q1;10.7674167;106.693031;50;4
+694;Hưng Thành;87, Nguyễn Thái Bình;10.799231;106.6575611;50;4
+695;Số 2 đường 5 KDC Sông Giồng;2, Đường Số 5;10.7872852;106.7522067;50;4
+696;Saigon Cozy2 At Bui Vien Walking Street;241/12, Hẻm 241 Phạm Ngũ Lão;10.7677522;106.6924769;50;4
+697;Alagón City;56, Phạm Hồng Thái;10.7715372;106.6943158;50;4
+698;Saigon Europe Hotel & Spa;207, Ðề Thám, 70000;10.7677236;106.6937316;50;4
+699;Base Backpacker;129, Ðề Thám;10.765033;106.6948788;50;4
+700;Saigon Chill Hostel;Hẻm 12 Bùi Viện;10.7681723;106.6947541;50;4
+701;Saigon Rooftops Hostel;171/18, Cô Bắc;10.7621408;106.6925809;50;4
+702;A&Em Art Hotel;31-35, Lê Anh Xuân;10.7717219;106.6951574;50;4
+703;Lantern Hotel;Hẻm 120 Lê Lai;10.7694108;106.692205;50;4
+704;Saigon Authentic Alley Hostel - BF, Gym, Billiard;26, Đường số 41;10.7585318;106.7005999;50;4
+705;Hotel Indigo Saigon The City;9-11, Đường Lý Tự Trọng, Ho Chi Minh City, 700000;10.7823526;106.7052238;50;4
+706;Hato Hotel;115, Tôn Thất Ðạm;10.7722106;106.7027278;50;4
+707;Nhà khách 199;Hẻm 199 Hoàng Văn Thụ;10.7991527;106.6725891;50;4
+708;KunKin Garden Aparthotel;219/8, Ngô Tất Tố;10.7906887;106.7156545;50;4
+709;Khách Sạn Nguyêt Hà;39, Phan Xích Long, Phú Nhuận, Thành Phố Hồ Chí Minh;10.7971252;106.6917685;50;4
+710;Haven Hut;176, Cô Giang;10.761995;106.6934228;50;4
+711;Queen Ann Hotel;86-88, Bui Thi Xuan;10.7711701;106.6895681;50;4
+712;Saigon Authentic Hostel;81, Đường số 45, 700000;10.7591502;106.6994968;50;4
+713;The Signature Hotel;39, Cách Mạng Tháng 8, 700000;10.7717327;106.6926339;50;4
+714;AN CHI HOTEL;76A/14, Hẻm 114 Trương Quốc Dung, 70000;10.7944046;106.6727454;50;4
+715;Nexus House Retreat Lang Bao Chi;27, Đường Số 1, 71000;10.8092849;106.7340996;50;4
+716;Panda Garden Hotel & Apartment;4, Đường Số 5, 700000;10.805168;106.7427342;50;4
+717;Soul Station;78, Trần Quốc Tuấn, 70000;10.8207778;106.6914144;50;4
+718;Nhà trọ...Bi Da BiBo;Đỗ Tấn Phong;10.916991;106.7719626;50;7
+719;Ký túc xá Khu A ĐHQG TP.HCM;Tạ Quang Bửu;10.8782097;106.8062384;50;7
+720;Pallet Aparment;Cầu vượt Ngã tư 550, Dĩ An, Dĩ An, Bình Dương, 820000;10.9080047;106.7422128;50;7
+721;KS Giá Tốt;Đường tỉnh 743B, Dĩ An, Dĩ An, Bình Dương, 820000;10.9079592;106.7422377;50;7
+722;Căn hộ dịch vụ Bình Dương;Cầu vượt Ngã tư 550, Dĩ An, Dĩ An, Bình Dương, 820000;10.9080856;106.7422607;50;7
+723;Ký túc xá Khu B ĐHQG TP.HCM;Mạc Đĩnh Chi, Thành phố Thủ Đức, Thành phố Hồ Chí Minh;10.8821432;106.7825645;50;7
+724;Khách Sạn Thanh Nam;Quốc lộ 22;10.8514251;106.609459;50;8
+725;Khách Sạn Havana;Đường số 7A;10.7514886;106.6095632;50;8
+726;Khách Sạn Lý Cường 2;Đường số 7A;10.7514846;106.6096182;50;8
+727;Khách Sạn Mỹ Kim;83, Đường số 17B;10.742865;106.6096893;50;8
+728;Khách Sạn Tám Tín;Đường số 30;10.7449587;106.6116788;50;8
+729;Tra My Nha Nghi;236 duong so 12, Quốc Lộ 1A;10.5466372;106.3965618;51;45
+730;KHÁCH SẠN RUBY;"đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến
+Lức";10.6398792;106.4993744;51;52
+731;Minh Anh;62, Trưng Nữ Vương, Vĩnh Long;10.2537129;105.9710887;52;96
+732;Nam Thanh Homestay;172/9 Binh Luong,An Binh,Long Ho , Vinh Long, An Bình, Long Hồ, Vĩnh Long, Vietnam;10.264897;105.9666217;52;96
+733;Mekong Rustic Homestay;260, Tan Thien Hamlet, Tan Phong commune, Cai Lay district, Tien Giang;10.316578;106.0352807;52;96
+734;Phụng Hoàng Hotel;2H, Hùng Vương;10.2541208;105.9746239;52;96
+735;Mekong Pottery homestay;209 A/15, Moi non Thang chin, Thanh dog, long ho, 891311;10.2595503;105.9921881;52;96
+736;Mekong Family Nam Giang Homestay;Tan Thien Tan Phong, Lai Cay, Cai Be 860000 Vietnam;10.3182871;106.0396616;52;96
+737;Happy Family Guesthouse;53/4 Phu My , Dong Phu, Long Ho, Vĩnh Long, Vietnam;10.3238513;105.9832033;52;96
+738;Khách Sạn Sông Tiền Annex;Trưng Trắc, Mỹ Tho;10.3535044;106.3678455;52;97
+739;M Hotel;Lê Văn Duyệt, Mỹ Tho;10.357409;106.366925;52;97
+740;Tan Hoang Vu 2 Hotel;141, Lê Văn Phẩm;10.3584065;106.3462521;52;97
+741;Nhà trọ tháng Quốc Bảo;42A, Phan Lương Trực, 860000;10.354764;106.3485073;52;97
+742;Thói Hòa Homestay;254, Thói Hòa;10.328342;106.31828;52;97
+743;Coco Island;ấp 10, Ấp Tân Vinh, Châu Thành, Bến Tre, Bến Tre;10.3361825;106.3698353;52;97
+744;Khách sạn Nhựt Nguyệt;Lê Thị Hồng Gấm;10.3492295;106.3401895;52;97
+745;Khách sạn Hùng Vương;166, Hung Vuong, TP. Bến Tre, Bến Tre, Bến Tre;10.2345808;106.3741617;52;100
+746;Khu nghỉ dưỡng Forever Green;883, 93000;10.3070416;106.2560309;52;100
+747;Green Homestay Bến Tre;324C, ấp 3, Bến Tre, Bến Tre, Bến Tre;10.2180439;106.3755552;52;100
+748;Diamond Star Hotel;140, Hùng Vương, TP. Bến Tre, Bến Tre, Bến Tre;10.2345808;106.3755082;52;100
+749;Mekong Home;Mekong Home, village de Phuoc Long, commune de Ninh Hai, district de Giong Trom, province de Ben Tre, Vietnam;10.157376;106.3892856;53;153
+750;Nhà cô tư(Anh Cường GĐV);RAI_50_BTRI_013;10.0567351;106.6295378;53;167
+751;Kim Thơ;1, Ngo Gia Tu;10.035186;105.7885932;55;289
+752;Ninh Kiều;2, Hai Bà Trưng, Ninh Kiều;10.0365391;105.7897525;55;289
+753;Cần Thơ Guest House;41, Châu Văn Liêm;10.0308207;105.7861673;55;289
+754;Hello 2 Hotel;31, Châu Văn Liêm;10.0307991;105.786389;55;289
+755;Tây Đô;61, Châu Văn Liêm;10.0308613;105.7856653;55;289
+756;Hậu Giang;27, Châu Văn Liêm;10.0307166;105.7869014;55;289
+757;Hotel XOAI;93, Mậu Thân, Ninh Kiểu, Cần Thơ;10.031168;105.7752943;55;289
+758;Khách Sạn Ngân Hà;39-41, Ngô Quyền, Cần Thơ;10.0339667;105.7874541;55;289
+759;Kim Lan;Nguyễn An Ninh;10.0315052;105.783856;55;289
+760;Huỳnh Long;Lý Tự Trọng;10.0352679;105.7789489;55;289
+761;Khách sạn DONA;Lô B TTTM Cái Khế, Ninh Kieu, CẦN THƠ;10.0464512;105.782082;55;289
+762;Khách Sạn Thanh Thủy;66-68, Hai Bà Trưng, Ninh Kiều, Cần Thơ, Can Tho;10.0333332;105.7881362;55;289
+763;Iris Hotel Can Tho;30 - 4, Cần Thơ;10.0267458;105.7762721;55;289
+764;Kim Khánh Hotel;A5-A6, Nguyễn Hiền, Nguyễn Văn Linh, Ninh Kiều, Cần Thơ;10.0248336;105.7578755;55;289
+765;Xuân Mai 3;60, Nguyễn An Ninh;10.0312196;105.7861583;55;289
+766;Nhà Trọ Sinh Viên Cô Bảy;51F7, 3 Tháng 2;10.0257635;105.7666601;55;289
+767;KHÁCH SẠN HẠNH PHÚC;75-77-79, Lý Hồng Thanh, Ninh Kiều, Cần Thơ, Cần Thơ;10.043166;105.7858234;55;289
+768;Nhà nghỉ Quỳnh Anh 3;N6, Đinh Công Tráng, 900000;10.0362282;105.7711004;55;289
+769;Nhà riêng Vĩnh Hoàng;Y26, Số 12, 270000;10.0132884;105.7930091;55;289
+770;Khách sạn Đông Hà;Trần Văn Khéo;10.046306;105.786597;55;289
+771;Khách sạn Hoilyday;Phạm Ngọc Thạch;10.0437941;105.7862752;55;289
+772;Khach san Cong Doan;Ninh Kiều;10.0407052;105.7940242;55;289
+773;BumBum Hostel;126, Lê Lai, Ninh Kiều, Cần Thơ;10.0323606;105.7804243;55;289
+774;Quách Xuyên;80 Lê Lai;10.03251;105.77943;55;289
+775;Kim Lân;138A, Nguyễn An Ninh;10.03122;105.78371;55;289
+776;Á Châu;91, Châu Văn Liêm;10.0324785;105.7849747;55;289
+777;Nhà trọ sinh viên Thành Phát;Ninh Kiều, Cần Thơ;10.0366881;105.7629117;55;289
+778;Hợp Thành 3;381M/14B, Nguyễn Văn Cừ;10.03354;105.76054;55;289
+779;Đăng Khoa;390Y/9, Nguyễn Văn Cừ;10.034719;105.7584353;55;289
+780;Ngọc Mai;397E/9 Nguyễn Văn Cừ;10.03497;105.75746;55;289
+781;Nhà nghỉ Kim Lộc;136-138, Cách Mạng Tháng 8;10.0510095;105.7745876;55;289
+782;TTC Hotel;2, Hai Bà Trưng, Ninh Kiều;10.0358613;105.7891613;55;289
+783;Nhà khách số 2;Hai Bà Trưng, Ninh Kiều, Cần Thơ;10.0300269;105.7879248;55;289
+784;Nesta Hotel;9C, Trần Phú, Ninh Kiều, Cần Thơ;10.0521372;105.789168;55;289
+785;Hưng Lợi;Nguyễn Văn Linh;10.0173912;105.7697157;55;289
+786;Sheraton Cần Thơ;209, 30 Tháng 4, Ninh Kiều, Cần Thơ;10.0242294;105.7744816;55;289
+787;Nhi;Trần Hoàng Na;10.0095795;105.7645227;55;289
+788;Nhà trọ Bà Năm;Hẻm 1;10.0212912;105.7641757;55;289
+789;Khách Sạn Tân Vạn Xuân;149 30 Tháng 4, Hưng Lợi, Ninh Kiều, Cần Thơ, Việt Nam;10.0141476;105.7624251;55;289
+790;Khách Sạn Thanh Kiều;44 30 THÁNG 4, Hưng Lợi, Ninh Kiều, Cần Thơ, Việt Nam;10.0123409;105.7598931;55;289
+791;Enjoy Mekong Hostel;1 1/4, Ngô Văn Sở;10.0336504;105.7859777;55;289
+792;Gingko Hostel&Coffee;149/1, Trần Văn Khéo;10.0467301;105.7864135;55;289
+793;Nhà nghỉ Phong Lan;11/30D, Hẻm 11 Mậu Thân, 90000;10.032917;105.7726797;55;289
+794;Hotel 17;17, Nguyễn An Ninh, Ninh Kiều, Cần Thơ, Can Tho;10.030701;105.7874457;55;289
+795;Khách sạn MỸ NGỌC;25, Châu Văn Liêm, Ninh Kiều, Cần Thơ, Can Tho;10.0307394;105.7871732;55;289
+796;Hien Guesthouse II;106, Phan Đình Phùng, Ninh Kiều, Cần Thơ, Can Tho;10.0298804;105.7863406;55;289
+797;RUBYct HOTEL;34, Nguyễn An Ninh, Ninh Kiều, Cần Thơ, Can Tho;10.0310534;105.7871971;55;289
+798;Khách sạn Caravelle Cần Thơ;7, Lý Thường Kiệt, Ninh Kiều, Cần Thơ, Can Tho;10.0353007;105.7882527;55;289
+799;International Hotel;6-8-10-12, Hai Bà Trưng, Ninh Kiều, Cần Thơ;10.034713;105.7887395;55;289
+800;Khách sạn Hồng Phát;5, Thủ Khoa Huân, Ninh Kiều, Cần Thơ, Can Tho;10.0345057;105.7882675;55;289
+801;Nhà Khách Số 10;10, Thủ Khoa Huân, Ninh Kiều, Cần Thơ, Can Tho;10.0344647;105.7883613;55;289
+802;Chang's Hostel;47, Hem 14 Ly Tu Trong, Ninh Kiều, Cần Thơ, Cần Thơ;10.0350756;105.7807492;55;289
+803;Nhà Trọ Nguyễn Hoàng Thống;Mậu Thân, Ninh Kiều, Cần Thơ;10.0398194;105.7691465;55;289
+804;K2 Homestay & Coffee;60, Xô Viết Nghệ Tĩnh, 102000;10.0386403;105.7836715;55;289
+805;Hoa Anh;40, Ly Tu Trong;10.4556947;105.6389572;56;316
+806;Mong Yen Hotel;Phạm Hữu Lầu;10.426732;105.6358001;56;316
+807;Duyên Casa Hoà An Homestay;lê văn cưr;10.4708362;105.6078753;56;316
+808;nhà trọ Hoàng Nam;588, Nguyễn Sinh Sắc;10.2879058;105.7481231;56;318
+809;Nhà trọ Thủy Tiên;Quốc lộ 30, tổ 1, ấp 2, xã Mỹ Long, huyện Cao Lãnh, tỉnh Đồng Tháp.;10.3499759;105.7830045;56;318
+810;Khách sạn Thùy Linh;QL30, Mỹ Long, Cao Lãnh, Đồng Tháp.;10.351538;105.7826879;56;318
+812;Nhà trọ cô Chính;ĐT 850, Mỹ Long, Cao Lãnh, Đồng Tháp., 870000;10.3603922;105.7886574;56;318
+813;Út;tt mỹ luông;10.4941824;105.4985537;56;339
+814;Thành Trung 100k;chợ giồng găng, xã tân phước, huyện tân hồng, tỉnh đồng tháp;10.8197734;105.5172386;56;340
+815;Đông Phương;Lê Thị Hồng Gấm;10.8069126;105.3485602;56;347
+816;Thanh Van 2;398, Hoàng Diệu;10.6976264;105.1213641;57;371
+817;Hoa Mai;295, Nguyễn Văn Thoại;10.7051007;105.1132192;57;371
+818;Hạ Long;Tân Lộ Kiều Lương;10.6822198;105.0841764;57;371
+819;Phong Lan Guesthouse;450, Hoàng Diệu;10.6968797;105.1239574;57;371
+820;Kim Ngân;286;10.6962708;105.1004698;57;371
+821;Phú Sĩ Homestay Núi Cấm;Đường Ba Lưới, Tịnh Biên, An Giang;10.5062893;104.9957165;57;376
+822;Hiếu Nghĩa;Quốc lộ 91;10.3531203;105.4595084;57;391
+823;Amidi homestay and coffee;Nguyen Phi Khanh;10.377502;105.442246;57;391
+824;Phuong Hong Hotel;5, D Tu Do, Rach Gia;10.0115488;105.0788846;58;426
+825;BUI Hostel;236, Nguyến Hùng Son, 91000;10.0080524;105.0801758;58;426
+826;Gia phuc guesthouse;48, dang thuy tram, kp1;10.3800435;104.4862146;58;433
+827;Mai Spa;Tran Hung Dao;10.2025898;103.9626982;58;440
+828;Coi Nguon Resort;149, Trần Hưng Đạo, Phu Quoc, Duong Dong, Kien Giang;10.1929805;103.9674062;58;440
+829;Huong Giang Bungalows;Tan Hung Dao, Duong Dong, Phu Quoc Island;10.1961634;103.9653968;58;440
+830;Paradise Resort;143, Tran Hung Dao Street, Phu Quoc Island;10.1943746;103.967753;58;440
+831;Kim Hông Ngoc;Nguyễn Huệ, Dương Đông;10.2204491;103.9655405;58;440
+832;Saigon - Phu Quoc Resort & Spa;62, Trần Hưng Đạo;10.2084134;103.961314;58;440
+833;"HẠNH NGỌC RESORT;Hanh Ngoc Bungalow";155, Trần Hưng Đạo, Phu Quoc, Duong Dong, Kien Giang, 920000;10.1913418;103.9670551;58;440
+834;Long Beach Resort;Trần Hưng Đạo;10.1887859;103.9668526;58;440
+835;Lien Hiep Thanh Resort;118/12 Tran Hung Dao Street - 7 ward Duong Dong - Phu Quoc Island;10.1929933;103.9648874;58;440
+836;Quality Inn;103, Trần Hưng Đạo, Phu Quoc, Kien Giang, 920000;10.2034832;103.9646836;58;440
+837;88 Hilltop Hostel;Trần Hưng Đạo, Duong Dong, Kieng Gian;10.2090043;103.9661505;58;440
+838;Phu Quoc Eco Beach Resort (Orig Resort);Cua Duong;10.266;103.9291;58;440
+839;9 Station Hostel;91/1, Trần Hưng Đạo;10.2065474;103.9658624;58;440
+840;Lucky PhuQuoc Hotel;127D, Trần Hưng Đạo;10.198946;103.9685821;58;440
+841;Khách sạn Alanis Phú Quốc;96, Nguyễn Trung Trực, 10000;10.2223052;103.9625468;58;440
+842;Sea Sense Resort;1;10.2615591;103.933272;58;440
+843;Nha Nghi Thao van;17, Trần Hưng Đạo;10.2141132;103.9593163;58;440
+844;Trung Huynh Bungalow;Trần Hưng Đạo, Dương Đông;10.2001763;103.968525;58;440
+845;Sophi Hostel;32A, Bạch Đằng;10.2190332;103.9584579;58;440
+846;Golden Topaz Resort;tổ 7, đường Dinh Bà;10.2565582;103.9440485;58;440
+847;Boulevard Hotel;89, Tran Hung Dao;10.2054648;103.9640814;58;440
+848;Friends Gay Guesthouse & Bar;Duong 30/4 Hem Toa An, Dương Đông, Phu Quoc, 920000;10.2110051;103.9655542;58;440
+849;Canary Bungalow;100C/4, Trần Hưng Đạo, Phú Quốc, Phú Quốc, Kiên Giang;10.2001735;103.9644934;58;440
+850;Phoung Binh House;Alley 118, Alley 118, Tran Hung Dao Street;10.1949928;103.9638958;58;440
+851;Sophi Hostel 2;"76/4, 30/04 street;Đường 30/4, 92000";10.211223;103.9651781;58;440
+852;Mai Binh Phuong Bungalow;91/2D;10.2057599;103.9652943;58;440
+853;Axura Resort;101/5, Trần Hưng Đạo;10.2055989;103.9666595;58;440
+854;Hien Mien Bungalow;Quốc lộ 47;10.1913477;103.9713872;58;440
+855;Levan Hotel;Trần Hưng Đạo;10.2064837;103.9632533;58;440
+856;An Nhien retreat;Trần Hưng Đạo, Dương Tơ, Phú Quốc, Kiên Giang, 922210;10.1845303;103.9699297;58;440
+857;OYO 366 Amelia Hotel;88/1, Trần Hưng Đạo;10.2044399;103.9635936;58;440
+858;Thien Phu Nghia Guesthouse;174/1 - Duong 30/04;10.2167246;103.9711531;58;440
+859;Phú Vy Bungalows;Đường tỉnh 45;10.261248;103.9387498;58;440
+860;Sakura Mura Homestay;Ấp 5, Đường Bào, 92509;10.1402332;103.9940656;58;440
+861;Bon Bon Bungalow Phu Quoc;Hẻm 118 Trần Hưng Đạo, Dương Đông, Phú Quốc. 920000, Phu Quoc Island, Kien Giang, 920000;10.1949295;103.9646894;58;440
+862;MrSimple Home;Hem Chua Ong Cua Lap, Duong To, Phu Quoc, Kien Giang, 92500;10.1885905;103.9716653;58;440
+863;Rosetta Hotel Phu Quoc;127/2, Trần Hưng Đạo, Phú Quốc, Thành phố Phú Quốc, Kiên Giang, 92500;10.1989991;103.9685924;58;440
+864;Victoria Phu Quoc hotel;63, Trần Hưng Đạo;10.2106412;103.9612848;58;440
+865;Home Coffee shop Ty Uyen;Bến Tràm, Phú Quốc, Phú Quốc, Kiên Giang, 92500;10.2351195;104.0070334;58;440
+866;SK Boutique Hotel;SK Hotel,MP-135, Marina Square, BIM Group, Ấp Đường Bào, Dương Tơ, Phú Quốc, Kiên Gia, 92509;10.1098717;103.9875621;58;443
+867;Ha Tay;3, Đường tỉnh 975;10.1157158;103.9842833;58;443
+868;Khách Sạn Phùng Hưng;60-62, Nguyễn Văn Cừ, An Thoi;10.0183546;104.0151512;58;446
+869;Atina Boutique Homestay;19, Venice Street, An Thoi, Thành phố Phú Quốc, Kiên Giang;10.0308471;104.0054519;58;446
+870;La Festa Phu Quoc, Curio Collection by Hilton;Sunset Town, Thành phố Phú Quốc, Kiên Giang, 91000;10.0296551;104.0074053;58;446
+871;Phạm Út;Quốc lộ 63;9.6665958;105.129929;58;469
+872;Nguyen Shack - Mekong, Can Tho;185C, Ong Tim Bridge, Thanh My Area, Thuong Thanh Ward, Cai Rang District, Can Tho, Vietnam;9.9763101;105.7634502;59;481
+873;Song Ngư Pisces Homestay;113;9.997681;105.712346;59;481
+874;Villa My Long;Nguyen Van Cu Str.;10.0014477;105.696991;59;482
+875;Boutique lodge can tho homestay;61C, Đường;9.9742983;105.7131364;59;482
+876;Khách sạn ABC;22, Nguyễn Thái Học;10.2715198;105.5332029;59;504
+877;Le Phong;403;9.5887822;105.9759079;61;591
+878;Lan Anh;271, Nguyễn Văn Linh;9.5957528;105.9643973;61;591
+879;Khách Sạn Quốc Tế;179, Phan Ngọc Hiển;9.1743769;105.1576934;63;701
+880;Anh Nguyet hotel;207, Phan Ngọc Hiển, Phường 6, Cà Mau, Cà Mau;9.1744469;105.1582233;63;701
+881;Khách sạn Mường Thanh Luxury Cà Mau;Lô C3A - Khu Trung Tâm Hành Chính - Chính Trị Cà Mau, Đường số 1, Thành phố Cà Mau, Tỉnh Cà Mau;9.1893846;105.1412197;63;701

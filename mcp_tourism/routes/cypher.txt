@@ -1,0 +1,51 @@
+1. Tìm các tỉnh thuộc vùng miền
+MATCH (p:Province)-[:IN_REGION]->(r:Region)
+WHERE r.name CONTAINS $regionName
+RETURN p.name AS `Tỉnh/Thành`, p.type AS `Loại`, p.population AS `Dân số`, p.areaKm2 AS `Diện tích (km²)`
+ORDER BY p.name
+$regionName gồm: Bắc Bộ,Trung Bộ, Nam Bộ. Ví dụ: $regionName = 'Bắc Bộ'
+2. Lấy các điểm du lịch trong một tỉnh
+MATCH (d:Destination)-[:IN_PROVINCE]->(p:Province)
+WHERE p.name CONTAINS $provinceName
+RETURN d.name AS `Địa điểm`, d.category AS `Loại hình`, d.description AS `Mô tả`, p.name AS `Tỉnh`
+ORDER BY d.name
+$provinceName là 63 tỉnh thành của Việt Nam, ví dụ $provinceName = 'Đà Nẵng'
+3. Lấy khách sạn trong tỉnh hoặc vùng
+MATCH (h:Hotel)-[:IN_PROVINCE]->(p:Province)-[:IN_REGION]->(r:Region)
+WHERE p.name CONTAINS $provinceName OR r.name CONTAINS $regionName
+RETURN h.name AS `Khách sạn`, h.stars AS `Sao`, h.priceRange AS `Giá`, p.name AS `Tỉnh`, r.name AS `Vùng`
+ORDER BY h.stars DESC
+4. Tìm nhà hàng trong tỉnh
+MATCH (res:Restaurant)-[:IN_PROVINCE]->(p:Province)
+WHERE p.name CONTAINS $provinceName
+RETURN res.name AS `Nhà hàng`, res.cuisine AS `Ẩm thực`, res.averagePrice AS `Giá trung bình`, p.name AS `Tỉnh`
+ORDER BY res.averagePrice DESC
+5. Lễ hội theo tỉnh hoặc tháng
+MATCH (f:Festival)-[:IN_PROVINCE]->(p:Province)
+WHERE p.name CONTAINS $provinceName OR f.month CONTAINS $month
+RETURN f.name AS `Lễ hội`, f.month AS `Tháng`, f.description AS `Mô tả`, p.name AS `Tỉnh`
+ORDER BY f.month
+6. Hoạt động du lịch theo tỉnh hoặc vùng
+MATCH (a:Activity)-[:IN_PROVINCE]->(p:Province)-[:IN_REGION]->(r:Region)
+WHERE p.name CONTAINS $provinceName OR r.name CONTAINS $regionName
+RETURN a.name AS `Hoạt động`, a.description AS `Mô tả`, p.name AS `Tỉnh`, r.name AS `Vùng`
+7. Tổng hợp tất cả nội dung du lịch của một tỉnh
+MATCH (p:Province {name: $provinceName})
+OPTIONAL MATCH (d:Destination)-[:IN_PROVINCE]->(p)
+OPTIONAL MATCH (h:Hotel)-[:IN_PROVINCE]->(p)
+OPTIONAL MATCH (res:Restaurant)-[:IN_PROVINCE]->(p)
+OPTIONAL MATCH (f:Festival)-[:IN_PROVINCE]->(p)
+OPTIONAL MATCH (a:Activity)-[:IN_PROVINCE]->(p)
+RETURN p.name AS `Tỉnh`,
+       collect(DISTINCT d.name) AS `Địa điểm du lịch`,
+       collect(DISTINCT h.name) AS `Khách sạn`,
+       collect(DISTINCT res.name) AS `Nhà hàng`,
+       collect(DISTINCT f.name) AS `Lễ hội`,
+       collect(DISTINCT a.name) AS `Hoạt động`
+8. Liệt kê tỉnh mới hình thành từ tỉnh cũ
+MATCH (new:provinces_new)-[:FORMED_FROM]->(old:Province)
+RETURN old.name AS `Tỉnh cũ`, new.center AS `Trung tâm mới`, new.area_km2 AS `Diện tích`, new.populat
+9. Liên kết tỉnh cũ và tỉnh mới
+MATCH (new:provinces_new)-[:FORMED_FROM]->(old:Province)
+RETURN old.name AS `Tỉnh cũ`, new.center AS `Trung tâm`, new.area_km2 AS `Diện tích`, new.population AS `Dân số`
+ORDER BY new.population DESC

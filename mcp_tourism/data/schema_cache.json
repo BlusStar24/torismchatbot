@@ -1,0 +1,497 @@
+{
+  "nodes": [
+    "Country",
+    "Destination",
+    "Hotel",
+    "Province",
+    "Region",
+    "Restaurant",
+    "Activity",
+    "Festival",
+    "provinces_new"
+  ],
+  "relationships": [
+    "IN_PROVINCE",
+    "IN_DESTINATION",
+    "IN_REGION",
+    "IN_COUNTRY",
+    "IN_ACTIVITY",
+    "FORMED_FROM",
+    "AT_DESTINATION"
+  ],
+  "node_properties": [
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "destinationId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "category",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "description",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "latitude",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "longitude",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "address",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "image_url",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Destination`",
+      "propertyName": "address_new",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "latitude",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "longitude",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "hotelId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "address",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Hotel`",
+      "propertyName": "destination_id",
+      "propertyTypes": [
+        "Boolean"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "provinceId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "population",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "areaKm2",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "type",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Province`",
+      "propertyName": "region_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Region`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Region`",
+      "propertyName": "description",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Region`",
+      "propertyName": "regionId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Region`",
+      "propertyName": "country_id",
+      "propertyTypes": [
+        "Boolean"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "category",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "description",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "address",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "restaurantId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "cuisine",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "averagePrice",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "restaurant_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "url-image",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "average_rating",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "city",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Restaurant`",
+      "propertyName": "time",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "destinationId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "description",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "activityId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "destination_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "image_url",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Activity`",
+      "propertyName": "activity_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "description",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "festivalId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "month",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "destination_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Festival`",
+      "propertyName": "url-image",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`provinces_new`",
+      "propertyName": "population",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`provinces_new`",
+      "propertyName": "new_province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`provinces_new`",
+      "propertyName": "old_province_id",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`provinces_new`",
+      "propertyName": "area_km2",
+      "propertyTypes": [
+        "Double"
+      ]
+    },
+    {
+      "nodeType": ":`provinces_new`",
+      "propertyName": "center",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Country`",
+      "propertyName": "countryId",
+      "propertyTypes": [
+        "Long"
+      ]
+    },
+    {
+      "nodeType": ":`Country`",
+      "propertyName": "name",
+      "propertyTypes": [
+        "String"
+      ]
+    },
+    {
+      "nodeType": ":`Country`",
+      "propertyName": "isoCode",
+      "propertyTypes": [
+        "String"
+      ]
+    }
+  ],
+  "relationship_properties": [
+    {
+      "relType": ":`IN_PROVINCE`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`IN_DESTINATION`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`IN_REGION`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`IN_COUNTRY`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`IN_ACTIVITY`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`FORMED_FROM`",
+      "propertyName": null,
+      "propertyTypes": null
+    },
+    {
+      "relType": ":`AT_DESTINATION`",
+      "propertyName": null,
+      "propertyTypes": null
+    }
+  ],
+  "total_nodes": 9,
+  "total_relationships": 7
+}

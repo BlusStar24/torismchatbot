@@ -1,0 +1,768 @@
+"activity_id";"name";"description";"destination_id";"province_id"
+1;"Tham quan di tích lịch sử Dinh Độc Lập";"Dinh thự lịch sử từng là nơi làm việc của Tổng thống Việt Nam Cộng hòa, nay là bảo tàng.";14;50
+2;"Tham quan Bảo tàng Chứng tích Chiến tranh";"Bảo tàng trưng bày hiện vật, hình ảnh về chiến tranh Việt Nam và hậu quả của nó.";15;50
+3;"Tham quan Bưu điện Trung tâm Sài Gòn";"Tòa nhà bưu điện cổ kính với kiến trúc Pháp, bên trong có nhiều bức tranh tường và cửa hàng lưu niệm.";16;50
+4;"Tham quan Nhà thờ Đức Bà Sài Gòn";"Công trình kiến trúc cổ điển mang đậm phong cách Gothic, biểu tượng tôn giáo và văn hóa nổi bật giữa trung tâm Thành phố Hồ Chí Minh.";4;50
+5;"Khám phá địa đạo Củ Chi";"Trải nghiệm hệ thống hầm ngầm lịch sử dưới lòng đất, tìm hiểu cuộc sống và chiến đấu của quân dân Việt Nam trong thời kỳ kháng chiến.";17;50
+6;"Tham quan chợ Bến Thành";"Ngôi chợ nổi tiếng bậc nhất Sài Gòn với không khí nhộn nhịp, đa dạng mặt hàng từ ẩm thực, thời trang đến đặc sản địa phương.";10;50
+7;"Khám phá Khu du lịch văn hóa Suối Tiên";"Khu phức hợp vui chơi giải trí kết hợp yếu tố văn hóa dân gian Việt Nam, nổi bật với công viên nước và tượng thần khổng lồ.";18;50
+8;"Mua sắm tại Trung tâm thương mại Saigon Centre";"Tổ hợp mua sắm và giải trí cao cấp tọa lạc tại trung tâm quận 1, nơi quy tụ nhiều thương hiệu quốc tế và nhà hàng sang trọng.";26;50
+9;"Vui chơi tại Công viên Văn hóa Đầm Sen";"Công viên giải trí nổi tiếng với hồ nước, vườn cây xanh, khu trò chơi cảm giác mạnh và công viên nước hiện đại.";11;50
+10;"Trải nghiệm du thuyền trên sông Sài Gòn";"Tận hưởng khung cảnh lung linh của thành phố về đêm khi lênh đênh trên dòng sông Sài Gòn, thưởng thức ẩm thực và âm nhạc.";22;50
+11;"Khám phá Khu vui chơi tuyết Snow Town";"Địa điểm độc đáo tái hiện không gian tuyết trắng giữa lòng Sài Gòn, nơi du khách có thể trượt tuyết và vui chơi trong khí hậu lạnh giá.";34;50
+12;"Tham quan Thảo cầm viên Sài Gòn";"Một trong những vườn thú lâu đời nhất châu Á, nơi bảo tồn nhiều loài động, thực vật quý hiếm giữa không gian xanh mát.";6;50
+13;"Thư giãn tại Bến Bạch Đằng";"Điểm dạo mát ven sông với bến tàu, không gian check-in hiện đại và các nhà hàng ven bờ sông lý tưởng để ngắm cảnh hoàng hôn.";13;50
+14;"Khám phá Làng du lịch Thiềng Liềng, Thạnh An, Cần Giờ";"Ngôi làng yên bình giữa vùng sông nước Cần Giờ, nổi tiếng với nghề làm muối và trải nghiệm du lịch sinh thái địa phương.";28;50
+15;"Dạo chơi Phố đi bộ Nguyễn Huệ";"Con phố trung tâm sôi động nhất Sài Gòn, nơi tổ chức sự kiện, biểu diễn nghệ thuật và là điểm hẹn của giới trẻ mỗi tối.";23;50
+16;"Khám phá Phố Tây Bùi Viện";"Khu phố náo nhiệt với quán bar, nhà hàng, và hoạt động giải trí thâu đêm suốt sáng, thu hút đông đảo du khách quốc tế.";24;50
+17;"Tham quan Nhà hát Lớn Thành phố Hồ Chí Minh";"Công trình kiến trúc Pháp cổ điển nằm giữa trung tâm quận 1, nơi diễn ra các buổi biểu diễn nghệ thuật đẳng cấp.";31;50
+18;"Tham quan Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh";"Bảo tàng lưu giữ nhiều tác phẩm nghệ thuật quý giá của Việt Nam và thế giới, đặt trong tòa nhà kiến trúc Pháp cổ tuyệt đẹp.";32;50
+19;"Xem biểu diễn tại Nhà hát Múa rối nước Rồng Vàng";"Thưởng thức nghệ thuật múa rối nước truyền thống Việt Nam, kết hợp âm nhạc dân tộc và kỹ thuật biểu diễn tinh tế.";33;50
+20;"Ngắm cảnh tại Bitexco Financial Tower";"Tòa nhà chọc trời biểu tượng của thành phố với đài quan sát cao, nơi du khách có thể chiêm ngưỡng toàn cảnh Sài Gòn.";20;50
+21;"Ngắm cảnh từ Landmark 81";"Tòa nhà cao nhất Việt Nam với khu mua sắm, ẩm thực và đài quan sát SkyView tuyệt đẹp nhìn ra sông Sài Gòn.";21;5022;"Du ngoạn và ẩm thực trên sông Sài Gòn";"Thưởng thức bữa tối lãng mạn hoặc ngắm cảnh hoàng hôn trên các du thuyền di chuyển dọc theo sông Sài Gòn.";13;50
+23;"Tham quan di tích lịch sử tại Nhà Thờ Đức Bà";"Tìm hiểu lịch sử – kiến trúc tại Nhà Thờ Đức Bà.";4;50
+24;"Tham quan bảo tàng tại Bảo tàng Tôn Đức Thắng";"Khám phá các trưng bày chuyên đề tại Bảo tàng Tôn Đức Thắng.";5;50
+25;"Check-in kiến trúc tại Làng du lịch Thiềng Liềng, Thạnh An, Cần Giờ";"Chụp ảnh và tìm hiểu kiến trúc độc đáo của Làng du lịch Thiềng Liềng, Thạnh An, Cần Giờ.";6;50
+26;"Cầu nguyện – nghi lễ tại Khu du lịch văn hoá Suối Tiên";"Dâng hương, dự thánh lễ và hoạt động tâm linh tại Khu du lịch văn hoá Suối Tiên.";7;50
+27;"Mua sắm – chợ truyền thống tại Chùa Giác Lâm";"Khám phá đặc sản địa phương, ẩm thực đường phố tại Chùa Giác Lâm.";8;50
+28;"Mua sắm – trung tâm thương mại tại Nhà thờ Tân Định";"Trải nghiệm mua sắm – giải trí trong nhà tại Nhà thờ Tân Định.";9;50
+29;"Vui chơi – giải trí tại Chợ Bến Thành";"Tham gia trò chơi, công viên nước, rạp chiếu tại Chợ Bến Thành.";10;50
+30;"Công viên – không gian xanh tại Công viên nước Đầm Sen";"Tản bộ, picnic và các hoạt động ngoài trời tại Công viên nước Đầm Sen.";12;50
+31;"Thiên nhiên – sinh thái tại Bến Bạch Đằng";"Khám phá hệ sinh thái, hoạt động dã ngoại tại Bến Bạch Đằng.";13;50
+32;"Biển – đảo Cần Giờ tại Dinh Độc Lập";"Tắm biển, hải sản và tham quan làng chài tại Dinh Độc Lập.";14;50
+33;"Ẩm thực – phố tại Bưu điện Trung tâm Sài Gòn";"Dạo phố và thưởng thức ẩm thực đặc trưng quanh Bưu điện Trung tâm Sài Gòn.";15;50
+34;"Tham quan kiến trúc cổ tại Bưu điện Trung tâm Sài Gòn";"Chiêm ngưỡng kiến trúc Pháp cổ và lưu lại những bức ảnh đẹp tại Bưu điện Trung tâm Sài Gòn.";16;50
+35;"Tham quan di tích lịch sử tại Địa đạo Củ Chi";"Tìm hiểu hệ thống đường hầm và câu chuyện chiến tranh hào hùng tại Địa đạo Củ Chi.";17;50
+36;"Mua sắm và khám phá văn hóa tại Chợ Bình Tây";"Trải nghiệm không khí buôn bán nhộn nhịp, mua sắm đặc sản và hàng thủ công tại Chợ Bình Tây.";18;50
+37;"Cầu nguyện – chiêm bái tại Chùa Vĩnh Nghiêm";"Dâng hương, tham quan kiến trúc Phật giáo và tìm bình yên tại Chùa Vĩnh Nghiêm.";19;50
+38;"Ngắm cảnh thành phố từ Bitexco Financial Tower";"Chiêm ngưỡng toàn cảnh Sài Gòn từ đài quan sát Skydeck của Bitexco Financial Tower.";20;50
+39;"Ngắm cảnh – check-in tại Landmark 81";"Chụp ảnh và thưởng thức cảnh quan thành phố từ tòa nhà cao nhất Việt Nam – Landmark 81.";21;50
+40;"Du ngoạn và ẩm thực trên sông Sài Gòn";"Thưởng thức bữa tối và ngắm cảnh thành phố lung linh trên du thuyền sông Sài Gòn.";22;50
+41;"Trải nghiệm không khí sôi động tại Phố đi bộ Nguyễn Huệ";"Hòa mình vào không gian hiện đại, ánh sáng và âm nhạc tại trung tâm thành phố.";23;50
+42;"Khám phá cuộc sống về đêm tại Phố Tây Bùi Viện";"Trải nghiệm văn hóa giải trí, âm nhạc và ẩm thực sôi động tại Phố Tây Bùi Viện.";24;50
+43;"Vui chơi – giải trí tại Khu du lịch văn hóa Suối Tiên";"Tham gia các trò chơi, công trình tâm linh và hoạt động văn hóa đặc sắc tại Suối Tiên.";25;50
+44;"Mua sắm – giải trí tại Saigon Centre";"Trải nghiệm không gian mua sắm cao cấp, ẩm thực và thương hiệu quốc tế tại Saigon Centre.";26;50
+45;"Khám phá thiên nhiên tại Rừng Sác Cần Giờ";"Tham quan khu dự trữ sinh quyển và trải nghiệm môi trường rừng ngập mặn độc đáo.";27;50
+46;"Tham quan – tìm hiểu động vật tại Thảo cầm viên Sài Gòn";"Khám phá thế giới động – thực vật và tận hưởng không gian xanh giữa lòng thành phố.";28;50
+47;"Thư giãn tại Khu du lịch Bình Quới";"Tận hưởng không gian xanh, ẩm thực miền quê và các hoạt động ngoài trời tại Bình Quới.";29;50
+48;"Tham quan – tìm hiểu tại Thảo cầm viên";"Khám phá vườn thú cổ nhất Việt Nam và các loài cây quý hiếm giữa trung tâm TP.HCM.";30;50
+49;"Thưởng thức nghệ thuật tại Nhà hát lớn Thành phố Hồ Chí Minh";"Xem các buổi biểu diễn âm nhạc, ballet và sân khấu nghệ thuật trong công trình kiến trúc cổ kính.";31;50
+50;"Tham quan bảo tàng tại Bảo tàng Mỹ thuật TP.HCM";"Chiêm ngưỡng các tác phẩm hội họa, điêu khắc và kiến trúc Pháp tại Bảo tàng Mỹ thuật.";32;50
+51;"Xem biểu diễn Múa rối nước Rồng Vàng";"Thưởng thức loại hình nghệ thuật dân gian đặc sắc của Việt Nam tại sân khấu Rồng Vàng.";33;50
+52;"Vui chơi – giải trí tại Khu tuyết Snow Town";"Trải nghiệm tuyết nhân tạo, trượt băng và chụp ảnh giữa không gian mùa đông độc đáo.";34;50
+53;"Tản bộ và thư giãn tại Công viên Tao Đàn";"Hít thở không khí trong lành, ngắm hoa và tham gia các hoạt động cộng đồng tại Công viên Tao Đàn.";35;50
+54;"Cầu nguyện – nghi lễ tại Chùa Bà Thiên Hậu";"Tham quan ngôi chùa cổ của cộng đồng người Hoa, chiêm bái và dâng hương cầu bình an, đặc biệt vào dịp Lễ hội Vía Bà tháng 3 Âm lịch.";36;50
+55;"Tản bộ – sự kiện tại Công viên 23/9";"Thư giãn trong không gian xanh giữa trung tâm thành phố, nơi thường diễn ra các lễ hội và sự kiện lớn như Ngày hội Du lịch TP.HCM.";37;50
+56;"Tham quan di tích Lăng Ông Bà Chiểu";"Khám phá công trình thờ Tả quân Lê Văn Duyệt, tìm hiểu nghi lễ tế lễ truyền thống và thưởng thức nghệ thuật hát bội mỗi dịp lễ giỗ.";38;50
+57;"Tham quan di tích Lăng Ông Thủy Tướng Cần Giờ";"Tìm hiểu về lễ hội Nghinh Ông – di sản văn hóa phi vật thể quốc gia, tôn vinh văn hóa ngư dân miền biển tại Cần Giờ.";39;50
+58;"Trải nghiệm – check-in tại khu vực trung tâm Quận 1";"Khám phá nhịp sống hiện đại của Sài Gòn, check-in tại Nhà hát Thành phố, Phố đi bộ Nguyễn Huệ – điểm đến sôi động nhất thành phố.";40;50
+59;"Khám phá sinh thái tại Rừng Tràm Tân Lập";"Đi thuyền xuyên rừng tràm, ngắm cảnh thiên nhiên miền Tây và chụp ảnh check-in nổi tiếng tại cầu tre xuyên rừng.";41;51
+60;"Tham quan du lịch sinh thái tại Làng Nổi Tân Lập";"Trải nghiệm cuộc sống sông nước miền Tây, đi xuồng, ngắm sen và thưởng thức đặc sản địa phương trong không gian sinh thái yên bình.";42;51
+61;"Tham quan di tích Nhà Trăm Cột";"Chiêm ngưỡng kiến trúc cổ độc đáo với hàng trăm cột gỗ quý và tìm hiểu đời sống văn hóa truyền thống vùng Nam Bộ.";43;51
+62;"Cầu nguyện – chiêm bái tại Chùa Tôn Thạnh";"Viếng ngôi chùa cổ nổi tiếng, nơi Nguyễn Đình Chiểu từng dạy học và sáng tác văn thơ yêu nước.";44;51
+63;"Tham quan bảo tàng tại Bảo tàng Long An";"Khám phá lịch sử và văn hóa của tỉnh Long An qua các hiện vật khảo cổ và trưng bày dân tộc học đặc sắc.";45;51
+64;"Tản bộ – thư giãn tại Công viên TP. Tân An";"Thư giãn, hóng mát và tham gia các hoạt động vui chơi, giải trí trong không gian xanh giữa trung tâm thành phố Tân An.";46;51
+65;"Tham quan cảnh quan tại Hồ Nước Ngọt";"Tản bộ, ngắm cảnh và thư giãn bên mặt hồ trong xanh – điểm đến lý tưởng cho người dân Tân An vào mỗi buổi chiều.";47;51
+66;"Cầu nguyện – chiêm bái tại Chùa Thiên Phước";"Viếng chùa Thiên Phước để cầu bình an, tìm sự tĩnh tâm giữa không gian Phật giáo thanh tịnh.";48;51
+67;"Tham quan kiến trúc tại Nhà Thờ Tân An";"Chiêm ngưỡng công trình kiến trúc Công giáo cổ kính, biểu tượng tôn giáo và văn hóa của thành phố Tân An.";49;51
+68;"Mua sắm tại Chợ Tân An";"Khám phá nhịp sống buôn bán sôi động, mua sắm đặc sản và thưởng thức ẩm thực địa phương trong khu chợ trung tâm.";51;51
+69;"Tham quan di tích tại Khu Tưởng Niệm Nguyễn Thông";"Tìm hiểu cuộc đời, sự nghiệp của nhà văn hóa Nguyễn Thông và tham quan khu tưởng niệm danh nhân của Long An.";52;51
+70;"Cầu nguyện – chiêm bái tại Chùa Phước Lâm";"Tham quan ngôi chùa Phật giáo lâu đời, hòa mình vào không gian thanh tịnh và nét văn hóa tâm linh đặc trưng.";53;51
+71;"Cầu nguyện – chiêm bái tại Chùa Long Thạnh";"Viếng chùa Long Thạnh – ngôi chùa cổ kính ở huyện Cần Giuộc, nổi tiếng với kiến trúc mái ngói cong đặc trưng Nam Bộ.";54;51
+72;"Tham quan kiến trúc tại Nhà Thờ Cần Giuộc";"Tìm hiểu công trình kiến trúc Gothic độc đáo, nơi sinh hoạt tôn giáo của cộng đồng Công giáo Cần Giuộc.";55;51
+73;"Cầu nguyện – chiêm bái tại Chùa Phước Tường";"Tham quan ngôi chùa nằm giữa vùng quê yên bình, cảm nhận không gian thanh tịnh và lòng hiếu hòa của người dân địa phương.";56;51
+74;"Mua sắm tại Chợ Cần Giuộc";"Khám phá chợ trung tâm của huyện, nơi bày bán đa dạng sản phẩm từ nông sản, hải sản đến đặc sản vùng sông nước.";57;51
+75;"Tham quan tại Cảng Hiệp Phước";"Tận mắt chiêm ngưỡng hoạt động giao thương đường thủy tấp nập và ngắm hoàng hôn trên sông Soài Rạp.";58;51
+76;"Cầu nguyện – chiêm bái tại Chùa Bửu Lâm";"Tham quan ngôi chùa cổ linh thiêng tại trung tâm Tân An, nơi người dân thường đến hành lễ vào dịp đầu năm.";59;51
+77;"Tham quan di tích tại Đình Tân An";"Tìm hiểu nét văn hóa tín ngưỡng dân gian qua lễ hội đình làng truyền thống, nơi thờ các vị tiền hiền khai khẩn đất Tân An.";60;51
+78;"Tản bộ – thư giãn tại Công viên Văn Hóa Cần Đước";"Thư giãn, dạo chơi trong công viên trung tâm huyện Cần Đước – điểm sinh hoạt cộng đồng xanh mát.";61;51
+79;"Mua sắm tại Chợ Cần Đước";"Khám phá không khí nhộn nhịp của khu chợ truyền thống, nơi bày bán nhiều món ăn dân dã và sản vật địa phương.";62;51
+80;"Tham quan di tích tại Đình Long Sơn";"Chiêm ngưỡng kiến trúc đình làng cổ và tham gia lễ hội cúng đình mang đậm nét văn hóa vùng Đồng bằng sông Cửu Long.";63;51
+81;"Chiêm bái – lễ hội tại Miếu Bà Kim Sơn";"Tham quan ngôi miếu cổ linh thiêng thờ Bà Kim Sơn – điểm đến tâm linh quen thuộc của người dân Long An.";64;51
+82;"Tham quan di tích lịch sử tại Đồn Rạch Cát";"Khám phá pháo đài cổ do người Pháp xây dựng hơn 100 năm trước – công trình quân sự nổi bật của miền Nam.";65;51
+83;"Tham quan kiến trúc tại Nhà Thờ Thủ Thừa";"Chiêm ngưỡng kiến trúc cổ kính của nhà thờ Công giáo trung tâm huyện Thủ Thừa, nơi gắn liền với sinh hoạt tôn giáo của người dân.";66;51
+84;"Cầu nguyện – chiêm bái tại Chùa Pháp Bảo";"Tham quan chùa Pháp Bảo – trung tâm Phật giáo lớn của tỉnh Long An, nơi diễn ra nhiều hoạt động Phật sự và khóa lễ hằng năm.";67;51
+85;"Mua sắm tại Chợ Bến Lức";"Khám phá khu chợ trung tâm sôi động của huyện Bến Lức, nơi bày bán đủ loại hàng hóa và đặc sản địa phương.";68;51
+86;"Tham quan kiến trúc tại Nhà Thờ Bến Lức";"Chiêm ngưỡng kiến trúc Công giáo đặc trưng và hòa mình vào không gian tôn nghiêm giữa thị trấn Bến Lức.";69;51
+87;"Tản bộ – thư giãn tại Công viên Riverside Bến Lức";"Ngắm cảnh sông Vàm Cỏ Đông, dạo mát và tận hưởng không khí trong lành tại công viên ven sông hiện đại.";71;51
+88;"Cầu nguyện – chiêm bái tại Chùa Long Phước";"Viếng ngôi chùa Phật giáo yên tĩnh giữa vùng quê Bến Lức, tìm lại sự bình an và tĩnh tại trong tâm hồn.";72;51
+89;"Cầu nguyện – chiêm bái tại Chùa Vĩnh Phong";"Tham quan ngôi chùa cổ kính giữa khung cảnh đồng quê thanh bình, lắng nghe tiếng chuông chùa vang vọng.";73;51
+90;"Tham quan di tích tại Đình Bình Đức";"Khám phá kiến trúc đình làng truyền thống và tìm hiểu phong tục lễ hội dân gian của người dân Bến Lức.";74;51
+91;"Cầu nguyện – chiêm bái tại Chùa Linh Sơn";"Viếng chùa Linh Sơn ở Đức Hòa, nơi nổi tiếng linh thiêng với các lễ hội và nghi thức Phật giáo đặc sắc.";76;51
+92;"Mua sắm tại Chợ Đức Hòa";"Trải nghiệm không khí nhộn nhịp của khu chợ trung tâm huyện Đức Hòa – nơi giao thoa giữa văn hóa đô thị và nông thôn.";77;51
+93;"Tham quan kiến trúc tại Nhà Thờ Đức Hòa";"Chiêm ngưỡng công trình kiến trúc Công giáo trang nghiêm và tham gia các buổi lễ thánh yên bình.";78;51
+94;"Tản bộ – thư giãn tại Công viên Đức Hòa";"Không gian xanh mát, thích hợp để dạo chơi, chụp ảnh và sinh hoạt cộng đồng giữa trung tâm huyện.";79;51
+95;"Cầu nguyện – chiêm bái tại Chùa Hưng Phước";"Tham quan ngôi chùa lớn của huyện Đức Hòa, nơi người dân thường đến cầu an và làm công quả.";80;51
+96;"Cầu nguyện – chiêm bái tại Chùa Tân Mỹ";"Viếng ngôi chùa cổ ở xã Tân Mỹ, hòa mình trong tiếng kinh kệ và không khí thanh tịnh đặc trưng miền quê Nam Bộ.";81;51
+97;"Tham quan di tích tại Đình Đức Hòa Thượng";"Tìm hiểu về lịch sử và tín ngưỡng dân gian qua kiến trúc đình làng Đức Hòa Thượng.";82;51
+98;"Mua sắm tại Chợ Hậu Nghĩa";"Khám phá không khí chợ huyện náo nhiệt, thưởng thức ẩm thực bình dân và mua sắm hàng hóa địa phương.";84;51
+99;"Tham quan kiến trúc tại Nhà Thờ Hậu Nghĩa";"Tham dự thánh lễ và chiêm ngưỡng kiến trúc trang nghiêm của nhà thờ trung tâm huyện Đức Hòa.";85;51
+100;"Cầu nguyện – chiêm bái tại Chùa Long Khánh";"Viếng chùa Long Khánh cổ kính, chiêm ngưỡng tượng Phật và tìm lại sự thanh thản giữa lòng thị trấn.";86;51
+101;"Tản bộ – thư giãn tại Công viên Hậu Nghĩa";"Không gian sinh hoạt cộng đồng lý tưởng, nơi người dân thư giãn và tổ chức các hoạt động ngoài trời.";87;51
+102;"Cầu nguyện – chiêm bái tại Chùa Phước Điền";"Viếng chùa Phước Điền để cầu phúc, chiêm ngưỡng kiến trúc cổ và tận hưởng khung cảnh yên bình.";88;51
+103;"Tham quan di tích tại Đình Thủ Thừa";"Khám phá đình làng cổ với kiến trúc truyền thống, nơi diễn ra lễ hội văn hóa lớn của huyện Thủ Thừa.";89;51
+104;"Mua sắm tại Chợ Thủ Thừa";"Tham quan khu chợ trung tâm huyện, nơi người dân buôn bán tấp nập và lưu giữ nét văn hóa chợ quê.";90;51
+105;"Tham quan kiến trúc tại Nhà Thờ Long Thạnh";"Chiêm ngưỡng nhà thờ Công giáo cổ kính, nơi sinh hoạt tôn giáo và gặp gỡ của cộng đồng địa phương.";91;51
+106;"Mua sắm tại Chợ Thạnh Hóa";"Dạo quanh khu chợ trung tâm huyện Thạnh Hóa, thưởng thức ẩm thực địa phương và tìm hiểu văn hóa miền sông nước.";92;51
+107;"Ngắm cảnh sông tại Điểm Nhìn Sông Vàm Cỏ Tây";"Chiêm ngưỡng dòng sông hiền hòa, chụp ảnh và thư giãn trong không gian thiên nhiên thoáng đãng.";93;51
+108;"Mua sắm tại Chợ Vĩnh Hưng";"Tham quan chợ trung tâm vùng biên, nơi người dân trao đổi hàng hóa nông sản và sản phẩm thủ công đặc trưng.";95;51
+109;"Mua sắm và trải nghiệm tại Chợ Nổi Cái Bè";"Khám phá chợ nổi trên sông – nét văn hóa độc đáo của miền Tây, nơi buôn bán tấp nập bằng ghe thuyền.";96;52
+110;"Tham quan kiến trúc tại Nhà Thờ Chánh Tòa Mỹ Tho";"Chiêm ngưỡng kiến trúc Gothic cổ kính, biểu tượng tôn giáo và văn hóa đặc sắc của Tiền Giang.";97;52
+111;"Cầu nguyện – chiêm bái tại Chùa Vĩnh Tràng";"Viếng ngôi chùa cổ nổi tiếng với kiến trúc pha trộn Á – Âu và tượng Phật khổng lồ giữa khuôn viên xanh mát.";98;52
+112;"Khám phá sinh thái tại Cù Lao Thới Sơn";"Trải nghiệm du lịch miệt vườn, đi xuồng trên rạch, thưởng thức trái cây và đờn ca tài tử trên Cù Lao Thới Sơn.";99;52
+113;"Tham quan di tích tại Đình Long Hưng";"Tìm hiểu kiến trúc đình làng cổ kính và giá trị văn hóa lịch sử của vùng Châu Thành, Tiền Giang.";100;52
+114;"Khám phá trung tâm dược liệu Trại Rắn Đồng Tâm";"Tham quan trung tâm nuôi rắn lớn nhất Việt Nam, tìm hiểu về y học dược liệu và động vật quý hiếm.";101;52
+115;"Trải nghiệm miệt vườn Cái Bè";"Dạo vườn cây trái sum suê, hái trái tại chỗ và thưởng thức ẩm thực dân dã đặc trưng miền Tây.";102;52
+116;"Tản bộ – thư giãn tại Công viên Lạc Hồng";"Thư giãn trong không gian xanh giữa lòng thành phố Mỹ Tho, nơi thường tổ chức các hoạt động cộng đồng.";103;52
+117;"Cầu nguyện – chiêm bái tại Chùa Bửu Lâm";"Tham quan ngôi chùa Phật giáo yên bình, chiêm ngưỡng kiến trúc cổ và tượng Phật uy nghi.";104;52
+118;"Tham quan di tích tại Đình Mỹ Phước";"Khám phá công trình văn hóa truyền thống và tham gia lễ hội đình làng đậm đà bản sắc Nam Bộ.";105;52
+119;"Thư giãn – tắm biển tại Khu Du Lịch Tân Thành";"Dạo biển, thưởng thức hải sản tươi sống và ngắm cảnh biển Gò Công Đông lộng gió.";106;52
+120;"Tham quan di tích lịch sử tại Lăng Hoàng Gia Gò Công";"Khám phá khu lăng mộ dòng họ Hoàng Gia – nơi an nghỉ của bà Từ Dụ, hoàng thái hậu triều Nguyễn.";107;52
+121;"Cầu nguyện – chiêm bái tại Chùa Giác Lâm Gò Công";"Viếng ngôi chùa cổ linh thiêng, tìm lại sự bình yên trong không gian tôn giáo cổ kính.";108;52
+122;"Tham quan di tích tại Đình Gia Thuận";"Tìm hiểu di tích đình làng cổ và tham dự lễ hội dân gian đặc trưng vùng Gò Công Đông.";109;52
+123;"Mua sắm tại Chợ Gò Công";"Khám phá chợ trung tâm thị xã Gò Công, nơi bày bán đa dạng sản vật địa phương và món ăn dân dã.";110;52
+124;"Cầu nguyện – chiêm bái tại Chùa Hòa Bình";"Viếng chùa Hòa Bình, tận hưởng không gian thanh tịnh và nét đẹp kiến trúc Phật giáo miền Tây.";111;52
+125;"Du ngoạn tại Bến Tàu Du Lịch Mỹ Tho";"Bắt đầu hành trình du lịch sông nước Tiền Giang từ bến tàu Mỹ Tho – điểm khởi hành đến các cồn du lịch nổi tiếng.";112;52
+126;"Tham quan di tích tại Đình Long Hòa";"Tìm hiểu kiến trúc đình cổ và các nghi thức lễ hội dân gian của người dân Gò Công.";113;52
+127;"Tham quan kiến trúc tại Nhà Thờ Gò Công";"Chiêm ngưỡng công trình kiến trúc Gothic cổ kính – một biểu tượng tôn giáo của vùng Gò Công.";114;52
+128;"Cầu nguyện – chiêm bái tại Chùa Sắc Tứ Linh Thứu";"Viếng ngôi chùa cổ được sắc phong từ triều Nguyễn, nổi tiếng linh thiêng và giàu giá trị văn hóa.";115;52
+129;"Tham quan kiến trúc tại Nhà Thờ Cái Bè";"Chiêm ngưỡng kiến trúc Pháp cổ của nhà thờ bên sông Tiền, hòa mình trong khung cảnh yên bình của vùng sông nước.";118;52
+130;"Tham quan di tích tại Đình Đông Hòa Hiệp";"Khám phá ngôi đình làng cổ nằm giữa khu vực nổi tiếng với nhà cổ và vườn cây trái Cái Bè.";119;52
+131;"Khám phá sinh thái tại Khu Du Lịch Cồn Phụng";"Trải nghiệm du lịch sinh thái, chèo xuồng, nghe đờn ca tài tử và thưởng thức đặc sản miền Tây tại Cồn Phụng.";120;52
+132;"Tham quan di tích tại Đình Bình Đức";"Tìm hiểu lịch sử và phong tục tập quán địa phương qua công trình đình làng cổ của huyện Châu Thành.";121;52
+133;"Mua sắm tại Chợ Cái Bè";"Dạo chợ trung tâm sầm uất, nơi hội tụ hàng hóa nông sản và đặc sản miền sông nước.";122;52
+134;"Tản bộ – thư giãn tại Công viên Văn Hóa Mỹ Tho";"Ngắm cảnh, tập thể dục và tận hưởng không khí trong lành tại công viên trung tâm thành phố Mỹ Tho.";123;52
+135;"Cầu nguyện – chiêm bái tại Chùa Thiên Phước Mỹ Tho";"Viếng ngôi chùa lớn của thành phố, nơi thường tổ chức các lễ hội Phật giáo trọng đại.";124;52
+136;"Tham quan di tích tại Đình An Thạnh Thủy";"Khám phá công trình tín ngưỡng dân gian lâu đời, nơi gắn bó với đời sống tâm linh người dân Chợ Gạo.";125;52
+137;"Mua sắm tại Chợ Chợ Gạo";"Khám phá chợ trung tâm của huyện, nơi thể hiện rõ nét văn hóa giao thương của miền Tây sông nước.";126;52
+138;"Cầu nguyện – chiêm bái tại Chùa Linh Phong";"Viếng chùa Linh Phong, nghe tiếng chuông chùa ngân vang và tận hưởng không khí thanh tịnh của vùng quê.";127;52
+139;"Tham quan di tích tại Đình Bình Phục Nhứt";"Tìm hiểu lịch sử và kiến trúc đình làng cổ, tham gia lễ hội cúng đình đặc trưng Nam Bộ.";128;52
+140;"Khám phá sinh thái tại Vườn Trái Cây Tân Phong";"Tham quan miệt vườn trĩu quả, trải nghiệm hái trái cây và thưởng thức ẩm thực dân dã vùng Cái Bè.";129;52
+141;"Tham quan di tích tại Đình Hòa Khánh";"Khám phá ngôi đình cổ có kiến trúc chạm khắc tinh xảo và ý nghĩa lịch sử của vùng Cái Bè.";130;52
+142;"Cầu nguyện – chiêm bái tại Chùa Phước Ân";"Viếng ngôi chùa Phật giáo ở trung tâm Mỹ Tho, thanh tịnh và gần gũi, thích hợp tìm sự an yên.";131;52
+143;"Tản bộ – thư giãn tại Công viên Gò Công";"Không gian xanh của thị xã Gò Công, phù hợp dạo mát, tập thể dục và sinh hoạt cộng đồng.";132;52
+144;"Tham quan kiến trúc tại Nhà Thờ Chợ Gạo";"Chiêm ngưỡng kiến trúc Công giáo trang nghiêm, tham dự thánh lễ trong không khí yên bình của thị trấn.";134;52
+145;"Tham quan di tích tại Đình Vĩnh Kim";"Khám phá di tích đình làng cổ và tìm hiểu phong tục tín ngưỡng địa phương tại vùng Vĩnh Kim.";135;52
+146;"Mua sắm tại Chợ Vĩnh Kim";"Thưởng thức trái cây đặc sản, ẩm thực dân dã và nhịp sống chợ quê đặc trưng Châu Thành.";136;52
+147;"Cầu nguyện – chiêm bái tại Chùa Phật Ân";"Viếng chùa giữa lòng Mỹ Tho, lắng nghe tiếng chuông chùa và cảm nhận không gian thanh tịnh.";137;52
+148;"Tham quan di tích tại Đình Tân Lý Đông";"Tìm hiểu kiến trúc đình làng và lễ hội truyền thống của người dân Châu Thành.";138;52
+149;"Tham quan di tích lịch sử tại Đền Trương Định";"Tưởng nhớ anh hùng Trương Định, tìm hiểu lịch sử kháng Pháp của vùng đất Gò Công.";139;52
+150;"Mua sắm tại Chợ Cai Lậy";"Dạo chợ trung tâm thị xã Cai Lậy, nơi bày bán phong phú nông sản và đặc sản địa phương.";140;52
+151;"Tham quan kiến trúc tại Nhà Thờ Cai Lậy";"Chiêm ngưỡng kiến trúc Gothic cổ kính và tham gia sinh hoạt tôn giáo của cộng đồng Công giáo.";141;52
+152;"Cầu nguyện – chiêm bái tại Chùa Phước Lộc";"Viếng chùa Phước Lộc ở TX Cai Lậy, tĩnh tâm và cầu bình an trong không gian yên ả.";142;52
+153;"Tản bộ – thư giãn tại Công viên Cai Lậy";"Không gian xanh trung tâm thị xã, phù hợp dạo mát, tập luyện và vui chơi cuối tuần.";143;52
+154;"Tham quan di tích tại Đình Tân Hội Đông";"Khám phá đình làng cổ, nơi lưu giữ giá trị văn hóa – lịch sử của cộng đồng địa phương.";144;52
+155;"Mua sắm tại Chợ Bình Phú";"Trải nghiệm nhịp sống mua bán sôi động, thưởng thức món ăn dân dã của vùng Cai Lậy.";145;52
+156;"Tham quan di tích tại Đình Mỹ Tịnh An";"Chiêm ngưỡng kiến trúc truyền thống và tham gia các lễ hội đình đặc sắc của huyện Chợ Gạo.";146;52
+157;"Cầu nguyện – chiêm bái tại Chùa Pháp Hoa";"Viếng chùa Pháp Hoa ở Mỹ Tho, cảm nhận sự thanh thản giữa đô thị sông nước.";147;52
+158;"Tham quan di tích tại Đình Tân Hòa Thanh";"Tìm hiểu di tích đình làng ở Tân Phước, nơi gìn giữ phong tục tín ngưỡng lâu đời.";149;52
+159;"Mua sắm tại Chợ Tân Hiệp";"Khám phá chợ trung tâm Châu Thành, mua nông sản tươi và đặc sản miền Tây.";150;52
+160;"Khám phá sinh thái tại Cồn Phụng";"Đi xuồng, tham quan lò kẹo dừa, nghe đờn ca tài tử và trải nghiệm miệt vườn đặc trưng xứ dừa.";151;53
+161;"Khám phá sinh thái tại Cồn Quy";"Tham quan cồn sinh thái, thưởng thức trái cây và các hoạt động du lịch cộng đồng ven sông.";152;53
+162;"Khám phá sinh thái tại Cồn Ốc";"Trải nghiệm không gian miệt vườn, chèo xuồng và thưởng thức ẩm thực đặc sản Bến Tre.";153;53
+163;"Tham quan kiến trúc tại Nhà Thờ La Mã";"Viếng nhà thờ nổi tiếng ở Giồng Trôm, nơi lưu giữ nhiều giá trị tôn giáo và lịch sử.";154;53
+164;"Khám phá Làng nghề rượu Phú Lễ";"Tìm hiểu quy trình nấu rượu truyền thống, thưởng thức hương vị đặc sản trứ danh của Bến Tre.";155;53
+165;"Tham quan di tích tại Đình Tân Thủy";"Chiêm ngưỡng kiến trúc đình làng và tìm hiểu lễ hội dân gian vùng Ba Tri.";156;53
+166;"Cầu nguyện – chiêm bái tại Chùa Tuyên Linh";"Viếng chùa cổ kính gắn với lịch sử – văn hóa xứ dừa, không gian thanh tịnh và yên bình.";157;53
+167;"Tham quan di tích lịch sử tại Nhà lưu niệm Nguyễn Đình Chiểu";"Tưởng nhớ danh nhân văn hóa Nguyễn Đình Chiểu và tìm hiểu cuộc đời – sự nghiệp của cụ.";158;53
+168;"Tham quan bảo tàng Bến Tre";"Khám phá lịch sử, văn hóa xứ dừa qua hệ thống trưng bày phong phú tại bảo tàng tỉnh.";159;53
+169;"Mua sắm tại Chợ Bến Tre";"Dạo chợ trung tâm TP Bến Tre, mua kẹo dừa, bánh phồng, trái cây và quà lưu niệm.";160;53
+170;"Tản bộ – thư giãn tại Công viên Đồng Khởi";"Không gian xanh biểu tượng của thành phố, phù hợp tản bộ, chụp ảnh và sinh hoạt cộng đồng.";161;53
+171;"Cầu nguyện – chiêm bái tại Chùa Viên Giác";"Viếng chùa giữa trung tâm TP Bến Tre, chiêm ngưỡng kiến trúc thanh nhã và không gian tĩnh lặng.";162;53
+172;"Tham quan chùa cổ Hội Sơn";"Khám phá chùa cổ giữa vùng quê yên bình Châu Thành, lắng nghe tiếng chuông chùa ngân vang.";163;53
+173;"Tham quan di tích tại Đình Bình Hòa";"Tìm hiểu kiến trúc đình làng cổ và các nghi thức lễ hội truyền thống của người dân Giồng Trôm.";164;53
+174;"Tham quan kiến trúc tại Nhà Thờ Giồng Trôm";"Chiêm ngưỡng công trình nhà thờ cổ kính – điểm sinh hoạt tôn giáo của giáo dân địa phương.";165;53
+175;"Mua sắm tại Chợ Giồng Trôm";"Khám phá chợ huyện nhộn nhịp, thưởng thức ẩm thực bình dân và đặc sản quê nhà.";166;53
+176;"Tắm biển – ngắm gió tại Biển Ba Tri";"Dạo bờ biển tự nhiên, ngắm hoàng hôn và thưởng thức hải sản tươi ở vùng duyên hải Ba Tri.";167;53
+177;"Tham quan di tích tại Đình Tân Xuân";"Chiêm ngưỡng kiến trúc đình cổ và tìm hiểu phong tục tín ngưỡng vùng Ba Tri.";168;53
+178;"Cầu nguyện – chiêm bái tại Chùa Long Phước (Ba Tri)";"Viếng chùa giữa làng quê yên bình, cảm nhận không khí trang nghiêm và mộc mạc xứ dừa.";169;53
+179;"Mua sắm tại Chợ Ba Tri";"Dạo chợ huyện, mua đặc sản biển và sản vật địa phương mang đậm hương vị miền duyên hải.";170;53
+180;"Tản bộ – thư giãn tại Công viên Ba Tri";"Không gian công viên trung tâm, nơi người dân dạo mát, tập luyện và tổ chức sự kiện cộng đồng.";171;53
+181;"Tham quan di tích tại Đình Tân Hội";"Khám phá di tích đình làng cổ và các nghi thức lễ hội gắn với đời sống cư dân ven biển.";172;53
+182;"Tham quan chùa cổ Cẩm Sơn";"Viếng chùa cổ giữa TP Bến Tre, chiêm ngưỡng tượng Phật và kiến trúc truyền thống.";173;53
+183;"Tham quan di tích tại Đình Mỹ Hòa";"Tìm hiểu lịch sử hình thành, phong tục và giá trị văn hóa tại đình làng Mỹ Hòa.";174;53
+184;"Tham quan kiến trúc tại Nhà Thờ An Hiệp";"Viếng nhà thờ Công giáo cổ kính ở Châu Thành, hòa mình vào không khí thánh lễ trang nghiêm.";175;53
+185;"Mua sắm tại Chợ Châu Thành (Bến Tre)";"Khám phá chợ trung tâm huyện, thưởng thức món ăn dân dã và mua đặc sản xứ dừa.";176;53
+186;"Cầu nguyện – chiêm bái tại Chùa Tân Thành";"Viếng chùa ở Châu Thành, tĩnh tâm và cảm nhận nhịp sống hiền hòa miền sông nước.";178;53
+187;"Tham quan di tích tại Đình Hữu Định";"Chiêm ngưỡng kiến trúc đình làng và tìm hiểu lễ hội truyền thống vùng Châu Thành.";179;53
+188;"Tham quan kiến trúc tại Nhà Thờ Sơn Hòa";"Viếng nhà thờ giữa làng quê xứ dừa, cảm nhận vẻ đẹp mộc mạc và bình yên của Bến Tre.";180;53
+189;"Ngắm cảnh tại Kênh Chợ Lách";"Dạo thuyền trên dòng kênh Chợ Lách, ngắm cảnh sông nước và làng hoa cây kiểng đặc trưng Bến Tre.";181;53
+190;"Cầu nguyện – chiêm bái tại Chùa Tân An Chợ Lách";"Viếng ngôi chùa Phật giáo giữa thị trấn Chợ Lách, cảm nhận sự thanh tịnh và bình yên.";182;53
+191;"Tham quan di tích tại Đình Sơn Định";"Khám phá đình làng cổ và tìm hiểu phong tục lễ hội dân gian truyền thống của người dân Chợ Lách.";183;53
+192;"Tham quan kiến trúc tại Nhà Thờ Vĩnh Thành";"Chiêm ngưỡng nhà thờ Công giáo cổ kính giữa không gian xanh mát của vùng Chợ Lách.";184;53
+193;"Mua sắm tại Chợ Chợ Lách";"Khám phá chợ huyện sầm uất, nơi người dân buôn bán trái cây, hoa kiểng và sản vật địa phương.";185;53
+194;"Cầu nguyện – chiêm bái tại Chùa Phước Trị";"Viếng chùa Phước Trị ở Long Thới, nơi linh thiêng gắn bó với đời sống tâm linh người dân xứ dừa.";186;53
+195;"Tham quan di tích tại Đình Long Thới";"Tìm hiểu lịch sử và tham dự lễ hội đình làng truyền thống của vùng Long Thới.";187;53
+196;"Tản bộ – thư giãn tại Công viên Chợ Lách";"Không gian xanh trung tâm huyện, nơi du khách và người dân đến dạo mát, ngắm cảnh và vui chơi.";188;53
+197;"Cầu nguyện – chiêm bái tại Chùa Khánh Hội";"Tham quan ngôi chùa cổ ở Thành Triệu, cảm nhận sự tĩnh tại giữa khung cảnh sông nước hữu tình.";189;53
+198;"Tham quan di tích tại Đình An Phước";"Khám phá công trình tín ngưỡng cổ và tìm hiểu nét đẹp văn hóa dân gian vùng Châu Thành.";190;53
+199;"Tham quan kiến trúc tại Nhà Thờ Phú Túc";"Chiêm ngưỡng kiến trúc Gothic đặc trưng và không gian yên bình của nhà thờ vùng quê Bến Tre.";191;53
+200;"Cầu nguyện – chiêm bái tại Chùa Nhựt Tảo";"Viếng chùa cổ linh thiêng giữa lòng TP Bến Tre, hòa mình trong không khí thanh tịnh.";192;53
+201;"Tham quan di tích tại Đình Tiên Long";"Tìm hiểu lịch sử và tham gia lễ hội đình làng truyền thống đặc sắc vùng Châu Thành.";193;53
+202;"Mua sắm tại Chợ Sơn Hòa";"Trải nghiệm không khí chợ quê mộc mạc, thưởng thức ẩm thực bình dân vùng Châu Thành.";194;53
+203;"Tham quan di tích tại Đình Phước Thạnh";"Khám phá di tích đình làng cổ và các hoạt động văn hóa tâm linh đặc sắc.";195;53
+204;"Tham quan kiến trúc tại Nhà Thờ Thạnh Phú";"Viếng nhà thờ trung tâm huyện Thạnh Phú, công trình kiến trúc Công giáo cổ trang nghiêm.";196;53
+205;"Mua sắm tại Chợ Thạnh Phú";"Dạo chợ huyện vùng ven biển, mua hải sản tươi và đặc sản địa phương.";197;53
+206;"Tham quan di tích tại Đình Đại Điền";"Chiêm ngưỡng kiến trúc đình làng cổ và tìm hiểu lễ hội dân gian vùng Thạnh Phú.";198;53
+207;"Cầu nguyện – chiêm bái tại Chùa Đại Điền";"Viếng ngôi chùa Phật giáo cổ, cảm nhận không gian tĩnh mịch và linh thiêng.";199;53
+208;"Tham quan di tích tại Đình Mỹ An";"Tìm hiểu nét đẹp kiến trúc và văn hóa truyền thống tại đình làng Mỹ An.";200;53
+209;"Mua sắm tại Chợ Đại Ngãi";"Khám phá khu chợ trung tâm huyện, nơi người dân trao đổi hàng hóa nông sản và hải sản tươi.";201;53
+210;"Tản bộ – thư giãn tại Công viên Thạnh Phú";"Không gian công viên ven sông, nơi người dân và du khách dạo mát, tập thể dục và ngắm cảnh.";202;53
+211;"Cầu nguyện – chiêm bái tại Chùa Linh Quang";"Viếng chùa cổ giữa TP Bến Tre, cảm nhận không gian thanh tịnh và lòng thành kính.";203;53
+212;"Tham quan di tích lịch sử tại Đền thờ Nữ tướng Nguyễn Thị Định";"Tưởng nhớ nữ tướng Nguyễn Thị Định – biểu tượng anh hùng của phong trào Đồng Khởi.";204;53
+213;"Tham quan di tích tại Đình Tiên Thủy";"Tìm hiểu văn hóa đình làng truyền thống và các nghi lễ dân gian vùng Chợ Lách.";205;53
+214;"Ngắm cảnh – thư giãn tại Ao Bà Om";"Tham quan hồ nước tự nhiên đẹp như tranh, biểu tượng của Trà Vinh và nơi tổ chức lễ hội Ok Om Bok.";206;54
+215;"Cầu nguyện – chiêm bái tại Chùa Âng";"Viếng chùa Khmer cổ linh thiêng, chiêm ngưỡng kiến trúc và nghệ thuật Khmer độc đáo.";207;54
+216;"Tham quan bảo tàng Văn Hóa Khmer";"Khám phá kho tàng văn hóa, nghệ thuật, trang phục và lịch sử của người Khmer Nam Bộ.";208;54
+217;"Tham quan – chiêm bái tại Chùa Hang";"Tham quan chùa nổi tiếng với tượng Phật trong hang đá và đàn dơi tự nhiên sinh sống quanh năm.";209;54
+218;"Khám phá sinh thái tại Cồn Chim";"Trải nghiệm cuộc sống xanh, ngắm chim, đi xuồng và thưởng thức ẩm thực sinh thái của người dân Trà Vinh.";210;54
+219;"Mua sắm tại Chợ Trà Vinh";"Khám phá chợ trung tâm sầm uất, thưởng thức ẩm thực Khmer – Kinh – Hoa và mua đặc sản địa phương.";211;54
+220;"Tham quan kiến trúc tại Nhà Thờ Trà Vinh";"Chiêm ngưỡng kiến trúc Công giáo trang nghiêm giữa lòng đô thị miền sông nước.";212;54
+221;"Tản bộ – thư giãn tại Công viên Trung Tâm Trà Vinh";"Không gian xanh cho dạo mát, tập thể dục và sinh hoạt cộng đồng ngay trung tâm thành phố.";213;54
+222;"Chiêm bái chùa Khmer Lò Gạch";"Viếng chùa Khmer đặc trưng, tìm hiểu nghệ thuật kiến trúc và điêu khắc truyền thống.";214;54
+223;"Tham quan di tích tại Đền Thần Hoàng";"Tìm hiểu di tích tín ngưỡng truyền thống gắn với đời sống văn hóa người Trà Vinh.";215;54
+224;"Du ngoạn tại Bến tàu du lịch Trà Vinh";"Khởi hành các tour đường thủy, ngắm sông nước và cảnh quan đô thị ven sông.";216;54
+225;"Chiêm bái chùa Khmer Vàm Ray";"Viếng chùa Khmer nổi tiếng ở Trà Cú, chiêm ngưỡng kiến trúc rực rỡ và không gian linh thiêng.";217;54
+226;"Tham quan di tích lịch sử tại Đền thờ Chủ tịch Hồ Chí Minh";"Tưởng nhớ Bác Hồ tại khu tưởng niệm trang nghiêm, tìm hiểu tư liệu lịch sử.";218;54
+227;"Tham quan di tích tại Đình Long Đức";"Khám phá kiến trúc đình làng cổ và các nghi lễ truyền thống của cư dân Trà Vinh.";219;54
+228;"Chiêm bái chùa Khmer Kompong Ksal";"Viếng chùa Khmer ở phường 9, chiêm ngưỡng hoa văn và tượng Phật đặc trưng.";220;54
+229;"Tản bộ – dạo mát tại Công viên Long Bình";"Không gian công viên thoáng đãng, thích hợp dạo mát và hoạt động ngoài trời.";221;54
+230;"Chiêm bái Chùa Vạn Niên Phật Quang";"Viếng chùa Phật giáo, tĩnh tâm và cảm nhận sự an yên giữa lòng thành phố.";222;54
+231;"Tham quan di tích tại Đình Hòa Lợi";"Tìm hiểu văn hóa đình làng và phong tục lễ hội vùng Châu Thành.";223;54
+232;"Chiêm bái chùa Khmer Bãi Xào";"Viếng ngôi chùa Khmer đặc trưng, hòa mình vào tiếng kèn trống lễ hội.";224;54
+233;"Chiêm bái chùa Khmer Trà Âu";"Tham quan chùa Khmer ở Cầu Ngang, chiêm ngưỡng kiến trúc và điêu khắc tinh xảo.";225;54
+234;"Tham quan di tích lịch sử tại Đền thờ Trung Đô";"Tìm hiểu di tích lịch sử gắn với tiến trình khai mở và bảo vệ vùng đất Trà Vinh.";226;54
+235;"Chiêm bái chùa Khmer Serey Kandal";"Viếng chùa Khmer ở Hòa Thuận, lắng nghe kinh kệ và cảm nhận không khí linh thiêng.";227;54
+236;"Tham quan di tích tại Đình Mỹ Long";"Khám phá đình làng ven biển và các nghi thức lễ hội đặc sắc địa phương.";228;54
+237;"Dạo biển Mỹ Long";"Tản bộ bãi biển địa phương, hít thở gió biển và thưởng thức hải sản tươi.";229;54
+238;"Chiêm bái chùa Khmer Giồng Rùm";"Viếng chùa Khmer ở Trà Cú, tìm hiểu văn hóa – tín ngưỡng người Khmer Nam Bộ.";230;54
+239;"Tản bộ – ngắm biển tại Công viên Mỹ Long";"Công viên ven biển lý tưởng để dạo mát, chụp ảnh và vui chơi cuối tuần.";231;54
+240;"Chiêm bái chùa Khmer Bến Có";"Tham quan chùa Khmer ở Trà Cú, chiêm ngưỡng sắc màu kiến trúc truyền thống.";232;54
+241;"Tham quan di tích tại Đình Nguyệt Hóa";"Tìm hiểu kiến trúc đình làng cổ và lễ hội dân gian của cộng đồng địa phương.";233;54
+242;"Tham quan di tích tại Đình Long Khánh";"Khám phá đình làng ở Duyên Hải, nơi lưu giữ giá trị văn hóa – lịch sử địa phương.";236;54
+243;"Dạo biển Bãi Đông Hải";"Tắm biển, ngắm bình minh và trải nghiệm hải sản vùng duyên hải Trà Vinh.";237;54
+244;"Chiêm bái chùa Khmer Cồn Tròn";"Viếng chùa Khmer ở phường 9, chiêm ngưỡng tượng Phật và kiến trúc đặc sắc.";238;54
+245;"Mua sắm tại Chợ Duyên Hải";"Khám phá chợ trung tâm thị trấn, nơi giao thương hải sản và nông sản nhộn nhịp.";239;54
+246;"Tham quan di tích tại Đình An Trường";"Tìm hiểu lịch sử và phong tục tại đình làng vùng Càng Long.";240;54
+247;"Chiêm bái chùa Thiện Mỹ";"Viếng chùa Phật giáo ở An Trường, tĩnh tâm và tham dự các khóa lễ.";241;54
+248;"Tham quan di tích tại Đình Đại Phước";"Chiêm ngưỡng kiến trúc đình cổ và các nghi thức truyền thống vùng Càng Long.";242;54
+249;"Chiêm bái chùa Khmer Bãi San";"Viếng chùa Khmer ở phường 8, cảm nhận không gian linh thiêng và nghệ thuật Khmer.";243;54
+250;"Mua sắm tại Chợ Càng Long";"Dạo chợ trung tâm huyện, thưởng thức món ăn dân dã và mua đặc sản địa phương.";244;54
+251;"Tham quan di tích tại Đình Tân Bình";"Tìm hiểu văn hóa đình làng và lễ hội truyền thống của người Trà Vinh.";245;54
+252;"Chiêm bái chùa Khmer Long Trị";"Viếng chùa Khmer ở phường 7, chiêm ngưỡng phù điêu và mái chùa đặc trưng.";246;54
+253;"Chiêm bái chùa Khmer Mật Ong";"Viếng chùa Khmer ở Hiệp Mỹ Tây, lắng nghe kinh kệ và cảm nhận sự an yên.";247;54
+254;"Tham quan di tích tại Đình Tân An (TP Trà Vinh)";"Khám phá đình làng cổ giữa trung tâm thành phố, nơi diễn ra nhiều nghi thức truyền thống.";248;54
+255;"Khám phá sinh thái tại Khu Cồn Nô";"Trải nghiệm cồn sinh thái, đi xuồng – chèo sup, ngắm chim và thưởng thức đặc sản vùng ven biển.";249;54
+256;"Chiêm bái Chùa Long Đức";"Viếng chùa Phật giáo ở xã Long Đức, tĩnh tâm và cảm nhận không gian thanh tịnh.";250;54
+257;"Chiêm bái Chùa Cò Phước Mỹ";"Viếng chùa Khmer ở Mỹ Long Bắc, chiêm ngưỡng kiến trúc và không gian tĩnh tại vùng ven biển.";251;54
+258;"Tham quan di tích tại Đình Đại Ngãi";"Khám phá đình làng cổ Hiệp Mỹ Tây, tìm hiểu lễ hội dân gian đặc trưng Cầu Ngang.";253;54
+259;"Chiêm bái Chùa Nô Ta";"Viếng chùa Khmer ở Ngãi Xuyên, chiêm ngưỡng hoa văn, phù điêu rực rỡ.";254;54
+260;"Mua sắm tại Chợ Trà Cú";"Khám phá chợ trung tâm nhộn nhịp, thưởng thức ẩm thực địa phương và đặc sản miền biển.";255;54
+261;"Tham quan kiến trúc tại Nhà Thờ Trà Cú";"Chiêm ngưỡng công trình Công giáo trang nghiêm ngay trung tâm thị trấn.";256;54
+262;"Tham quan di tích tại Đình Tập Sơn";"Tìm hiểu lịch sử – tín ngưỡng cộng đồng tại đình làng Tập Sơn.";257;54
+263;"Chiêm bái Chùa Hưng Mỹ";"Viếng chùa Khmer Hưng Mỹ, lắng nghe kinh kệ trong không gian thanh tịnh.";258;54
+264;"Tham quan di tích tại Đình Long Hòa";"Khám phá đình làng vùng Cầu Ngang và các nghi thức cúng đình truyền thống.";259;54
+265;"Tản bộ – thư giãn tại Công viên Trà Vinh";"Không gian xanh trung tâm thành phố, thích hợp dạo mát và sinh hoạt cộng đồng.";260;54
+266;"Tham quan Văn Thánh Miếu Vĩnh Long";"Tìm hiểu di tích Nho học cổ, không gian thờ Khổng Tử giữa phố thị sông nước.";261;55
+267;"Mua sắm tại Chợ Vĩnh Long";"Dạo chợ trung tâm, mua đặc sản miệt vườn và thưởng thức món ăn dân dã.";262;55
+268;"Chiêm bái chùa cổ Tiên Châu";"Viếng chùa cổ trên Cù lao An Bình, ngắm cảnh sông Tiền hiền hòa.";263;55
+269;"Khám phá sinh thái Cồn An Bình";"Đi xuồng, tham quan vườn trái cây, trải nghiệm homestay miệt vườn.";264;55
+270;"Tham quan Nhà thờ Chánh Tòa Vĩnh Long";"Chiêm ngưỡng kiến trúc Gothic cổ kính và không gian thánh lễ trang nghiêm.";265;55
+271;"Tản bộ tại Công viên TP Vĩnh Long";"Không gian công viên trung tâm, thích hợp tập luyện và dạo mát buổi chiều.";266;55
+272;"Tham quan di tích tại Đình Long Hồ";"Khám phá kiến trúc đình làng và phong tục tín ngưỡng truyền thống địa phương.";267;55
+273;"Chiêm bái Chùa Phước Hậu (Tam Bình)";"Viếng chùa Phật giáo ở Ngãi Tứ, tĩnh tâm giữa khung cảnh quê thanh bình.";268;55
+274;"Trải nghiệm sinh thái Khu du lịch Vinh Sang";"Tham gia trò chơi dân gian, chèo xuồng và thưởng thức đặc sản miệt vườn.";269;55
+275;"Tham quan di tích tại Đình Tân Ngãi";"Tìm hiểu lịch sử – lễ hội truyền thống tại đình làng phường Tân Ngãi.";271;55
+276;"Chiêm bái Chùa Long An (Bình Hòa Phước)";"Viếng chùa giữa cồn, cảm nhận không gian tĩnh tại ven sông.";272;55
+277;"Mua sắm tại Chợ Long Hồ";"Khám phá chợ trung tâm huyện, mua nông sản tươi và đặc sản địa phương.";273;55
+278;"Tham quan di tích tại Đình Mỹ Phước (Mang Thít)";"Chiêm ngưỡng đình làng cổ và các nghi thức cúng đình.";274;55
+279;"Chiêm bái Chùa Hội Đức (Trà Ôn)";"Viếng chùa Khmer nổi tiếng ở Trà Ôn, tìm sự bình an nơi cửa Phật.";275;55
+280;"Mua sắm tại Chợ Trà Ôn";"Dạo chợ trung tâm, thưởng thức món ăn dân dã miền sông nước.";276;55
+281;"Tham quan di tích tại Đình Thiện Mỹ";"Khám phá kiến trúc đình làng và lễ hội truyền thống vùng Trà Ôn.";277;55
+282;"Tản bộ – thư giãn tại Công viên Trà Ôn";"Không gian xanh cho hoạt động ngoài trời ngay trung tâm thị trấn.";278;55
+283;"Tham quan Đền thờ Phan Văn Hớn";"Tìm hiểu di tích lịch sử gắn với nhân vật địa phương, lưu dấu phong trào yêu nước.";279;55
+284;"Mua sắm tại Chợ Vũng Liêm";"Khám phá chợ trung tâm huyện, nơi giao thương tấp nập suốt ngày.";280;55
+285;"Tham quan kiến trúc tại Nhà Thờ Vũng Liêm";"Chiêm ngưỡng kiến trúc nhà thờ cổ, không gian tôn nghiêm giữa thị trấn.";281;55
+286;"Tham quan di tích tại Đình Trung Ngãi";"Tìm hiểu đời sống tín ngưỡng tại đình làng vùng Vũng Liêm.";282;55
+287;"Chiêm bái Chùa Hưng Long";"Viếng chùa Phật giáo ở Trung Hiếu, cảm nhận sự thanh thản nơi cửa thiền.";283;55
+288;"Mua sắm tại Chợ Trung Hiếu";"Chợ địa phương mộc mạc, bày bán nông sản và đặc sản quê.";284;55
+289;"Tham quan di tích tại Đình Hiếu Thành";"Khám phá đình làng cổ và các nghi thức lễ hội dân gian.";285;55
+290;"Tham quan di tích tại Đình Trung Thành Đông";"Tìm hiểu kiến trúc và lịch sử đình làng vùng Vũng Liêm.";286;55
+291;"Chiêm bái Chùa Bửu Lâm (Vĩnh Long)";"Viếng chùa Phật giáo giữa nội ô, không gian yên bình và trang nghiêm.";287;55
+292;"Tham quan di tích tại Đình Tân Hạnh";"Khám phá đình làng ở Long Hồ, tìm hiểu nét đẹp văn hóa truyền thống.";288;55
+293;"Mua sắm tại Chợ Bình Minh";"Dạo chợ thị xã, mua thủy sản – nông sản tươi và quà địa phương.";289;55
+294;"Tản bộ – thư giãn tại Công viên Bình Minh";"Không gian xanh ven sông, thích hợp dạo mát – tập luyện.";290;55
+295;"Tham quan kiến trúc tại Nhà Thờ Bình Minh";"Chiêm ngưỡng công trình Công giáo trang nghiêm ở Cái Vồn.";291;55
+296;"Tham quan di tích tại Đình Đông Thành";"Tìm hiểu kiến trúc đình làng và lễ hội truyền thống vùng Bình Minh.";292;55
+297;"Chiêm bái Chùa Long Quới";"Viếng chùa Phật giáo ở Thuận An, tĩnh tâm và cầu an.";293;55
+298;"Mua sắm tại Chợ Thuận An";"Chợ địa phương gần sông, phong phú thủy sản và nông sản tươi.";294;55
+299;"Tham quan di tích tại Đình Thuận An";"Khám phá đình làng cổ và các phong tục lễ hội của cư dân ven sông.";295;55
+300;"Chiêm bái Chùa Phước Hậu (Bình Minh)";"Viếng chùa ở xã Mỹ Thuận, không gian thanh tịnh giữa xóm làng.";296;55
+301;"Tham quan di tích tại Đình Mỹ Thuận";"Tìm hiểu lịch sử – kiến trúc đình làng và lễ hội cộng đồng.";297;55
+302;"Mua sắm tại Chợ Mang Thít (Cái Nhum)";"Chợ trung tâm Cái Nhum, nơi giao thương gốm, nông sản đặc trưng.";298;55
+303;"Chiêm bái Chùa Liên Hoa (Cái Nhum)";"Viếng chùa Phật giáo ở Cái Nhum, cảm nhận sự yên bình nơi cửa thiền.";299;55
+304;"Tham quan di tích tại Đình Cái Nhum";"Khám phá đình làng cổ – điểm tựa văn hóa cộng đồng vùng Mang Thít.";300;55
+305;"Mua sắm tại Chợ Tân Hòa";"Chợ địa phương mộc mạc, bày bán nông sản tươi và đặc sản vùng Vũng Liêm.";302;55
+306;"Tham quan di tích tại Đình Tân An Hội";"Khám phá kiến trúc đình làng cổ và tìm hiểu lễ hội truyền thống ở An Bình.";303;55
+307;"Chiêm bái Chùa Phước Long (Vĩnh Long)";"Viếng chùa Phật giáo giữa nội ô Vĩnh Long, không gian thanh tịnh và gần gũi.";304;55
+308;"Tham quan di tích tại Đình Phước Thọ";"Tìm hiểu lịch sử – tín ngưỡng cộng đồng tại đình làng Phước Hậu.";305;55
+309;"Tản bộ – thư giãn tại Công viên Long Hồ";"Không gian xanh trung tâm thị trấn, thích hợp dạo mát và sinh hoạt cộng đồng.";306;55
+310;"Chiêm bái Chùa Phật Ngọc Xá Lợi";"Viếng ngôi chùa nổi tiếng, chiêm bái xá lợi Phật trong không khí trang nghiêm.";307;55
+311;"Tham quan di tích tại Đình An Phước (Mang Thít)";"Khám phá đình làng cổ, nơi gìn giữ giá trị văn hóa địa phương.";308;55
+312;"Mua sắm tại Chợ Mỹ An (Mang Thít)";"Chợ địa phương bày bán nông sản, thủy sản và món ăn dân dã.";309;55
+313;"Tham quan di tích tại Đình Tân Lộc";"Tìm hiểu kiến trúc đình làng và phong tục lễ hội vùng Tam Bình.";310;55
+314;"Chiêm bái Chùa Hưng Long (Tân Long Hội)";"Viếng chùa Phật giáo giữa miền quê yên bình, lắng nghe tiếng chuông chùa.";311;55
+315;"Mua sắm tại Chợ Tam Bình";"Chợ trung tâm huyện, sầm uất với nông sản miệt vườn và đặc sản địa phương.";312;55
+316;"Tham quan di tích tại Đình Đông Thành (Bình Minh)";"Khám phá đình làng cổ và hoạt động lễ hội cộng đồng.";313;55
+317;"Chiêm bái Chùa Quan Âm (Vĩnh Long)";"Viếng chùa ở phường 4, tĩnh tâm và cầu an giữa đô thị sông nước.";314;55
+318;"Tản bộ – thư giãn tại Công viên Vĩnh Long";"Không gian xanh trung tâm thành phố, phù hợp dạo mát và tập luyện.";315;55
+319;"Tham quan Khu di tích Nguyễn Sinh Sắc";"Tưởng nhớ thân sinh Chủ tịch Hồ Chí Minh, tìm hiểu tư liệu và không gian trưng bày.";316;56
+320;"Khám phá sinh thái Vườn quốc gia Tràm Chim";"Đi xuồng xuyên rừng tràm, ngắm sếu đầu đỏ theo mùa và hệ sinh thái ngập nước.";317;56
+321;"Tham quan Làng hoa Sa Đéc";"Dạo giữa làng hoa kiểng rực rỡ, chụp ảnh và trải nghiệm làng nghề truyền thống.";318;56
+322;"Tham quan Nhà cổ Huỳnh Thủy Lê";"Khám phá kiến trúc Đông – Tây giao hòa và câu chuyện tình lịch sử ở Sa Đéc.";319;56
+323;"Mua sắm tại Chợ Sa Đéc";"Chợ trung tâm sầm uất, phong phú ẩm thực và đặc sản Đồng Tháp.";320;56
+324;"Tham quan Khu di tích Xẻo Quýt";"Trải nghiệm không gian căn cứ cách mạng giữa rừng tràm và kênh rạch hoang sơ.";321;56
+325;"Khám phá sinh thái KDL Gáo Giồng";"Đi xuồng xuyên rừng, ngắm chim trời và hệ sinh thái đặc trưng Đồng Tháp Mười.";322;56
+326;"Tản bộ – thư giãn tại Công viên Văn Miếu";"Không gian xanh trung tâm Cao Lãnh, điểm sinh hoạt cộng đồng và chụp ảnh.";323;56
+327;"Chiêm bái Chùa Phước Kiển (Sen Vua)";"Ngắm lá sen khổng lồ theo mùa và không gian chùa độc đáo ở Châu Thành.";324;56
+328;"Tham quan Đền thờ Vua Hùng Đồng Tháp";"Khu di tích tâm linh trang nghiêm, nơi tri ân cội nguồn dân tộc.";325;56
+329;"Chiêm bái Chùa Bửu Quang Sa Đéc";"Viếng chùa cổ giữa lòng Sa Đéc, kiến trúc thanh nhã và tĩnh lặng.";326;56
+330;"Khám phá sinh thái Khu du lịch Mỹ Trà";"Không gian sông nước miệt vườn, chèo xuồng và thưởng thức ẩm thực địa phương.";328;56
+331;"Mua sắm tại Chợ Cao Lãnh";"Chợ trung tâm thành phố, phong phú nông sản và món ăn đặc sản.";329;56
+332;"Tham quan di tích tại Đình Long Hưng (Lấp Vò)";"Khám phá đình làng cổ và lễ hội dân gian của cư dân ven sông.";330;56
+333;"Tham quan kiến trúc tại Nhà thờ Sa Đéc";"Chiêm ngưỡng kiến trúc Công giáo cổ kính ở trung tâm đô thị hoa kiểng.";331;56
+334;"Tham quan di tích tại Đình Tân Thuận Tây";"Tìm hiểu tín ngưỡng cộng đồng ở đình làng ngoại ô Cao Lãnh.";332;56
+335;"Khám phá sinh thái Cồn Phú Thuận";"Trải nghiệm cồn sông, vườn trái cây và đời sống ven sông Tiền.";333;56
+336;"Du ngoạn Cồn Ấu";"Đi ghe dọc cồn, check-in bãi bồi và thưởng thức ẩm thực Sa Đéc.";334;56
+337;"Chiêm bái Chùa Bửu Lâm (Cao Lãnh)";"Viếng chùa Phật giáo ở phường 1, không gian thanh tịnh giữa đô thị.";335;56
+338;"Tham quan di tích tại Đình Vĩnh Thới";"Khám phá đình làng vùng Lai Vung và các nghi thức cúng đình.";336;56
+339;"Mua sắm tại Chợ Lai Vung";"Chợ trung tâm nổi tiếng quýt hồng và ẩm thực địa phương.";337;56
+340;"Chiêm bái Chùa Long An (Lai Vung)";"Viếng chùa Phật giáo thị trấn, cầu an trong không khí yên bình.";338;56
+341;"Tham quan di tích tại Đình Hòa Thành (Tam Nông)";"Tìm hiểu văn hóa đình làng ở vùng đất Tràm Chim.";339;56
+342;"Tham quan di tích tại Đình Phú Cường (Tam Nông)";"Khám phá đình làng ven sông, lưu giữ giá trị văn hóa cộng đồng.";340;56
+343;"Mua sắm tại Chợ Tam Nông";"Chợ trung tâm Tràm Chim, tấp nập thủy sản đồng và nông sản.";341;56
+344;"Chiêm bái Chùa Phước Quang (Tam Nông)";"Viếng chùa ở thị trấn Tràm Chim, tĩnh tâm và cầu an.";342;56
+345;"Khám phá Đồng sen Tháp Mười";"Đi xuồng giữa đầm sen bạt ngàn, chụp ảnh và thưởng thức đặc sản từ sen.";343;56
+346;"Mua sắm tại Chợ Mỹ An (Tháp Mười)";"Chợ trung tâm huyện, nơi giao thương nhộn nhịp của Đồng Tháp Mười.";344;56
+347;"Chiêm bái Chùa Linh Sơn (Mỹ An)";"Viếng chùa Phật giáo giữa thị trấn, không gian gần gũi và yên ả.";345;56
+348;"Tham quan di tích tại Đình Long Hậu (Lai Vung)";"Khám phá đình làng và phong tục cúng đình đặc trưng miền Tây.";346;56
+349;"Mua sắm tại Chợ Hồng Ngự";"Chợ trung tâm thành phố biên – sôi động với hàng hóa phong phú.";347;56
+350;"Tản bộ – thư giãn tại Công viên Hồng Ngự";"Công viên trung tâm ven sông, lý tưởng dạo mát và chụp ảnh.";348;56
+351;"Tham quan kiến trúc tại Nhà thờ Hồng Ngự";"Chiêm ngưỡng công trình Công giáo ở trung tâm phố biên.";349;56
+352;"Tham quan di tích tại Đình Bình Thạnh (Hồng Ngự)";"Tìm hiểu đình làng cổ và sinh hoạt lễ hội cộng đồng địa phương.";350;56
+354;"Tham quan Đình Long Khánh";"Khám phá đình làng cổ ở Long Khánh A, tìm hiểu kiến trúc và phong tục lễ hội địa phương.";351;56
+355;"Mua sắm tại Chợ Tân Hồng";"Chợ trung tâm Sa Rài nhộn nhịp, phong phú nông sản và đặc sản vùng biên.";352;56
+356;"Tham quan Đình Sa Rài";"Di tích đình làng tiêu biểu của huyện Tân Hồng, nơi gìn giữ sinh hoạt văn hóa cộng đồng.";353;56
+357;"Chiêm bái Chùa Phú Thuận";"Viếng chùa Phật giáo ở Tân Công Chí, không gian thanh tịnh giữa cánh đồng.";354;56
+358;"Tham quan Đình Mỹ Hiệp";"Đình làng cổ vùng Mỹ Hiệp với kiến trúc truyền thống và lễ hội dân gian.";355;56
+359;"Mua sắm tại Chợ Mỹ Hiệp";"Chợ địa phương bán nông thủy sản và ẩm thực dân dã.";356;56
+360;"Tham quan Đình An Bình (Cao Lãnh)";"Tìm hiểu lịch sử và tín ngưỡng cộng đồng tại đình làng An Bình.";357;56
+361;"Mua sắm tại Chợ An Bình";"Chợ quê gần sông, tấp nập buôn bán mỗi sáng.";358;56
+362;"Chiêm bái Chùa Gò Tháp";"Viếng ngôi chùa gắn với quần thể di tích Gò Tháp, không gian tâm linh giữa đồng sen.";359;56
+363;"Khám phá Đồng Tháp Mười";"Trải nghiệm vùng đất ngập nước mênh mông, cảnh quan sông nước đặc trưng.";360;56
+364;"Ngắm Cánh đồng sen";"Đi xuồng giữa bạt ngàn sen, chụp ảnh và thưởng thức món ngon từ sen theo mùa.";361;56
+365;"Tham quan Đình Tân Khánh Trung";"Di tích đình làng vùng Lấp Vò, nơi lưu giữ phong tục và ký ức làng quê.";362;56
+366;"Chiêm bái Chùa Phước Long (Lấp Vò)";"Viếng chùa Phật giáo ở Long Hưng B, tĩnh tâm và cầu an.";363;56
+367;"Mua sắm tại Chợ Lấp Vò";"Chợ trung tâm huyện, phong phú nông sản – thủy sản địa phương.";364;56
+368;"Tản bộ – thư giãn tại Công viên Lấp Vò";"Không gian xanh giữa thị trấn, phù hợp dạo mát và tập luyện.";365;56
+369;"Tham quan Đình Bình Thành";"Khám phá đình làng ở Bình Thành, tìm hiểu kiến trúc và lễ hội.";366;56
+370;"Mua sắm tại Chợ Bình Thành";"Chợ địa phương gần ruộng đồng, đặc sản quê dân dã.";367;56
+371;"Tham quan Đình Tân Dương";"Di tích đình làng ở Lai Vung, nơi sinh hoạt văn hóa cộng đồng.";368;56
+372;"Chiêm bái Chùa Hưng Thiện";"Viếng chùa Phật giáo ở Tân Dương, không gian yên ả.";369;56
+373;"Tản bộ – thư giãn tại Công viên Sa Đéc";"Công viên trung tâm thành phố hoa kiểng, nhiều góc check-in xanh mát.";370;56
+374;"Chiêm bái Miếu Bà Chúa Xứ Núi Sam";"Thánh địa linh thiêng bậc nhất An Giang, điểm hành hương nổi tiếng miền Tây.";371;57
+375;"Chiêm bái Chùa Tây An";"Chùa cổ kiến trúc giao thoa Á–Âu độc đáo dưới chân Núi Sam.";372;57
+376;"Tham quan Lăng Thoại Ngọc Hầu";"Di tích thờ danh tướng khai khẩn vùng Châu Đốc – An Giang.";373;57
+377;"Mua sắm tại Chợ Châu Đốc";"Thiên đường mắm và đặc sản miền biên, nhộn nhịp cả ngày.";374;57
+378;"Dạo mát tại Công viên Châu Đốc";"Không gian công viên trung tâm để dạo bộ và ngắm phố.";375;57
+379;"Tham quan Hồ Ô Tà Sóc";"Hồ trên núi giữa quần thể Thất Sơn, phong cảnh hoang sơ.";376;57
+380;"Khám phá Rừng tràm Trà Sư";"Đi tắc ráng xuyên rừng, ngắm chim trời và thảm bèo xanh ngút mắt.";377;57
+381;"Chinh phục Núi Cấm";"‘Nóc nhà miền Tây’ với khí hậu mát mẻ, cảnh quan hùng vĩ.";378;57
+382;"Chiêm bái Tượng Phật Di Lặc Núi Cấm";"Tượng Phật lớn nổi bật giữa Núi Cấm, điểm hành hương – check-in nổi tiếng.";379;57
+383;"Tham quan Hồ Latina";"Hồ sinh thái dưới chân Núi Cấm, thích hợp dã ngoại cuối tuần.";380;57
+384;"Khám phá KDL Núi Sập";"Khu du lịch cảnh quan núi đá và hồ nước trong xanh.";381;57
+385;"Ngắm cảnh Hồ Ông Thoại";"Hồ nhân tạo đẹp ở Núi Sập, điểm dạo mát – chụp ảnh.";382;57
+386;"Tham quan Đình Mỹ Phước (Thoại Sơn)";"Di tích đình làng, nơi gìn giữ phong tục tín ngưỡng địa phương.";383;57
+387;"Chiêm bái Chùa Lầu Tịnh Biên";"Chùa kiến trúc tầng lầu độc đáo, góc chụp ảnh ấn tượng.";384;57
+388;"Tham quan Cửa khẩu Tịnh Biên";"Điểm mốc biên giới Việt–Campuchia, cửa ngõ giao thương sầm uất.";385;57
+389;"Khám phá Núi Dài";"Một trong bảy Núi Thất Sơn, thích hợp trekking nhẹ và ngắm cảnh.";386;57
+390;"Khám phá Núi Tô";"Núi đá tuyệt đẹp ở Tri Tôn, gần quần thể Tà Pạ.";387;57
+391;"Chiêm bái Chùa Tà Pạ";"Chùa Khmer trên triền núi, view cánh đồng Tà Pạ xanh mướt.";388;57
+392;"Ngắm Hồ Tà Pạ";"Hồ ‘Sơn thượng emerald’ trên núi, nước xanh biếc quanh năm.";389;57
+393;"Check-in Cánh đồng Tà Pạ";"Thảm lúa – ruộng bậc thoai thoải tạo nên khung cảnh ‘bức tranh đồng quê’.";390;57
+394;"Du ngoạn Cồn Phú Thuận (An Giang)";"Cồn sông hiền hòa, vườn cây trái và đời sống miệt vườn.";391;57
+395;"Mua sắm tại Chợ Long Xuyên";"Chợ trung tâm thành phố, phong phú thủy sản – nông sản – đặc sản An Giang.";392;57
+396;"Tham quan Nhà thờ Chính tòa Long Xuyên";"Kiến trúc Công giáo đặc trưng, điểm sinh hoạt tôn giáo lớn của giáo phận.";393;57
+397;"Dạo Công viên Nguyễn Du";"Công viên xanh giữa trung tâm Long Xuyên, phù hợp dạo mát chiều tối.";394;57
+398;"Chiêm bái Chùa Bửu Sơn (Long Xuyên)";"Ngôi chùa Phật giáo trang nghiêm tại phường Mỹ Bình.";395;57
+399;"Tham quan Đình Mỹ Phước (Long Xuyên)";"Di tích đình làng gắn với lịch sử hình thành đô thị sông Hậu.";396;57
+400;"Mua sắm tại TTTM Long Xuyên";"Trung tâm thương mại hiện đại – ăn uống, mua sắm và giải trí.";397;57
+401;"Ra bến đò Long Xuyên";"Bến phà – thuyền trên sông Hậu, điểm xuất phát các chuyến qua Cù Lao Ông Hổ.";398;57
+402;"Mua sắm tại Chợ Bình Khánh";"Chợ lớn của Long Xuyên, tấp nập từ sớm tinh mơ.";399;57
+403;"Tham quan Đình Mỹ Thạnh (Long Xuyên)";"Đình làng cổ ở phường Mỹ Thạnh, nơi gìn giữ giá trị văn hóa cộng đồng.";400;57
+404;"Chiêm bái Chùa Ông Bắc Đăng";"Viếng chùa Hoa ở Đông Xuyên, không gian tín ngưỡng người Hoa đặc trưng.";401;57
+405;"Mua sắm tại Chợ Mỹ Thới";"Chợ trung tâm phường Mỹ Thới, đa dạng nông – thủy sản địa phương.";403;57
+406;"Chiêm bái Chùa An Hòa (Mỹ Thới)";"Chùa Phật giáo giữa khu dân cư, yên tĩnh để cầu an – tịnh tâm.";404;57
+407;"Tham quan Đình Thoại Ngọc Hầu (Núi Sập)";"Di tích gắn với danh thần Thoại Ngọc Hầu, tìm hiểu lịch sử khai khẩn.";405;57
+408;"Dạo cảnh Hồ Ông Đề";"Hồ sinh thái ở Tây Phú, thích hợp dạo mát – chụp ảnh cuối tuần.";406;57
+409;"Mua sắm tại Chợ Óc Eo";"Chợ trung tâm vùng di chỉ cổ, phong phú món quê và đặc sản.";407;57
+410;"Tham quan Di chỉ Văn hóa Óc Eo";"Di tích khảo cổ nổi tiếng, dấu ấn vương quốc Phù Nam xưa.";408;57
+411;"Chiêm bái Chùa Linh Sơn (Óc Eo)";"Chùa Phật giáo địa phương, không gian thanh tịnh giữa vùng di chỉ.";409;57
+412;"Mua sắm tại Chợ Chợ Mới";"Chợ trung tâm huyện, sầm uất từ sáng sớm.";410;57
+413;"Tham quan Nhà thờ Chợ Mới";"Kiến trúc Công giáo trang nghiêm, điểm sinh hoạt tôn giáo lớn của huyện.";411;57
+414;"Tham quan Đình Kiến An";"Đình làng cổ, nơi gìn giữ phong tục – lễ hội cộng đồng.";412;57
+415;"Chiêm bái Chùa An Hòa Tự (Nhơn Mỹ)";"Chùa cổ với kiến trúc đặc sắc, không gian tĩnh tại.";413;57
+416;"Mua sắm tại Chợ Mỹ Luông";"Chợ trung tâm thị trấn, đa dạng hàng hóa – ẩm thực.";414;57
+417;"Tham quan Nhà thờ Mỹ Luông";"Nhà thờ Công giáo ở trung tâm, kiến trúc hài hòa.";415;57
+418;"Tham quan Đình Long Kiến";"Đình làng tiêu biểu vùng cù lao, lưu giữ giá trị văn hóa bản địa.";416;57
+419;"Chiêm bái Chùa Long Sơn (Long Kiến)";"Viếng chùa Phật giáo, tĩnh tâm và cầu an.";417;57
+420;"Mua sắm tại Chợ An Phú";"Chợ trung tâm vùng biên, phong phú đặc sản sông nước.";418;57
+421;"Tham quan Nhà thờ Khánh Bình";"Công trình Công giáo ở Khánh Bình, không gian trang nghiêm.";419;57
+422;"Tham quan Đền Bình Di";"Di tích lịch sử địa phương tại Khánh An, dấu ấn vùng biên.";420;57
+423;"Mua sắm tại Chợ Đa Phước";"Chợ trung tâm ven sông, tấp nập từ sáng.";421;57
+424;"Chiêm bái Chùa Bình Di (Khánh An)";"Chùa Khmer địa phương, sắc màu kiến trúc đặc trưng.";422;57
+425;"Tham quan Đình Quốc Thái";"Đình làng cổ ở Quốc Thái, gắn kết sinh hoạt cộng đồng.";423;57
+426;"Mua sắm tại Chợ Khánh An";"Chợ địa phương gần biên giới, hàng hóa phong phú.";424;57
+427;"Dạo Công viên An Phú";"Công viên trung tâm huyện, thích hợp dạo bộ – tập luyện.";425;57
+428;"Mua sắm tại Chợ Rạch Giá";"Chợ trung tâm thành phố biển, phong phú hải sản – đặc sản Kiên Giang.";426;58
+429;"Dạo Công viên Trần Quang Khải";"Công viên ven biển Rạch Giá, ngắm hoàng hôn và gió biển.";427;58
+430;"Tham quan Đình Nguyễn Trung Trực (Rạch Giá)";"Di tích thờ anh hùng Nguyễn Trung Trực, không gian tưởng niệm trang nghiêm.";428;58
+431;"Chiêm bái Chùa Tam Bảo (Rạch Giá)";"Chùa cổ giữa đô thị biển, không gian thanh tịnh.";429;58
+432;"Ra Bến tàu Rạch Giá đi Phú Quốc – Nam Du";"Cửa ngõ đường biển đến các đảo nổi tiếng Kiên Giang.";431;58
+433;"Tản bộ quanh Hồ Nguyễn Trung Trực";"Hồ trung tâm Rạch Giá, điểm dạo mát – chụp ảnh.";432;58
+434;"Mua sắm tại Chợ Hà Tiên";"Chợ biên giới sầm uất, nhiều đặc sản Campuchia – Kiên Giang.";433;58
+435;"Khám phá Núi Đá Dựng";"Cảnh quan núi đá vôi, hang động kỳ thú của Hà Tiên.";434;58
+436;"Tham quan Đền thờ Mạc Cửu";"Lăng họ Mạc – người khai phá đất Hà Tiên, di tích nổi tiếng.";435;58
+437;"Chiêm bái Chùa Tam Bảo (Hà Tiên)";"Chùa cổ gắn với lịch sử thị trấn thơ mộng Đông Hồ.";436;58
+438;"Tắm biển Bãi Mũi Nai";"Bãi biển đẹp, cát mịn – nước êm, ngắm hoàng hôn biên giới.";437;58
+439;"Check-in Cổng Tam Quan Hà Tiên";"Biểu tượng phố biển, gần khu di tích Bình San – Tô Châu.";438;58
+440;"Ngắm Núi Tô Châu";"Núi đá trầm mặc bên hồ Đông Hồ, góc nhìn toàn cảnh Hà Tiên.";439;58
+441;"Mua sắm tại Chợ Dương Đông";"Chợ lớn Phú Quốc, thiên đường hải sản – đồ khô – đặc sản.";440;58
+442;"Chiêm bái Chùa Sùng Hưng (Phú Quốc)";"Chùa cổ ở trung tâm Dương Đông, không gian yên bình.";441;58
+443;"Tham quan Dinh Cậu";"Miếu thờ trên mũi đá, biểu tượng tâm linh của đảo ngọc.";442;58
+444;"Tắm biển Bãi Trường";"Bờ biển dài nổi tiếng, lý tưởng ngắm hoàng hôn.";443;58
+445;"Dạo Suối Tranh";"Con suối trong rừng, mát lành – điểm dã ngoại cuối tuần.";444;58
+446;"Thăm Nhà thùng nước mắm Phú Quốc";"Làng nghề truyền thống trăm năm, tìm hiểu ủ chượp – nếm thử.";445;58
+447;"Mua sắm tại Chợ An Thới";"Chợ trung tâm phía Nam đảo, hải sản tươi mỗi sáng.";446;58
+448;"Tắm biển Bãi Sao";"Một trong những bãi biển đẹp nhất Phú Quốc, cát trắng – nước xanh.";447;58
+449;"Tham quan Nhà tù Phú Quốc";"Di tích chiến tranh với nhiều tư liệu – hiện vật quý.";448;58
+450;"Dạo Công viên An Thới";"Công viên đô thị, điểm nghỉ chân – vui chơi cho gia đình.";449;58
+451;"Thăm Đền thờ Nguyễn Trung Trực (Phú Quốc)";"Di tích tưởng niệm người anh hùng đất Nam Bộ trên đảo.";450;58
+452;"Check-in Hòn Phụ Tử";"Thắng cảnh biểu tượng Kiên Lương, ghé thăm cụm thắng cảnh ven biển.";451;58
+453;"Chiêm bái Chùa Hang (Kiên Lương)";"Chùa tọa trong hang núi, cảnh quan độc đáo.";452;58
+454;"Khám phá Núi Mo So";"Dãy núi đá vôi có hang động đẹp, thích hợp tham quan – chụp ảnh.";453;58
+455;"Mua sắm tại Chợ Kiên Lương";"Chợ trung tâm thị trấn ven biển, phong phú hải sản.";454;58
+456;"Tham quan Đền Vĩnh Hòa";"Đền thờ địa phương, sinh hoạt tín ngưỡng của cư dân Kiên Lương.";455;58
+457;"Mua sắm tại Chợ Hòn Đất";"Chợ trung tâm huyện, nhộn nhịp cả ngày.";456;58
+458;"Tham quan Đình Hòn Đất";"Đình làng cổ, dấu ấn văn hóa vùng ven biển – đồng bằng.";457;58
+459;"Tham quan Di tích Ba Chúc";"Không gian tưởng niệm lịch sử, ghi dấu bi thương một thời.";458;58
+460;"Mua sắm tại Chợ Tân Hiệp";"Chợ huyện sầm uất, nhiều nông sản – thủy sản đồng.";459;58
+461;"Chiêm bái Chùa Tân Hiệp";"Chùa Phật giáo ngay trung tâm thị trấn, không gian trang nghiêm.";460;58
+462;"Tham quan Đình Tân Hiệp";"Đình làng địa phương, nơi gìn giữ phong tục truyền thống.";461;58
+463;"Mua sắm tại Chợ Giồng Riềng";"Chợ trung tâm, đầu mối nông sản khu vực.";462;58
+464;"Tham quan Nhà thờ Giồng Riềng";"Kiến trúc Công giáo địa phương giữa lòng thị trấn.";463;58
+465;"Tham quan Đình Giồng Riềng";"Đình làng cổ – điểm tựa tinh thần cộng đồng.";464;58
+466;"Mua sắm tại Chợ An Biên (Thứ Ba)";"Chợ huyện gần biển, phong phú thủy sản.";465;58
+467;"Tham quan Đình An Biên";"Di tích đình làng vùng cửa sông – ven biển.";466;58
+468;"Mua sắm tại Chợ An Minh (Thứ 11)";"Chợ trung tâm huyện, nhộn nhịp buôn bán cả ngày.";467;58
+469;"Tham quan Đình An Minh";"Đình làng ở trung tâm thị trấn, gìn giữ nếp xưa.";468;58
+470;"Khám phá Vườn quốc gia U Minh Thượng";"Rừng tràm – đầm lầy than bùn độc đáo, ngắm chim hoang dã.";469;58
+471;"Mua sắm tại Chợ U Minh Thượng";"Chợ địa phương nhỏ, bán đặc sản rừng – đồng.";470;58
+472;"Tham quan Đình Minh Thuận";"Đình làng ở vùng rừng U Minh, không gian yên ả.";471;58
+473;"Mua sắm tại Chợ Châu Thành (KG)";"Chợ huyện gần Rạch Giá, hàng hóa phong phú.";472;58
+474;"Tham quan Đình Vĩnh Hòa Hiệp";"Đình làng cổ của cư dân Châu Thành, sinh hoạt lễ hội định kỳ.";473;58
+475;"Chiêm bái Chùa Vĩnh Hòa (Châu Thành)";"Chùa Phật giáo địa phương, tĩnh tâm – cầu an.";474;58
+476;"Mua sắm tại Chợ Bình Minh (Vĩnh Thuận)";"Chợ trung tâm, đặc sản đồng – sông.";475;58
+477;"Tham quan Nhà thờ Vĩnh Thuận";"Công trình Công giáo địa phương, không gian trang nghiêm.";476;58
+478;"Tham quan Đình Vĩnh Thuận";"Đình làng vùng sông nước, lưu giữ lễ hội truyền thống.";477;58
+479;"Mua sắm tại Chợ Thạnh Lộc";"Chợ địa phương gần Rạch Giá, giá cả phải chăng.";478;58
+480;"Chiêm bái Chùa Thạnh Lộc";"Chùa Phật giáo ở xã Thạnh Lộc, yên bình.";479;58
+481;"Dạo Công viên Rạch Giá";"Công viên trung tâm ven biển, thích hợp dạo mát – ngắm cảnh.";480;58
+482;"Dạo Bến Ninh Kiều";"Biểu tượng Tây Đô, bến du lịch ven sông Hậu, thuyền đêm lung linh.";481;59
+483;"Khám phá Chợ nổi Cái Răng";"Trải nghiệm mua bán trên sông từ tinh mơ – đặc sản miền Tây sông nước.";482;59
+484;"Tham quan Nhà cổ Bình Thủy";"Kiến trúc Pháp – Nam bộ giao hòa, bối cảnh của nhiều phim nổi tiếng.";483;59
+485;"Chiêm bái Chùa Ông (Cần Thơ)";"Chùa Hoa cổ kính ở trung tâm Ninh Kiều, không gian linh thiêng.";484;59
+486;"Chiêm bái Chùa Phật Học (Ninh Kiều)";"Ngôi chùa lớn giữa trung tâm, nơi sinh hoạt Phật tử đông đảo.";485;59
+487;"Ngắm Cầu đi bộ Ninh Kiều về đêm";"Cây cầu biểu tượng mới, lung linh ánh đèn trên sông Hậu.";486;59
+488;"Dạo Công viên Lưu Hữu Phước";"Công viên trung tâm, thường xuyên có lễ hội – sự kiện.";487;59
+489;"Tham quan Bảo tàng Cần Thơ";"Tìm hiểu lịch sử – văn hóa – đời sống sông nước Tây Đô.";488;59
+490;"Mua sắm tại Chợ Cần Thơ";"Chợ trung tâm cạnh bến Ninh Kiều, phong phú ẩm thực – đặc sản.";489;59
+491;"Chiêm bái Chùa Khánh Quang";"Chùa Phật giáo ở An Hòa, không gian yên bình.";490;59
+492;"Thiền viện Trúc Lâm Phương Nam";"Thiền viện rộng lớn ở Mỹ Khánh, kiến trúc thanh nhã – tĩnh tâm.";491;59
+493;"Trải nghiệm Làng du lịch Mỹ Khánh";"Khu du lịch miệt vườn: hái trái, trò dân gian, ẩm thực phong phú.";492;59
+494;"Ngắm Vườn cò Bằng Lăng";"Sân chim tự nhiên lớn, ngắm cò bay rợp trời lúc hoàng hôn.";493;59
+495;"Mua sắm tại Chợ Tân An (Cần Thơ)";"Chợ truyền thống lâu đời ở trung tâm Ninh Kiều.";494;59
+496;"Chiêm bái Chùa Munir Ansay";"Chùa Khmer nổi tiếng, mái vàng rực rỡ giữa lòng đô thị.";495;59
+497;"Dạo Công viên Hùng Vương (Cần Thơ)";"Công viên xanh, điểm tập luyện – dạo mát cuối tuần.";496;59
+498;"Mua sắm tại Chợ Xuân Khánh";"Chợ lớn của quận Ninh Kiều, tấp nập suốt ngày.";497;59
+499;"Tham quan Cảng Cái Cui";"Cảng hàng hóa của Cần Thơ, cửa ngõ logistics vùng ĐBSCL.";498;59
+500;"Tham quan Đình Bình Thủy";"Đình làng cổ, nơi sinh hoạt tín ngưỡng cộng đồng vùng Bình Thủy.";499;59
+501;"Tham quan Sân bay quốc tế Cần Thơ";"Cửa ngõ hàng không Tây Nam Bộ, kết nối các đường bay trong – ngoài nước.";500;59
+502;"Mua sắm tại Chợ Bình Thủy";"Chợ truyền thống lâu đời, nhiều đặc sản sông nước Cần Thơ.";501;59
+503;"Mua sắm tại Chợ Cái Răng (đất liền)";"Chợ ngay trung tâm phường Lê Bình, tiện ghé mua đặc sản.";502;59
+504;"Tham quan Đình Thới Thuận";"Đình làng cổ của vùng Thốt Nốt, lưu giữ sinh hoạt tín ngưỡng.";503;59
+505;"Mua sắm tại Chợ Thốt Nốt";"Chợ trung tâm nhộn nhịp, phong phú nông sản – thủy sản.";504;59
+506;"Chiêm bái Chùa Thới Long Cổ Tự";"Ngôi chùa cổ kính ở Ô Môn, không gian thanh tịnh.";505;59
+507;"Dạo Công viên Ô Môn";"Không gian xanh cho dạo bộ – tập luyện cuối tuần.";506;59
+508;"Mua sắm tại Chợ Ô Môn";"Chợ trung tâm quận, tấp nập từ sớm đến khuya.";507;59
+509;"Mua sắm tại Chợ Đông Thuận";"Chợ truyền thống của cư dân Ô Môn, giá cả phải chăng.";508;59
+510;"Tham quan Đình Đông Thuận";"Đình làng địa phương, lưu giữ lễ hội dân gian.";509;59
+511;"Mua sắm tại Chợ Phong Điền";"Chợ trung tâm huyện miệt vườn, nhiều trái cây tươi.";510;59
+512;"Tham quan Đình Mỹ Khánh";"Đình làng tiêu biểu vùng Mỹ Khánh, sinh hoạt cộng đồng.";511;59
+513;"Mua sắm tại Chợ Cờ Đỏ";"Chợ trung tâm huyện, đa dạng nông sản đồng bằng.";512;59
+514;"Tham quan Đình Cờ Đỏ";"Đình làng cổ, nơi gìn giữ phong tục tập quán.";513;59
+515;"Mua sắm tại Chợ Thạnh An";"Chợ truyền thống của vùng Vĩnh Thạnh, thân thiện – dân dã.";514;59
+516;"Tham quan Đình Thạnh An";"Đình làng địa phương, điểm tựa văn hóa cộng đồng.";515;59
+517;"Mua sắm tại Chợ Thạnh Lộc";"Chợ xã quy mô vừa, hàng hóa thiết yếu đầy đủ.";516;59
+518;"Tham quan Đình Vĩnh Trinh";"Đình làng ven sông, kiến trúc mộc mạc.";517;59
+519;"Mua sắm tại Chợ Vĩnh Trinh";"Chợ địa phương, nông sản tươi mỗi sáng.";518;59
+520;"Mua sắm tại Chợ Trung Thạnh";"Chợ xã, thuận tiện mua bán hằng ngày.";519;59
+521;"Chiêm bái Chùa Trung Thạnh";"Chùa Phật giáo yên bình giữa vùng quê.";520;59
+522;"Tham quan Đình Trung Nhất";"Di tích văn hóa làng xã, sinh hoạt lễ hội định kỳ.";521;59
+523;"Mua sắm tại Chợ Nhơn Nghĩa";"Chợ truyền thống ở Phong Điền, nhiều sản vật miệt vườn.";522;59
+524;"Tham quan Đình Thới Đông";"Đình làng ở Bình Thủy, gìn giữ giá trị tín ngưỡng bản địa.";523;59
+525;"Mua sắm tại Chợ Long Tuyền";"Chợ cổ vùng Long Tuyền, nổi tiếng món quê dân dã.";524;59
+526;"Tham quan Đình Long Tuyền";"Đình làng lâu đời, kiến trúc gỗ truyền thống.";525;59
+527;"Mua sắm tại Chợ Hưng Lợi";"Chợ lớn của Ninh Kiều, tấp nập cả ngày.";526;59
+528;"Tham quan Đình Hưng Lợi";"Không gian văn hóa làng giữa lòng đô thị.";527;59
+529;"Chiêm bái Chùa Linh Sơn (Ninh Kiều)";"Chùa Phật giáo, điểm tịnh tâm giữa phố.";528;59
+530;"Mua sắm tại Chợ An Hội";"Chợ địa phương, gần bến Ninh Kiều – tiện tham quan kết hợp.";529;59
+531;"Tham quan Đình An Hội";"Đình làng cổ kính, sinh hoạt cộng đồng truyền thống.";530;59
+532;"Tham quan Nhà thờ Chánh Tòa Cần Thơ";"Kiến trúc Công giáo trang nghiêm giữa trung tâm Ninh Kiều.";531;59
+533;"Di chuyển tại Bến xe Cần Thơ";"Cửa ngõ liên tỉnh, kết nối các tuyến xe miền Tây.";532;59
+534;"Dạo Công viên Sông Hậu";"Công viên ven sông rộng thoáng, ngắm bình minh – hoàng hôn.";533;59
+535;"Mua sắm tại Chợ Cái Khế";"Chợ trung tâm, gần khu khách sạn – thể thao Cái Khế.";534;59
+536;"Tham quan Đình Cái Khế";"Đình làng địa phương, điểm văn hóa giữa khu đô thị.";535;59
+537;"Mua sắm tại Chợ Vị Thanh";"Chợ trung tâm thành phố, nhiều đặc sản Hậu Giang.";536;60
+538;"Dạo Công viên Chiến Thắng";"Không gian xanh – tượng đài, điểm hẹn người dân Vị Thanh.";537;60
+539;"Tản bộ quanh Hồ Sen Vị Thanh";"Hồ trung tâm mát mẻ, lý tưởng dạo mát – chụp ảnh.";538;60
+540;"Tham quan Đình Vị Thanh";"Đình làng cổ, nơi gìn giữ bản sắc địa phương.";539;60
+541;"Chiêm bái Chùa Phổ Minh (Vị Thanh)";"Chùa Phật giáo giữa trung tâm, không gian trang nghiêm.";540;60
+542;"Mua sắm tại Chợ Ngã Bảy";"Chợ trung tâm đô thị ngã bảy sông nổi tiếng.";541;60
+543;"Chiêm bái Chùa Quan Âm (Ngã Bảy)";"Chùa Hoa đặc trưng, sắc màu kiến trúc nổi bật.";543;60
+544;"Dạo Công viên Ngã Bảy";"Điểm vui chơi – thư giãn ngay trung tâm thị xã.";544;60
+545;"Mua sắm tại Chợ Một Ngàn";"Chợ truyền thống vùng Châu Thành A, giá bình dân.";545;60
+546;"Tham quan Đình Một Ngàn";"Đình làng địa phương, sinh hoạt văn hóa cộng đồng.";546;60
+547;"Chiêm bái Chùa Tam Bảo (Một Ngàn)";"Chùa Phật giáo, không gian tĩnh lặng.";547;60
+548;"Mua sắm tại Chợ Bảy Ngàn";"Chợ địa phương quy mô vừa, hàng hóa thiết yếu.";548;60
+549;"Tham quan Đình Tân Hòa";"Đình làng gìn giữ lễ hội dân gian vùng sông nước.";549;60
+550;"Mua sắm tại Chợ Rạch Gòi";"Chợ trung tâm, phong phú nông sản – thực phẩm tươi.";550;60
+551;"Tham quan Đình Rạch Gòi";"Không gian tín ngưỡng cộng đồng, kiến trúc mộc mạc.";551;60
+552;"Chiêm bái Chùa Long Phước (Rạch Gòi)";"Chùa Phật giáo địa phương, yên bình.";552;60
+553;"Mua sắm tại Chợ Cái Tắc";"Chợ trung tâm Châu Thành A, sầm uất mỗi sáng.";553;60
+554;"Tham quan Đình Cái Tắc";"Đình làng cổ, nơi gắn kết cộng đồng địa phương.";554;60
+555;"Mua sắm tại Chợ Phụng Hiệp (Kinh Cùng)";"Chợ trung tâm huyện, đầu mối nông sản – thủy sản.";556;60
+556;"Chiêm bái Chùa Thiên Phước (Kinh Cùng)";"Chùa Phật giáo ngay trung tâm thị trấn.";557;60
+557;"Tham quan Đình Phụng Hiệp";"Đình làng lâu năm, sinh hoạt tín ngưỡng truyền thống.";558;60
+558;"Dạo Công viên Phụng Hiệp";"Công viên thị trấn, điểm sinh hoạt cộng đồng cuối tuần.";559;60
+559;"Mua sắm tại Chợ Cây Dương";"Chợ địa phương với nhiều mặt hàng thiết yếu.";560;60
+560;"Tham quan Đình Hiệp Hưng";"Đình làng xã Hiệp Hưng, không gian văn hóa bản địa.";561;60
+561;"Mua sắm tại Chợ Hòa An";"Chợ xã yên bình, thân thiện.";562;60
+562;"Tham quan Đình Hòa An";"Đình làng giữa cánh đồng, mộc mạc – gần gũi.";563;60
+563;"Mua sắm tại Chợ Vĩnh Thuận Tây";"Chợ xã vùng Vị Thủy, hàng hóa địa phương.";564;60
+564;"Tham quan Đình Vĩnh Thuận Tây";"Đình làng, điểm tựa tinh thần của cư dân.";565;60
+565;"Mua sắm tại Chợ Vị Thủy";"Chợ huyện tấp nập, đa dạng đặc sản vùng.";566;60
+566;"Tham quan Đình Vị Thủy";"Không gian văn hóa – tín ngưỡng của người Vị Thủy.";567;60
+567;"Mua sắm tại Chợ Long Mỹ";"Chợ trung tâm thị xã, nhiều sản vật miền Tây.";568;60
+568;"Tham quan Đình Long Mỹ";"Đình làng cổ, nơi gìn giữ lễ hội truyền thống.";569;60
+569;"Chiêm bái Chùa Minh Đức (Long Mỹ)";"Chùa Phật giáo địa phương, an yên.";570;60
+570;"Mua sắm tại Chợ Thuận Hưng";"Chợ xã bình dị, hàng hóa thiết yếu.";571;60
+571;"Tham quan Đình Thuận Hưng";"Đình làng, điểm sinh hoạt cộng đồng.";572;60
+572;"Mua sắm tại Chợ Xà Phiên";"Chợ xã vùng nông thôn, thân thiện – mộc mạc.";573;60
+573;"Tham quan Đình Xà Phiên";"Đình làng địa phương, kiến trúc giản dị.";574;60
+574;"Mua sắm tại Chợ Hỏa Tiến";"Chợ gần TP Vị Thanh, nhiều nông sản vườn.";575;60
+575;"Tham quan Đình Hỏa Tiến";"Đình làng xã Hỏa Tiến, điểm tựa tinh thần.";576;60
+576;"Mua sắm tại Chợ Tân Tiến";"Chợ phường, sôi động vào buổi sáng.";577;60
+577;"Tham quan Đình Tân Tiến";"Đình làng giữa đô thị trẻ Vị Thanh.";578;60
+578;"Mua sắm tại Chợ Vị Tân";"Chợ phường gần hồ trung tâm, tiện mua sắm.";579;60
+579;"Tham quan Đình Vị Tân";"Không gian tín ngưỡng cộng đồng Vị Thanh.";580;60
+580;"Mua sắm tại Chợ Hòa Lợi";"Chợ xã thuộc Huyện Châu Thành, hàng hóa thiết yếu.";581;60
+581;"Tham quan Đình Hòa Lợi";"Đình làng, nơi diễn ra lễ hội truyền thống.";582;60
+582;"Mua sắm tại Chợ Đông Phước";"Chợ xã ven sông, hải sản – nông sản tươi.";583;60
+583;"Tham quan Đình Đông Phước";"Đình làng, nét văn hóa Nam Bộ đặc trưng.";584;60
+584;"Mua sắm tại Chợ Phú Hữu";"Chợ xã yên bình, gần ruộng vườn.";585;60
+585;"Tham quan Đình Phú Hữu";"Đình làng giữa vùng cây trái Châu Thành.";586;60
+586;"Mua sắm tại Chợ Nhơn Nghĩa A";"Chợ địa phương thuộc Châu Thành A, gần gũi – thân thiện.";587;60
+587;"Tham quan Đình Nhơn Nghĩa A";"Điểm sinh hoạt văn hóa của người dân địa phương.";588;60
+588;"Mua sắm tại Chợ Tân Phú Thạnh";"Chợ xã sát QL1, thuận tiện giao thương.";589;60
+589;"Tham quan Đình Tân Phú Thạnh";"Đình làng, nơi diễn ra lễ hội hằng năm.";590;60
+590;"Chiêm bái Chùa Dơi (Mã Tộc)";"Chùa Khmer nổi tiếng với đàn dơi cư trú, kiến trúc độc đáo.";591;61
+591;"Tham quan Chùa Đất Sét";"Ngôi chùa đặc biệt với hàng ngàn tượng sáp, độc bản Nam Bộ.";592;61
+592;"Thăm Bảo tàng Sóc Trăng";"Tìm hiểu lịch sử – văn hóa ba dân tộc Kinh–Khmer–Hoa.";593;61
+593;"Mua sắm tại Chợ Sóc Trăng";"Chợ trung tâm tỉnh lỵ, phong phú ẩm thực – đặc sản.";594;61
+594;"Dạo Công viên Hồ Nước Ngọt";"Công viên lớn, hồ rộng thoáng để dạo mát – chụp ảnh.";595;61
+595;"Chiêm bái Chùa Phật Học 2";"Chùa Phật giáo hiện đại, không gian sinh hoạt tín ngưỡng.";596;61
+596;"Tham quan Đình An Hội";"Đình làng cổ giữa lòng thành phố Sóc Trăng.";597;61
+597;"Mua sắm tại Chợ Vĩnh Châu";"Chợ trung tâm thị xã biển, nhiều hải sản tươi.";598;61
+598;"Chiêm bái Chùa Âng Cùng (Vĩnh Châu)";"Chùa Khmer tiêu biểu, lễ hội truyền thống rộn ràng.";599;61
+599;"Tham quan Đình Vĩnh Châu";"Đình làng địa phương, gìn giữ phong tục – nghi lễ.";600;61
+600;"Mua sắm tại Chợ Kế Sách";"Chợ trung tâm huyện, đa dạng nông sản – thủy sản.";601;61
+602;"Mua sắm tại Chợ Ngã Năm";"Chợ trung tâm tấp nập, đặc sản Sóc Trăng.";602;61
+603;"Dạo Công viên Ngã Năm";"Không gian xanh ngay trung tâm thị xã để dạo bộ – chụp ảnh.";603;61
+604;"Tham quan Đình Long Mỹ (Ngã Năm)";"Đình làng địa phương, sinh hoạt tín ngưỡng truyền thống.";604;61
+605;"Chiêm bái Chùa Phước Lâm (Ngã Năm)";"Chùa Phật giáo yên tĩnh giữa khu phố.";605;61
+606;"Mua sắm tại Chợ Mỹ Xuyên";"Chợ trung tâm huyện, nhiều hải sản – nông sản tươi.";606;61
+607;"Tham quan Đình Mỹ Xuyên";"Đình làng cổ, điểm tựa văn hóa cộng đồng.";607;61
+608;"Chiêm bái Chùa Bát Nhã (Mỹ Xuyên)";"Chùa Phật giáo, không gian thanh tịnh.";608;61
+609;"Mua sắm tại Chợ Thạnh Trị";"Chợ huyện nhộn nhịp, giá cả bình dân.";609;61
+610;"Tham quan Đình Phú Lộc";"Đình làng địa phương, kiến trúc mộc mạc.";610;61
+611;"Chiêm bái Chùa Phú Lộc";"Chùa Phật giáo phục vụ nhu cầu tín ngưỡng người dân.";611;61
+612;"Mua sắm tại Chợ Châu Thành (ST)";"Chợ huyện sầm uất, thuận tiện mua đặc sản.";612;61
+613;"Tham quan Đình Châu Thành (ST)";"Không gian văn hóa – lễ hội bản địa.";613;61
+614;"Chiêm bái Chùa Bửu Quang (Châu Thành)";"Chùa Phật giáo, điểm dừng yên bình.";614;61
+615;"Mua sắm tại Chợ Kế Sách";"Chợ trung tâm ven sông, sản vật miệt vườn.";615;61
+616;"Tham quan Đình Kế Sách";"Đình làng lâu năm, giữ gìn phong tục lễ hội.";616;61
+617;"Chiêm bái Chùa Kế Sách";"Chùa Phật giáo địa phương, thanh tịnh.";617;61
+618;"Mua sắm tại Chợ An Lạc Tây";"Chợ xã quy mô vừa, hàng hóa thiết yếu.";618;61
+619;"Tham quan Đình An Lạc Tây";"Đình làng, sinh hoạt cộng đồng gắn kết.";619;61
+620;"Mua sắm tại Chợ Nhơn Mỹ";"Chợ địa phương, nông sản tươi mỗi sáng.";620;61
+621;"Tham quan Đình Nhơn Mỹ";"Không gian tín ngưỡng, kiến trúc giản dị.";621;61
+622;"Mua sắm tại Chợ Đại Ngãi";"Chợ trung tâm cửa ngõ sông Hậu.";622;61
+623;"Tham quan Đình Đại Ngãi";"Đình làng cổ, lễ hội dân gian định kỳ.";623;61
+624;"Chiêm bái Chùa Đại Ngãi";"Chùa Phật giáo giữa thị trấn ven sông.";624;61
+625;"Mua sắm tại Chợ Trần Đề";"Chợ trung tâm cửa biển, hải sản tươi.";625;61
+626;"Tham quan Đình Trần Đề";"Đình làng địa phương, nơi gìn giữ bản sắc.";626;61
+627;"Chiêm bái Chùa Trần Đề";"Chùa Phật giáo, điểm tịnh tâm của cư dân.";627;61
+628;"Mua sắm tại Chợ Cù Lao Dung";"Chợ huyện vùng cù lao, nông – thủy sản phong phú.";628;61
+629;"Tham quan Đình Cù Lao Dung";"Đình làng trên đất cù lao, gắn kết cộng đồng.";629;61
+630;"Chiêm bái Chùa Cù Lao Dung";"Chùa Phật giáo, không gian thanh bình.";630;61
+631;"Mua sắm tại Chợ Mỹ Tú (Huỳnh Hữu Nghĩa)";"Chợ trung tâm huyện, thân thiện – dân dã.";631;61
+632;"Tham quan Đình Mỹ Tú";"Đình làng tiêu biểu vùng nông nghiệp.";632;61
+633;"Chiêm bái Chùa Huỳnh Hữu Nghĩa";"Chùa Phật giáo, sinh hoạt tôn giáo địa phương.";633;61
+634;"Mua sắm tại Chợ Phú Tâm";"Chợ xã gọn nhỏ, hàng thiết yếu đầy đủ.";634;61
+635;"Tham quan Đình Phú Tâm";"Đình làng, điểm sinh hoạt tín ngưỡng.";635;61
+636;"Mua sắm tại Chợ Hưng Lợi (ST)";"Chợ xã của huyện Thạnh Trị, gần gũi.";636;61
+637;"Tham quan Đình Hưng Lợi (ST)";"Đình làng địa phương, kiến trúc mộc.";637;61
+638;"Mua sắm tại Chợ Long Phú";"Chợ trung tâm huyện ven sông, hàng hóa phong phú.";638;61
+639;"Tham quan Đình Long Phú";"Không gian văn hóa – tín ngưỡng của cư dân.";639;61
+640;"Mua sắm tại Chợ Liêu Tú";"Chợ xã ven biển, giá cả bình dân.";640;61
+641;"Tham quan Đình Liêu Tú";"Đình làng gần chợ, sinh hoạt lễ hội.";641;61
+642;"Mua sắm tại Chợ Thuận Hòa";"Chợ địa phương, nông sản – thủy sản tươi.";642;61
+643;"Tham quan Đình Thuận Hòa";"Đình làng, nơi tổ chức lễ hội hằng năm.";643;61
+644;"Mua sắm tại Chợ Hồ Đắc Kiện";"Chợ xã sầm uất, đặc sản quê.";644;61
+645;"Tham quan Đình Hồ Đắc Kiện";"Không gian tín ngưỡng cộng đồng địa phương.";645;61
+646;"Thăm Nhà Công Tử Bạc Liêu";"Biệt thự cổ nổi tiếng, kiến trúc Pháp.";646;62
+647;"Thăm Khu lưu niệm nhạc sĩ Cao Văn Lầu";"Tìm hiểu về Dạ cổ hoài lang và di sản đờn ca tài tử.";647;62
+648;"Chiêm bái Chùa Quan Âm Phật Đài (Nhà Mát)";"Chùa ven biển biểu tượng của Bạc Liêu.";648;62
+649;"Mua sắm tại Chợ Bạc Liêu";"Chợ trung tâm thành phố, đa dạng ẩm thực.";649;62
+650;"Dạo Công viên Trần Huỳnh";"Không gian sinh hoạt cộng đồng, cây xanh – hồ nước.";650;62
+651;"Hành hương Nhà thờ Tắc Sậy";"Nhà thờ nổi tiếng, điểm đến tâm linh Nam Bộ.";651;62
+652;"Mua sắm tại Chợ Giá Rai";"Chợ trung tâm thị xã, nhộn nhịp cả ngày.";652;62
+653;"Tham quan Đình Láng Tròn";"Đình làng cổ, sinh hoạt lễ hội địa phương.";653;62
+654;"Dạo Công viên Giá Rai";"Công viên thị xã, điểm thư giãn buổi tối.";654;62
+655;"Mua sắm tại Chợ Gành Hào";"Chợ ven biển, hải sản tươi mỗi sáng.";655;62
+656;"Tham quan Đình Gành Hào";"Đình làng cửa biển, gắn kết ngư dân.";656;62
+657;"Chiêm bái Chùa Gành Hào";"Chùa Phật giáo tại thị trấn ven biển.";657;62
+658;"Mua sắm tại Chợ Hòa Bình (BL)";"Chợ huyện, hàng hóa thiết yếu đầy đủ.";658;62
+659;"Tham quan Đình Hòa Bình (BL)";"Đình làng, gìn giữ phong tục truyền thống.";659;62
+660;"Chiêm bái Chùa Hòa Bình (BL)";"Chùa Phật giáo, điểm dừng tịnh tâm.";660;62
+661;"Mua sắm tại Chợ Vĩnh Lợi";"Chợ huyện Châu Hưng, nông – thủy sản phong phú.";661;62
+662;"Tham quan Đình Châu Hưng";"Đình làng, không gian văn hóa cộng đồng.";662;62
+663;"Chiêm bái Chùa Châu Hưng";"Chùa Phật giáo địa phương, thanh tịnh.";663;62
+664;"Mua sắm tại Chợ Hồng Dân (Ngan Dừa)";"Chợ trung tâm huyện, đặc sản miền sông nước.";664;62
+665;"Tham quan Đình Ngan Dừa";"Đình làng gắn với sinh hoạt lễ hội truyền thống.";665;62
+666;"Chiêm bái Chùa Ngan Dừa";"Chùa Phật giáo giữa thị trấn.";666;62
+667;"Mua sắm tại Chợ Phước Long";"Chợ trung tâm huyện, sôi động mỗi sáng.";667;62
+668;"Tham quan Đình Phước Long";"Đình làng lâu đời, kiến trúc mộc.";668;62
+669;"Chiêm bái Chùa Phước Long";"Chùa Phật giáo, điểm dừng tịnh tâm.";669;62
+670;"Mua sắm tại Chợ Vĩnh Phú Tây";"Chợ xã, hàng hóa thiết yếu.";670;62
+671;"Tham quan Đình Vĩnh Phú Tây";"Đình làng địa phương, lễ hội dân gian.";671;62
+672;"Mua sắm tại Chợ Long Điền Đông";"Chợ xã ở Đông Hải, gần biển.";672;62
+673;"Tham quan Đình Long Điền";"Đình làng, nơi sinh hoạt cộng đồng.";673;62
+674;"Mua sắm tại Chợ Điền Hải";"Chợ xã ven biển, hải sản tươi.";674;62
+675;"Tham quan Đình Điền Hải";"Đình làng địa phương, kiến trúc giản dị.";675;62
+676;"Mua sắm tại Chợ Vĩnh Lộc (HD)";"Chợ xã thuộc Hồng Dân, hàng thiết yếu.";676;62
+677;"Tham quan Đình Vĩnh Lộc (HD)";"Đình làng, điểm tựa tinh thần cư dân.";677;62
+678;"Mua sắm tại Chợ Vĩnh Mỹ B";"Chợ xã của TX Giá Rai, giá bình dân.";678;62
+679;"Tham quan Đình Vĩnh Mỹ B";"Đình làng địa phương, lễ hội hằng năm.";679;62
+680;"Mua sắm tại Chợ Phong Thạnh Đông A";"Chợ xã, phong phú nông sản.";680;62
+681;"Tham quan Đình Phong Thạnh Đông A";"Đình làng, nơi sinh hoạt văn hóa.";681;62
+682;"Mua sắm tại Chợ Ninh Quới";"Chợ xã thuộc Hồng Dân, thân thiện.";682;62
+683;"Tham quan Đình Ninh Quới";"Đình làng, điểm sinh hoạt cộng đồng.";683;62
+684;"Mua sắm tại Chợ Vĩnh Hậu (ven biển)";"Chợ ven biển, nhiều hải sản tươi sống.";684;62
+685;"Tham quan Đình Vĩnh Hậu";"Đình làng, kiến trúc mộc mạc.";685;62
+686;"Mua sắm tại Chợ Vĩnh Trạch Đông";"Chợ phường khu vực Nhà Mát – biển Bạc Liêu.";686;62
+687;"Tham quan Đình Vĩnh Trạch Đông";"Đình làng địa phương, lễ hội dân gian.";687;62
+688;"Mua sắm tại Chợ Hiệp Thành (BL)";"Chợ phường trung tâm, tiện mua sắm.";688;62
+689;"Tham quan Đình Hiệp Thành (BL)";"Đình làng giữa đô thị, gìn giữ bản sắc.";689;62
+690;"Mua sắm tại Chợ An Trạch Đông";"Chợ xã vùng biển, hải sản bình dân.";690;62
+691;"Tham quan Đình An Trạch Đông";"Đình làng, nơi gắn kết ngư dân.";691;62
+692;"Mua sắm tại Chợ Hưng Hội";"Chợ xã thuộc Vĩnh Lợi, gần ruộng vườn.";692;62
+693;"Tham quan Đình Hưng Hội";"Đình làng địa phương, không gian lễ hội.";693;62
+694;"Chiêm bái Chùa Hưng Hội";"Chùa Phật giáo, điểm tĩnh tâm của người dân.";694;62
+695;"Mua sắm tại Chợ Lộc Ninh";"Chợ xã thuộc Hồng Dân, hàng hóa thiết yếu.";695;62
+696;"Tham quan Đình Lộc Ninh";"Đình làng, kiến trúc đơn sơ.";696;62
+697;"Mua sắm tại Chợ Vĩnh Mỹ A";"Chợ xã của TX Giá Rai, nông sản tươi.";697;62
+698;"Tham quan Đình Vĩnh Mỹ A";"Đình làng, nơi sinh hoạt tín ngưỡng.";698;62
+699;"Mua sắm tại Chợ Tân Thạnh (Đông Hải)";"Chợ xã ven biển, nhiều hải sản.";699;62
+700;"Tham quan Đình Tân Thạnh (Đông Hải)";"Đình làng địa phương, lễ hội thường niên.";700;62
+701;"Mua sắm tại Chợ Cà Mau";"Chợ trung tâm thành phố, đặc sản miền Tây.";701;63
+702;"Dạo Công viên Văn Hóa Cà Mau";"Công viên lớn để đi bộ, chụp ảnh, thư giãn.";702;63
+703;"Chiêm bái Chùa Phật Tổ";"Chùa Phật giáo linh thiêng giữa trung tâm.";703;63
+704;"Tham quan Đình Tân Xuyên";"Đình làng, nơi sinh hoạt văn hóa – tín ngưỡng.";704;63
+705;"Mua sắm tại Chợ Tân Xuyên";"Chợ phường, hàng hóa thiết yếu phong phú.";705;63
+707;"Dạo Công viên Hùng Vương";"Không gian xanh, điểm check-in buổi tối.";707;63
+708;"Mua sắm tại Chợ An Xuyên";"Chợ phường nhộn nhịp, giá cả bình dân.";708;63
+709;"Tham quan Đình An Xuyên";"Đình làng địa phương, kiến trúc mộc mạc.";709;63
+710;"Mua sắm tại Chợ Lý Văn Lâm";"Chợ xã, nông sản tươi mới mỗi sáng.";710;63
+711;"Tham quan Đình Lý Văn Lâm";"Không gian tín ngưỡng cộng đồng.";711;63
+712;"Chiêm bái Chùa Lâm Quang";"Chùa Phật giáo thanh tịnh.";712;63
+713;"Mua sắm tại Chợ Tân Thành";"Chợ xã gần tuyến chính, tiện mua sắm.";713;63
+714;"Tham quan Đình Tân Thành";"Đình làng tổ chức lễ hội hằng năm.";714;63
+715;"Mua sắm tại Chợ Cái Nước";"Chợ trung tâm huyện ven kênh rạch.";715;63
+716;"Tham quan Đình Cái Nước";"Đình làng lâu đời, bản sắc địa phương.";716;63
+717;"Chiêm bái Chùa Cái Nước";"Chùa Phật giáo – điểm dừng tĩnh tâm.";717;63
+718;"Mua sắm tại Chợ Hưng Mỹ";"Chợ xã thân thiện, hàng thiết yếu đầy đủ.";718;63
+719;"Tham quan Đình Hưng Mỹ";"Không gian văn hóa cộng đồng.";719;63
+720;"Mua sắm tại Chợ Đông Hưng";"Chợ xã sôi động, nông sản địa phương.";720;63
+721;"Tham quan Đình Đông Hưng";"Đình làng gắn kết cư dân.";721;63
+722;"Mua sắm tại Chợ Đầm Dơi";"Chợ trung tâm huyện, hải sản tươi.";722;63
+723;"Tham quan Đình Đầm Dơi";"Đình làng, điểm tựa văn hóa.";723;63
+724;"Chiêm bái Chùa Đầm Dơi";"Chùa Phật giáo, không gian yên bình.";724;63
+725;"Mua sắm tại Chợ Tân Duyệt";"Chợ xã quy mô vừa, giá bình dân.";725;63
+726;"Tham quan Đình Tân Duyệt";"Đình làng, lễ hội truyền thống.";726;63
+727;"Mua sắm tại Chợ Thới Bình";"Chợ trung tâm huyện, tấp nập mỗi sáng.";727;63
+728;"Tham quan Đình Thới Bình";"Đình làng cổ, sinh hoạt cộng đồng.";728;63
+729;"Chiêm bái Chùa Thới Bình";"Chùa Phật giáo, kiến trúc giản dị.";729;63
+730;"Mua sắm tại Chợ Biện Nhị";"Chợ xã, hàng hóa thiết yếu.";730;63
+731;"Tham quan Đình Biện Nhị";"Không gian tín ngưỡng địa phương.";731;63
+732;"Mua sắm tại Chợ Trần Văn Thời";"Chợ trung tâm huyện ven sông.";732;63
+733;"Tham quan Đình Trần Văn Thời";"Đình làng tiêu biểu vùng sông nước.";733;63
+734;"Chiêm bái Chùa Trần Văn Thời";"Chùa Phật giáo giữa thị trấn.";734;63
+735;"Mua sắm tại Chợ Sông Đốc";"Chợ ven biển sầm uất, hải sản tươi.";735;63
+736;"Tham quan Đình Sông Đốc";"Đình làng cửa biển, gắn kết ngư dân.";736;63
+737;"Mua sắm tại Chợ Phong Điền (CM)";"Chợ xã, giá cả bình dân.";737;63
+738;"Tham quan Đình Phong Điền (CM)";"Đình làng, sinh hoạt lễ hội.";738;63
+739;"Mua sắm tại Chợ Năm Căn";"Chợ trung tâm huyện, đặc sản vùng Mũi.";739;63
+740;"Tham quan Đình Năm Căn";"Đình làng, kiến trúc truyền thống.";740;63
+741;"Chiêm bái Chùa Năm Căn";"Chùa Phật giáo, điểm tịnh tâm.";741;63
+742;"Mua sắm tại Chợ Hàng Vịnh";"Chợ xã ven sông, nông – thủy sản.";742;63
+743;"Tham quan Đình Hàng Vịnh";"Đình làng địa phương, lễ hội dân gian.";743;63
+744;"Mua sắm tại Chợ Ngọc Hiển (Rạch Gốc)";"Chợ trung tâm huyện cuối trời Nam.";744;63
+745;"Tham quan Đình Ngọc Hiển";"Đình làng tại thị trấn Rạch Gốc.";745;63
+746;"Chiêm bái Chùa Rạch Gốc";"Chùa Phật giáo, không gian thanh tịnh.";746;63
+747;"Mua sắm tại Chợ Viên An";"Chợ xã ven biển, hải sản phong phú.";747;63
+748;"Tham quan Đình Viên An";"Đình làng vùng cửa biển.";748;63
+749;"Mua sắm tại Chợ U Minh";"Chợ trung tâm huyện rừng tràm.";749;63
+750;"Tham quan Đình U Minh";"Đình làng, sinh hoạt cộng đồng.";750;63
+751;"Mua sắm tại Chợ Khánh Hội";"Chợ xã gần rừng – biển.";751;63
+752;"Tham quan Đình Khánh Hội";"Đình làng địa phương, kiến trúc mộc.";752;63
+753;"Mua sắm tại Chợ Khánh An";"Chợ xã, hàng hóa thiết yếu.";753;63
+754;"Tham quan Đình Khánh An";"Không gian tín ngưỡng cộng đồng.";754;63
+755;"Mua sắm tại Chợ Nguyễn Phích";"Chợ xã, nông sản địa phương.";755;63
+756;"Tham quan Đình Nguyễn Phích";"Đình làng, lễ hội truyền thống.";756;63
+757;"Mua sắm tại Chợ Đôi Vàm";"Chợ xã ven biển, hải sản tươi.";757;63
+758;"Tham quan Đình Đôi Vàm";"Đình làng địa phương, kiến trúc giản dị.";758;63
+759;"Cúng bái tại chùa Đôi Vàm";"Chùa mang kiến trúc giản dị, thanh tịnh.";759;63
+760;"Mua sắm tại Chợ Phú Mỹ";"Chợ xã nhộn nhịp, hải sản phong phú.";760;63
+761;"Tham quan Đình Phú Mỹ";"Đình làng, nơi sinh hoạt cộng đồng.";761;63
+762;"Mua sắm tại Chợ Tân Hải";"Chợ xã ven biển, hải sản tươi.";762;63
+763;"Tham quan Đình Tân Hải";"Đình làng địa phương, kiến trúc mộc.";763;63
+764;"Mua sắm tại Chợ Tam Gạch Chèo";"Chợ xã, hàng hóa thiết yếu.";764;63
+765;"Tham quan Đình Tam Gạch Chèo";"Không gian tín ngưỡng cộng đồng.";765;63
+766;"Mua sắm tại Chợ Tân Tiến (CM)";"Chợ xã, nông sản địa phương.";766;63
+767;"Tham quan Đình Tân Tiến (CM)";"Đình làng, lễ hội truyền thống.";767;63
+768;"Mua sắm tại Chợ Phú Tân";"Chợ xã ven biển, hải sản tươi.";768;63
+769;"Tham quan Đình Phú Tân";"Đình làng địa phương, kiến trúc giản dị.";769;63
+770;"Mua sắm tại Chợ Cái Tắc";"Chợ xã nhộn nhịp, nhiều nông sản địa phương.";770;63
+771;"Tham quan Đình Cái Tắc";"Đình làng, nơi sinh hoạt cộng đồng.";771;63

@@ -1,0 +1,359 @@
+"festival_id";"name";"month";"description";"province_id";"destination_id"
+1;"Lễ hội Tết Nguyên Đán";"Tháng 1 hoặc 2";"Lễ hội lớn nhất năm, bao gồm các sự kiện như Đường hoa Nguyễn Huệ và Hội hoa xuân Tao Đàn.";50;23
+2;"Lễ hội Áo dài TP. Hồ Chí Minh";"Tháng 3";"Sự kiện tôn vinh vẻ đẹp của tà áo dài truyền thống Việt Nam qua các hoạt động diễu hành, triển lãm.";50;23
+3;"Lễ hội Chùa Bà Thiên Hậu (Vía Bà)";"Tháng 3 (Âm lịch)";"Lễ hội lớn của cộng đồng người Hoa để tỏ lòng thành kính với Bà Thiên Hậu, có lễ rước kiệu và múa lân.";50;36
+4;"Ngày hội Du lịch TP. Hồ Chí Minh";"Tháng 4";"Sự kiện quảng bá du lịch lớn nhất của thành phố, giới thiệu các sản phẩm, tour du lịch hấp dẫn.";50;37
+5;"Lễ hội Trái cây Nam Bộ";"Tháng 6";"Giới thiệu sự đa dạng của các loại trái cây miền Nam qua chợ nổi, nghệ thuật tạo hình trái cây.";50;7
+6;"Lễ hội Lăng Ông Bà Chiểu";"Tháng 8 (Âm lịch)";"Lễ giỗ Tả quân Lê Văn Duyệt với các nghi thức tế lễ trang trọng và biểu diễn hát bội.";50;38
+7;"Lễ hội Nghinh Ông Cần Giờ";"Tháng 8 (Âm lịch)";"Lễ hội của ngư dân cầu mưa thuận gió hòa, được công nhận là Di sản văn hóa phi vật thể quốc gia.";50;39
+8;"Lễ hội Âm nhạc Quốc tế Hò Dô";"Tháng 12";"Sự kiện âm nhạc đa thể loại quy tụ nhiều nghệ sĩ nổi tiếng trong nước và quốc tế.";50;23
+9;"Giải Marathon Quốc tế TP.HCM";"Tháng 12";"Sự kiện thể thao quốc tế thu hút hàng ngàn vận động viên tham gia chạy qua các tuyến đường biểu tượng.";50;40
+10;"Lễ hội Tết Nguyên Đán";"Tháng 1 hoặc 2";"Lễ hội lớn nhất năm, bao gồm các sự kiện như Đường hoa Nguyễn Huệ và Hội hoa xuân Tao Đàn.";50;35
+11;"Lễ hội Áo dài TP.HCM";"Tháng 3";"Tôn vinh vẻ đẹp của tà áo dài Việt qua các chương trình biểu diễn và diễu hành tại trung tâm thành phố.";50;23
+12;"Lễ hội Văn hóa Dân gian Nguyễn Huệ";"Tháng 4";"Tổ chức biểu diễn âm nhạc dân gian, trò chơi dân tộc và trưng bày sản phẩm truyền thống tại phố đi bộ Nguyễn Huệ.";50;23
+13;"Lễ hội Countdown Sài Gòn";"Tháng 12";"Sự kiện âm nhạc và pháo hoa chào năm mới tại phố đi bộ Nguyễn Huệ, thu hút hàng chục ngàn người tham dự.";50;23
+14;"Lễ hội Phật Đản tại Chùa Vĩnh Nghiêm";"Tháng 4 (Âm lịch)";"Trang hoàng cờ phướn, lễ rước Phật, tụng kinh và phát quà từ thiện tại ngôi chùa lớn nhất thành phố.";50;19
+15;"Lễ Vu Lan tại Chùa Vĩnh Nghiêm";"Tháng 7 (Âm lịch)";"Lễ cài bông hồng, tụng kinh cầu an – cầu siêu và các hoạt động công quả, từ thiện.";50;19
+16;"Lễ hội Nguyên Tiêu Quận 5 (Chợ Lớn)";"Rằm tháng Giêng (Âm lịch)";"Diễn hành lân – sư – rồng, rước kiệu, dâng hương tại các hội quán và Chùa Bà Thiên Hậu.";50;36
+17;"Lễ Giáng Sinh tại Nhà thờ Đức Bà";"Tháng 12";"Trang trí hang đá – cây thông, thánh lễ lúc nửa đêm và các hoạt động cộng đồng tại khu trung tâm.";50;4
+18;"Lễ Phục Sinh tại Nhà thờ Đức Bà";"Tháng 3–4";"Lễ tưởng niệm và mừng Chúa phục sinh với các thánh lễ trọng thể, thu hút giáo dân trong và ngoài thành phố.";50;4
+19;"Lễ Giáng Sinh tại Nhà thờ Tân Định";"Tháng 12";"Trang trí rực rỡ, thánh lễ đêm và sinh hoạt cộng đồng giáo dân tại Nhà thờ Tân Định.";50;9
+20;"Nghi lễ cúng bái hằng năm tại Chùa Giác Lâm";"Quanh năm";"Dâng hương, tụng kinh, cầu phúc và cúng dường tại ngôi chùa cổ nhất Sài Gòn.";50;8
+21;"Nghi lễ cúng bái hằng năm tại Thiền viện Quảng Đức";"Quanh năm";"Hành hương, lễ Phật, cầu an và các khóa tu định kỳ tại quận 3.";50;9
+22;"Hoạt động văn hóa – du lịch tại Bảo tàng Chứng tích Chiến tranh";"Quanh năm";"Triển lãm ảnh, trưng bày hiện vật, giao lưu văn hóa – giáo dục lịch sử.";50;15
+23;"Hoạt động văn hóa – du lịch tại Bảo tàng Mỹ thuật TP.HCM";"Quanh năm";"Triển lãm mỹ thuật, tranh sơn dầu, gốm sứ và các chương trình nghệ thuật đặc sắc.";50;32
+24;"Hoạt động văn hóa – du lịch tại Bảo tàng Tôn Đức Thắng";"Quanh năm";"Trưng bày hiện vật và triển lãm kỷ niệm ngày sinh Chủ tịch Tôn Đức Thắng.";50;5
+25;"Hoạt động văn hóa – du lịch tại Công viên Văn hóa Đầm Sen";"Quanh năm";"Sự kiện lễ hội mùa xuân, diễu hành đường hoa, hội thi và biểu diễn nghệ thuật.";50;10
+26;"Hoạt động văn hóa – du lịch tại Khu du lịch Suối Tiên";"Quanh năm";"Lễ hội mùa hè, trò chơi dân gian, biểu diễn ca múa nhạc và lễ vía Ngọc Hoàng.";50;25
+27;"Hoạt động văn hóa – du lịch tại Nhà hát Thành phố";"Quanh năm";"Các buổi biểu diễn nghệ thuật, hòa nhạc, múa ballet và chương trình giao lưu quốc tế.";50;31
+28;"Hoạt động văn hóa – du lịch tại Phố Tây Bùi Viện";"Quanh năm";"Biểu diễn đường phố, lễ hội bia, âm nhạc và hoạt động du lịch về đêm đặc trưng.";50;24
+29;"Hoạt động văn hóa – du lịch tại Thảo cầm viên Sài Gòn";"Quanh năm";"Tổ chức các sự kiện giáo dục môi trường, vui chơi thiếu nhi, triển lãm động vật.";50;28
+30;"Lễ hội tại Dinh Độc Lập";"Hằng năm";"Tổ chức triển lãm, đón khách quốc tế và các sự kiện văn hóa – lịch sử quan trọng của quốc gia.";50;14
+31;"Lễ hội tại Khu dự trữ sinh quyển Rừng Sác Cần Giờ";"Hằng năm";"Tổ chức các hoạt động du lịch sinh thái, tuyên truyền bảo tồn thiên nhiên và cộng đồng.";50;27
+32;"Lễ hội tại Khu vui chơi giải trí tuyết Snow Town";"Hằng năm";"Sự kiện mùa đông và hoạt động trải nghiệm tuyết độc đáo giữa lòng thành phố.";50;34
+33;"Hoạt động văn hóa – du lịch tại Bảo tàng Thành phố Hồ Chí Minh";"Quanh năm";"Trưng bày hình ảnh, tư liệu và di tích lịch sử về quá trình phát triển của Sài Gòn.";50;13
+34;"Lễ hội Kỳ Yên Long An";"Tháng 3 (Âm lịch)";"Lễ cầu an, tế thần Thành Hoàng tại các đình làng trong tỉnh Long An.";51;175
+35;"Nghi lễ cúng bái hằng năm tại Chùa Thiên Châu";"Quanh năm";"Tụng kinh, dâng hương, cầu an đầu năm và các ngày rằm – mồng một.";51;176
+36;"Nghi lễ cúng bái hằng năm tại Nhà thờ Đức Mẹ Mân Côi";"Tháng 12";"Thánh lễ Giáng Sinh và các hoạt động cộng đồng Công giáo tại địa phương.";51;177
+37;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Cát Tường Phú Sinh";"Quanh năm";"Tổ chức sự kiện, hội chợ, và chương trình du lịch cuối tuần.";51;178
+38;"Hoạt động văn hóa – du lịch tại Làng cổ Phước Lộc Thọ";"Quanh năm";"Triển lãm đồ cổ, tái hiện kiến trúc truyền thống và lễ hội văn hóa dân gian.";51;179
+39;"Nghi lễ cúng bái hằng năm tại Chùa Tôn Thạnh";"Quanh năm";"Tụng kinh, cúng dường và tưởng niệm thi hào Nguyễn Đình Chiểu.";51;180
+40;"Hoạt động văn hóa – du lịch tại Khu di tích Nguyễn Huệ – Nguyễn Đình Chiểu";"Hằng năm";"Tổ chức lễ tưởng niệm và hoạt động giáo dục truyền thống.";51;181
+41;"Lễ hội tại Khu di tích Vàm Nhựt Tảo";"Hằng năm";"Tưởng niệm anh hùng Nguyễn Trung Trực và các liệt sĩ hy sinh tại Long An.";51;182
+42;"Nghi lễ cúng bái hằng năm tại Chùa Long Thạnh";"Quanh năm";"Dâng hương, cầu an, và tổ chức khóa lễ tại chùa Long Thạnh.";51;183
+43;"Hoạt động văn hóa – du lịch tại Khu bảo tồn Đất ngập nước Láng Sen";"Hằng năm";"Tổ chức lễ hội môi trường, du lịch sinh thái và tuyên truyền bảo tồn thiên nhiên.";51;184
+44;"Hoạt động văn hóa – du lịch tại Khu du lịch Happyland Long An";"Quanh năm";"Lễ hội âm nhạc, trình diễn ánh sáng và các hoạt động du lịch cuối tuần.";51;185
+45;"Hoạt động văn hóa – du lịch tại Cảng biển Tân Lập – Mộc Hóa";"Quanh năm";"Tổ chức sự kiện du lịch sinh thái và lễ hội truyền thống vùng sông nước.";51;186
+46;"Nghi lễ cúng bái hằng năm tại Đình Bình Lập";"Tháng 2 (Âm lịch)";"Lễ Kỳ Yên, cầu an và dâng hương tưởng niệm Thành Hoàng làng.";51;187
+47;"Nghi lễ cúng bái hằng năm tại Chùa Phước Lâm";"Quanh năm";"Lễ cầu an, cúng dường và hoạt động tu học tại chùa.";51;188
+48;"Lễ hội tại Đình Tân An";"Tháng 3 (Âm lịch)";"Lễ hội Kỳ Yên lớn, cầu an và tưởng nhớ công đức tiền nhân vùng Tân An.";51;189
+49;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Long An Eco Park";"Quanh năm";"Các hoạt động tham quan, chụp ảnh, tổ chức dã ngoại và lễ hội ẩm thực.";51;190
+50;"Hoạt động văn hóa – du lịch tại Nhà cổ Trăm Cột";"Hằng năm";"Tham quan kiến trúc nhà cổ và tổ chức lễ hội truyền thống của làng nghề Long Hựu Đông.";51;191
+51;"Hoạt động văn hóa – du lịch tại Cầu Tân An";"Hằng năm";"Các sự kiện văn hóa – du lịch ven sông Vàm Cỏ và lễ hội giao lưu địa phương.";51;192
+52;"Nghi lễ cúng bái hằng năm tại Chùa Vạn Phước";"Quanh năm";"Lễ rằm – mồng một, khóa tu, tụng kinh và phóng sinh tại chùa.";51;193
+53;"Lễ hội tưởng niệm Nguyễn Trung Trực";"Tháng 8 (Âm lịch)";"Lễ rước, tế nghĩa sĩ và tưởng niệm anh hùng Nguyễn Trung Trực tại Long An.";51;194
+54;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Tân Lập";"Quanh năm";"Lễ hội đua xuồng, chương trình du lịch rừng tràm và bảo tồn sinh thái.";51;195
+55;"Lễ hội tại Trung tâm Văn hóa Long An";"Hằng năm";"Tổ chức hội chợ, giao lưu văn hóa – nghệ thuật và triển lãm địa phương.";51;196
+56;"Nghi lễ cúng bái hằng năm tại Nhà thờ Tân An";"Tháng 12";"Thánh lễ Giáng Sinh và sinh hoạt cộng đồng Công giáo.";51;197
+57;"Lễ hội tại Đình Vĩnh Hưng";"Tháng 3 (Âm lịch)";"Tổ chức lễ Kỳ Yên, cầu an và tưởng nhớ công đức tiền nhân vùng biên giới.";51;198
+58;"Hoạt động văn hóa – du lịch tại Cánh đồng năng lượng mặt trời Long An";"Hằng năm";"Tổ chức tham quan, trải nghiệm và lễ hội về năng lượng tái tạo, bảo vệ môi trường.";51;199
+59;"Lễ hội Nghinh Ông Tiền Giang";"Tháng 8 (Âm lịch)";"Lễ cầu ngư truyền thống của ngư dân tại Đình Tân Long, TP. Mỹ Tho.";52;223
+60;"Lễ hội Cầu Bông Gò Công";"Tháng 2 (Âm lịch)";"Lễ cầu mùa bội thu và tưởng nhớ công đức tiền nhân tại thị xã Gò Công.";52;224
+61;"Nghi lễ cúng bái hằng năm tại Chùa Vĩnh Tràng";"Quanh năm";"Lễ Phật Đản, Vu lan, cầu an đầu năm, thuyết pháp và phóng sinh.";52;225
+62;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chánh Tòa Mỹ Tho";"Tháng 12";"Thánh lễ Giáng Sinh, Phục Sinh và các hoạt động bác ái tại Tiền Giang.";52;226
+63;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Thới Sơn";"Quanh năm";"Tham quan miệt vườn, đờn ca tài tử, và ẩm thực đặc sản sông nước Tiền Giang.";52;227
+64;"Hoạt động văn hóa – du lịch tại Chợ nổi Cái Bè";"Quanh năm";"Hoạt động buôn bán, trải nghiệm văn hóa sông nước và lễ hội mùa nước nổi.";52;228
+65;"Hoạt động văn hóa – du lịch tại Khu du lịch Cồn Thới Sơn";"Quanh năm";"Tổ chức lễ hội trái cây, ẩm thực, và các hoạt động vui chơi dân gian.";52;229
+66;"Hoạt động văn hóa – du lịch tại Khu du lịch biển Tân Thành";"Quanh năm";"Các lễ hội du lịch biển, hội chợ hải sản và chương trình bảo tồn sinh thái biển.";52;230
+67;"Hoạt động văn hóa – du lịch tại Lăng Hoàng Gia Gò Công";"Hằng năm";"Lễ tưởng niệm, dâng hương và tham quan di tích lịch sử nhà Nguyễn tại Gò Công.";52;231
+68;"Hoạt động văn hóa – du lịch tại Khu di tích Rạch Gầm – Xoài Mút";"Hằng năm";"Lễ tưởng niệm chiến thắng lịch sử và hoạt động giáo dục truyền thống.";52;232
+69;"Nghi lễ cúng bái hằng năm tại Đình Long Hưng";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên truyền thống, cầu quốc thái dân an và tưởng nhớ tiền nhân.";52;233
+70;"Hoạt động văn hóa – du lịch tại Di tích Ấp Bắc";"Hằng năm";"Lễ tưởng niệm và giáo dục truyền thống về trận Ấp Bắc anh hùng.";52;234
+71;"Hoạt động văn hóa – du lịch tại Trung tâm Văn hóa Tiền Giang";"Quanh năm";"Tổ chức hội chợ, liên hoan ẩm thực và sự kiện nghệ thuật địa phương.";52;235
+72;"Hoạt động văn hóa – du lịch tại Khu bảo tồn sinh thái Đồng Tháp Mười";"Hằng năm";"Du lịch sinh thái, bảo tồn rừng tràm và lễ hội môi trường.";52;236
+73;"Hoạt động văn hóa – du lịch tại Chùa Linh Phước (Mỹ Tho)";"Quanh năm";"Lễ Phật Đản, Vu lan, cầu an và hoạt động từ thiện xã hội.";52;237
+74;"Nghi lễ cúng bái hằng năm tại Đình Tân Phong";"Tháng 2 (Âm lịch)";"Lễ Kỳ Yên, cầu phúc và dâng hương Thành Hoàng làng.";52;238
+75;"Hoạt động văn hóa – du lịch tại Khu du lịch Cồn Phụng";"Quanh năm";"Biểu diễn đờn ca tài tử, lễ hội trái cây và tham quan di tích Đạo Dừa.";52;239
+76;"Hoạt động văn hóa – du lịch tại Cồn Quy";"Quanh năm";"Du lịch miệt vườn, đờn ca tài tử và lễ hội ẩm thực truyền thống.";52;240
+77;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Đồng Tháp Mười";"Hằng năm";"Lễ hội hoa, triển lãm sinh thái và bảo tồn tự nhiên.";52;241
+78;"Lễ hội tại Nhà thờ Tin Lành Mỹ Tho";"Tháng 12";"Lễ Giáng Sinh và các chương trình ca nhạc, cầu nguyện cộng đồng.";52;242
+79;"Lễ hội tại Chùa Bửu Lâm";"Quanh năm";"Lễ cầu an, tụng kinh, và tổ chức khóa tu tại trung tâm Phật giáo thành phố Mỹ Tho.";52;243
+80;"Hoạt động văn hóa – du lịch tại Chùa Phước Lâm (Cai Lậy)";"Quanh năm";"Tụng kinh, cúng dường, cầu an và tổ chức lễ Vu lan báo hiếu.";52;244
+81;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Vàm Láng";"Hằng năm";"Tổ chức lễ hội Nghinh Ông và các hoạt động du lịch biển truyền thống.";52;245
+82;"Hoạt động văn hóa – du lịch tại Bảo tàng Tiền Giang";"Quanh năm";"Trưng bày, triển lãm về lịch sử, văn hóa, và truyền thống vùng sông Tiền.";52;246
+83;"Hoạt động văn hóa – du lịch tại Chợ Mỹ Tho";"Quanh năm";"Tổ chức hội chợ xuân, trưng bày sản vật địa phương và sự kiện du lịch nội tỉnh.";52;247
+84;"Lễ hội Dừa Bến Tre";"Tháng 11 (2 năm/lần)";"Tôn vinh cây dừa và người làm nghề dừa, tổ chức tại trung tâm TP. Bến Tre.";53;230
+85;"Lễ hội Nghinh Ông Bình Đại";"Tháng 8 (Âm lịch)";"Lễ cầu ngư truyền thống của ngư dân vùng biển Bình Đại.";53;231
+86;"Nghi lễ cúng bái hằng năm tại Chùa Viên Minh";"Quanh năm";"Lễ rằm, cúng vía và cầu an trong không khí thanh tịnh.";53;232
+87;"Hoạt động văn hóa – du lịch tại Khu du lịch Cồn Phụng";"Quanh năm";"Tham quan di tích Đạo Dừa, thưởng thức đặc sản và biểu diễn đờn ca tài tử.";53;233
+88;"Hoạt động văn hóa – du lịch tại Cồn Quy";"Quanh năm";"Trải nghiệm miệt vườn, thưởng thức trái cây và nghe đờn ca tài tử.";53;234
+89;"Hoạt động văn hóa – du lịch tại Làng nghề kẹo dừa Bến Tre";"Quanh năm";"Trải nghiệm quy trình làm kẹo dừa truyền thống và mua sắm đặc sản địa phương.";53;235
+90;"Hoạt động văn hóa – du lịch tại Khu du lịch Lan Vương";"Quanh năm";"Trò chơi dân gian, tát mương bắt cá và ẩm thực miệt vườn đặc trưng Bến Tre.";53;236
+91;"Hoạt động văn hóa – du lịch tại Khu du lịch Phú An Khang";"Quanh năm";"Tổ chức lễ hội trái cây, sự kiện ẩm thực và vui chơi giải trí sinh thái.";53;237
+92;"Hoạt động văn hóa – du lịch tại Khu du lịch Làng Bè";"Quanh năm";"Các hoạt động trải nghiệm nông nghiệp và lễ hội ẩm thực Nam Bộ.";53;238
+93;"Nghi lễ cúng bái hằng năm tại Chùa Phước Hậu";"Quanh năm";"Tụng kinh, cầu an, lễ vía và sinh hoạt Phật giáo định kỳ.";53;239
+94;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chính Tòa Bến Tre";"Tháng 12";"Thánh lễ Giáng Sinh, cầu nguyện và sinh hoạt cộng đồng Công giáo.";53;240
+95;"Hoạt động văn hóa – du lịch tại Di tích Nguyễn Đình Chiểu";"Tháng 7";"Lễ tưởng niệm nhà thơ yêu nước Nguyễn Đình Chiểu và các hoạt động nghệ thuật truyền thống.";53;241
+96;"Hoạt động văn hóa – du lịch tại Di tích Đồng Khởi";"Hằng năm";"Kỷ niệm phong trào Đồng Khởi, tổ chức trưng bày, triển lãm và hoạt động truyền thống.";53;242
+97;"Hoạt động văn hóa – du lịch tại Làng nghề đan giỏ lát An Thạnh";"Quanh năm";"Tham quan và trải nghiệm nghề đan thủ công truyền thống.";53;243
+98;"Hoạt động văn hóa – du lịch tại Làng hoa cảnh Chợ Lách";"Tháng 12";"Lễ hội hoa cảnh, hội chợ xuân và các chương trình nghệ thuật đón Tết.";53;244
+99;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Forever Green Resort";"Quanh năm";"Hoạt động nghỉ dưỡng, lễ hội trái cây và trải nghiệm nông nghiệp xanh.";53;245
+100;"Nghi lễ cúng bái hằng năm tại Chùa Tuyên Linh";"Quanh năm";"Lễ tưởng niệm cụ Phó bảng Nguyễn Sinh Sắc và sinh hoạt Phật giáo.";53;246
+101;"Hoạt động văn hóa – du lịch tại Di tích Cụ Phó bảng Nguyễn Sinh Sắc";"Tháng 5";"Lễ tưởng niệm và giáo dục truyền thống cách mạng.";53;247
+102;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Phú Da";"Quanh năm";"Tổ chức sự kiện, hội chợ và trải nghiệm sinh thái nông nghiệp.";53;248
+103;"Hoạt động văn hóa – du lịch tại Khu du lịch Tân Phú";"Quanh năm";"Lễ hội văn hóa – du lịch địa phương, vui chơi dân gian và tham quan cảnh quan sinh thái.";53;249
+104;"Hoạt động văn hóa – du lịch tại Chợ Bến Tre";"Quanh năm";"Tổ chức hội chợ xuân, ẩm thực, và sự kiện quảng bá sản phẩm địa phương.";53;250
+105;"Nghi lễ cúng bái hằng năm tại Chùa Hội Linh";"Quanh năm";"Lễ rằm, Phật Đản, Vu lan và cầu an đầu năm.";53;251
+106;"Hoạt động văn hóa – du lịch tại Di tích Hữu Định";"Hằng năm";"Kỷ niệm lịch sử địa phương và hoạt động truyền thống yêu nước.";53;252
+107;"Hoạt động văn hóa – du lịch tại Khu di tích Cái Mơn";"Hằng năm";"Lễ tưởng niệm linh mục Trương Vĩnh Ký, hoạt động văn hóa và tham quan di tích.";53;253
+108;"Nghi lễ cúng bái hằng năm tại Nhà thờ Cái Mơn";"Tháng 12";"Lễ Giáng Sinh, cầu an và sinh hoạt cộng đồng tại giáo xứ Cái Mơn.";53;254
+109;"Lễ hội Ok Om Bok Trà Vinh";"Tháng 10–11 (Âm lịch)";"Lễ hội truyền thống của người Khmer, thả đèn nước và đua ghe ngo tại Ao Bà Om.";54;239
+110;"Lễ hội Nghinh Ông Trà Vinh";"Tháng 8 (Âm lịch)";"Lễ cầu ngư tổ chức tại thị xã Duyên Hải, tỉnh Trà Vinh.";54;240
+111;"Nghi lễ cúng bái hằng năm tại Chùa Hang";"Quanh năm";"Người dân và du khách đến dâng hương, cầu phúc quanh năm.";54;241
+112;"Hoạt động văn hóa – du lịch tại Ao Bà Om";"Quanh năm";"Lễ hội thả đèn nước, đua ghe ngo và tham quan cảnh quan thiên nhiên Ao Bà Om.";54;242
+113;"Hoạt động văn hóa – du lịch tại Chùa Âng";"Quanh năm";"Tổ chức các lễ hội Phật giáo Nam Tông, cầu an, cầu phúc và sinh hoạt văn hóa Khmer.";54;243
+114;"Hoạt động văn hóa – du lịch tại Chùa Lò Gạch";"Quanh năm";"Lễ Phật Đản, Vu Lan và các lễ hội truyền thống Khmer.";54;244
+115;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Long Trị";"Hằng năm";"Du lịch sinh thái, lễ hội trái cây và biểu diễn đờn ca tài tử.";54;245
+116;"Hoạt động văn hóa – du lịch tại Khu di tích Bến Trà Vinh";"Hằng năm";"Tổ chức lễ tưởng niệm, trưng bày và giáo dục truyền thống cách mạng.";54;246
+117;"Nghi lễ cúng bái hằng năm tại Chùa Kompong Ksan";"Quanh năm";"Tụng kinh, cúng rằm, cầu an và các ngày lễ của Phật giáo Nam Tông.";54;247
+118;"Hoạt động văn hóa – du lịch tại Di tích Đền thờ Bác Hồ";"Tháng 5";"Lễ dâng hương tưởng niệm Chủ tịch Hồ Chí Minh và hoạt động giáo dục truyền thống.";54;248
+119;"Hoạt động văn hóa – du lịch tại Khu du lịch Cồn Chim";"Quanh năm";"Trải nghiệm sinh thái, ẩm thực và văn hóa miệt vườn Trà Vinh.";54;249
+120;"Hoạt động văn hóa – du lịch tại Cồn Hô";"Quanh năm";"Tham quan, thưởng thức đặc sản địa phương và du lịch sông nước.";54;250
+121;"Hoạt động văn hóa – du lịch tại Làng nghề đan lát Cầu Kè";"Quanh năm";"Trải nghiệm nghề đan thủ công truyền thống của người Khmer.";54;251
+122;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Ba Dong";"Quanh năm";"Tổ chức lễ hội biển và du lịch sinh thái tại bãi biển Ba Động.";54;252
+123;"Hoạt động văn hóa – du lịch tại Chùa Cò";"Quanh năm";"Nơi cư trú của hàng ngàn con cò, gắn liền với các lễ hội Khmer địa phương.";54;253
+124;"Nghi lễ cúng bái hằng năm tại Nhà thờ Trà Vinh";"Tháng 12";"Lễ Giáng Sinh, Phục Sinh và sinh hoạt tôn giáo Công giáo tại trung tâm thành phố.";54;254
+125;"Hoạt động văn hóa – du lịch tại Bảo tàng Trà Vinh";"Quanh năm";"Trưng bày hiện vật văn hóa Khmer và tổ chức sự kiện giáo dục lịch sử.";54;255
+126;"Hoạt động văn hóa – du lịch tại Chợ Trà Vinh";"Quanh năm";"Tổ chức hội chợ, lễ hội mua sắm và quảng bá sản phẩm đặc trưng địa phương.";54;256
+127;"Hoạt động văn hóa – du lịch tại Khu di tích Ao Bà Om – Chùa Âng";"Hằng năm";"Liên hoan văn hóa Khmer, các hoạt động đua ghe ngo, thả đèn nước và triển lãm văn hóa.";54;257
+128;"Nghi lễ cúng bái hằng năm tại Chùa Nodol (Chùa Dơi)";"Quanh năm";"Cầu an, cúng rằm, Vu Lan và lễ hội dân gian Khmer Nam Bộ.";54;258
+129;"Hoạt động văn hóa – du lịch tại Trung tâm Văn hóa Trà Vinh";"Quanh năm";"Tổ chức lễ hội Ok Om Bok, hội chợ xuân và triển lãm nghệ thuật địa phương.";54;259
+130;"Hoạt động văn hóa – du lịch tại Đình Long Đức";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên cầu quốc thái dân an và biểu diễn nghệ thuật dân gian.";54;260
+131;"Nghi lễ cúng bái hằng năm tại Chùa Kompong Chrây";"Quanh năm";"Tụng kinh, lễ Phật, cầu an và tổ chức các khóa tu học Phật giáo.";54;261
+132;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Châu Điền";"Hằng năm";"Lễ hội trái cây, đờn ca tài tử và trải nghiệm du lịch sông nước.";54;262
+133;"Hoạt động văn hóa – du lịch tại Khu du lịch biển Duyên Hải";"Quanh năm";"Lễ hội du lịch biển, hội chợ hải sản và sự kiện quảng bá du lịch địa phương.";54;263
+134;"Lễ hội Ok Om Bok Vĩnh Long";"Tháng 10–11 (Âm lịch)";"Lễ hội của người Khmer, thả đèn nước và đua ghe ngo tại TP. Vĩnh Long.";55;252
+135;"Lễ hội Văn Thánh Miếu Vĩnh Long";"Tháng 2 (Âm lịch)";"Tưởng nhớ các bậc hiền triết Nho học, lễ tế trang nghiêm tại Văn Thánh Miếu.";55;253
+136;"Nghi lễ cúng bái hằng năm tại Chùa Phước Hậu";"Quanh năm";"Tụng kinh, cầu an, lễ vía và sinh hoạt Phật giáo.";55;254
+137;"Nghi lễ cúng bái hằng năm tại Chùa Tiên Châu";"Quanh năm";"Lễ Phật Đản, Vu Lan và các ngày vía lớn của Phật giáo Nam Bộ.";55;255
+138;"Hoạt động văn hóa – du lịch tại Khu du lịch Vinh Sang";"Quanh năm";"Trải nghiệm vui chơi dân gian, du lịch sông nước và lễ hội trái cây.";55;256
+139;"Hoạt động văn hóa – du lịch tại Khu du lịch Trường An";"Quanh năm";"Tổ chức hội chợ xuân, lễ hội trái cây và sự kiện văn hóa địa phương.";55;257
+140;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái An Bình";"Quanh năm";"Trải nghiệm miệt vườn, đờn ca tài tử và lễ hội ẩm thực địa phương.";55;258
+141;"Hoạt động văn hóa – du lịch tại Khu du lịch Nhà cổ Cai Cường";"Quanh năm";"Tham quan di tích cổ và hoạt động văn hóa dân gian.";55;259
+142;"Hoạt động văn hóa – du lịch tại Di tích Văn Thánh Miếu";"Tháng 2 (Âm lịch)";"Lễ tế truyền thống, tôn vinh Nho học và lễ rước sắc phong.";55;260
+143;"Hoạt động văn hóa – du lịch tại Chợ Vĩnh Long";"Quanh năm";"Tổ chức hội chợ xuân, ẩm thực, triển lãm và sự kiện quảng bá sản phẩm địa phương.";55;261
+144;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Thanh Xá";"Quanh năm";"Du lịch sinh thái, trò chơi dân gian và lễ hội nông nghiệp.";55;262
+145;"Hoạt động văn hóa – du lịch tại Làng nghề gốm Mang Thít";"Quanh năm";"Trải nghiệm nghề làm gốm truyền thống và lễ hội văn hóa làng nghề.";55;263
+146;"Hoạt động văn hóa – du lịch tại Di tích Phủ thờ họ Nguyễn";"Tháng 3 (Âm lịch)";"Lễ giỗ tổ và các hoạt động tưởng niệm truyền thống.";55;264
+147;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chính Tòa Vĩnh Long";"Tháng 12";"Thánh lễ Giáng Sinh, cầu nguyện và sinh hoạt cộng đồng Công giáo.";55;265
+148;"Hoạt động văn hóa – du lịch tại Khu di tích Cái Ngang";"Hằng năm";"Lễ tưởng niệm lịch sử và hoạt động văn hóa truyền thống.";55;266
+149;"Nghi lễ cúng bái hằng năm tại Đình Long Hồ";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên cầu quốc thái dân an, biểu diễn hát bội và trò chơi dân gian.";55;267
+150;"Hoạt động văn hóa – du lịch tại Khu du lịch Hoàng Hảo";"Quanh năm";"Tổ chức hội chợ xuân, ẩm thực và vui chơi giải trí sinh thái.";55;268
+151;"Hoạt động văn hóa – du lịch tại Làng nghề bánh tráng Cù Lao An Bình";"Quanh năm";"Tham quan và trải nghiệm quy trình làm bánh tráng truyền thống.";55;269
+152;"Hoạt động văn hóa – du lịch tại Nhà thờ Tân Hòa";"Tháng 12";"Lễ Giáng Sinh và các hoạt động văn nghệ cộng đồng.";55;270
+153;"Hoạt động văn hóa – du lịch tại Đình Phú Long";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, rước sắc thần và biểu diễn nghệ thuật dân gian.";55;271
+154;"Hoạt động văn hóa – du lịch tại Di tích Cầu Mỹ Thuận";"Quanh năm";"Biểu tượng giao thương của vùng sông nước, gắn với các sự kiện du lịch Vĩnh Long.";55;272
+155;"Hoạt động văn hóa – du lịch tại Khu sinh thái Phú An";"Quanh năm";"Tổ chức các lễ hội du lịch sinh thái và sự kiện cộng đồng.";55;273
+156;"Hoạt động văn hóa – du lịch tại Làng nghề dệt chiếu Long Hồ";"Quanh năm";"Trải nghiệm nghề dệt chiếu truyền thống và trưng bày sản phẩm làng nghề.";55;274
+157;"Hoạt động văn hóa – du lịch tại Khu du lịch Tân Ngãi";"Quanh năm";"Tổ chức hội chợ, lễ hội văn hóa và sự kiện ẩm thực miệt vườn.";55;275
+158;"Hoạt động văn hóa – du lịch tại Bảo tàng Vĩnh Long";"Quanh năm";"Trưng bày, triển lãm văn hóa dân gian và giáo dục truyền thống địa phương.";55;276
+159;"Lễ hội Sen Đồng Tháp";"Tháng 5";"Giới thiệu văn hóa sen, sản phẩm sen và biểu diễn nghệ thuật dân gian.";56;263
+160;"Lễ hội Gò Tháp";"Tháng 11 (Âm lịch)";"Tưởng nhớ các anh hùng nghĩa quân và tôn vinh di tích khảo cổ Gò Tháp.";56;264
+161;"Nghi lễ cúng bái hằng năm tại Chùa Phước Kiểng";"Quanh năm";"Người dân viếng chùa, dâng hương cầu bình an và làm công quả.";56;265
+162;"Hoạt động văn hóa – du lịch tại Khu du lịch Tràm Chim";"Quanh năm";"Du lịch sinh thái, lễ hội mùa nước nổi và bảo tồn thiên nhiên.";56;266
+163;"Hoạt động văn hóa – du lịch tại Khu du lịch Xẻo Quýt";"Hằng năm";"Tái hiện chiến khu xưa, tổ chức lễ hội truyền thống và tham quan rừng tràm.";56;267
+164;"Hoạt động văn hóa – du lịch tại Khu di tích Nguyễn Sinh Sắc";"Tháng 5";"Lễ tưởng niệm cụ Phó bảng Nguyễn Sinh Sắc và hoạt động giáo dục truyền thống.";56;268
+165;"Hoạt động văn hóa – du lịch tại Khu di tích Cụ Nguyễn Văn Nhung";"Hằng năm";"Tổ chức lễ tưởng niệm và sự kiện văn hóa địa phương.";56;269
+166;"Nghi lễ cúng bái hằng năm tại Chùa Bửu Hưng";"Quanh năm";"Lễ Phật Đản, Vu Lan, cầu an và sinh hoạt tín ngưỡng cộng đồng.";56;270
+167;"Hoạt động văn hóa – du lịch tại Làng hoa Sa Đéc";"Tháng 12";"Lễ hội hoa xuân, hội chợ cây cảnh và các chương trình nghệ thuật truyền thống.";56;271
+168;"Hoạt động văn hóa – du lịch tại Di tích Lăng cụ Nguyễn Sinh Sắc";"Tháng 5";"Lễ dâng hương, hội thảo và triển lãm văn hóa truyền thống.";56;272
+169;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Gáo Giồng";"Quanh năm";"Tổ chức lễ hội sinh thái, tour khám phá rừng tràm và trải nghiệm ẩm thực đồng quê.";56;273
+170;"Hoạt động văn hóa – du lịch tại Khu du lịch Đền thờ Võ Huy Tâm";"Hằng năm";"Lễ tưởng niệm, cầu an và sự kiện văn hóa lịch sử.";56;274
+171;"Hoạt động văn hóa – du lịch tại Chợ Sa Đéc";"Quanh năm";"Tổ chức hội chợ, sự kiện quảng bá hoa kiểng và sản phẩm địa phương.";56;275
+172;"Nghi lễ cúng bái hằng năm tại Nhà thờ Sa Đéc";"Tháng 12";"Thánh lễ Giáng Sinh, cầu nguyện và sinh hoạt cộng đồng.";56;276
+173;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Đồng Sen Tháp Mười";"Hằng năm";"Tổ chức lễ hội sen, trải nghiệm làm bánh sen và tour chụp ảnh sen nở.";56;277
+174;"Hoạt động văn hóa – du lịch tại Khu du lịch Vườn quốc gia Tràm Chim";"Hằng năm";"Sự kiện bảo tồn chim sếu đầu đỏ và lễ hội môi trường.";56;278
+175;"Hoạt động văn hóa – du lịch tại Khu du lịch văn hóa Phương Nam";"Hằng năm";"Lễ hội văn hóa, hội chợ ẩm thực và biểu diễn dân gian Nam Bộ.";56;279
+176;"Nghi lễ cúng bái hằng năm tại Chùa Kiến An Cung";"Quanh năm";"Cầu an, lễ rằm – mồng một và hoạt động tín ngưỡng người Hoa.";56;280
+177;"Hoạt động văn hóa – du lịch tại Khu di tích Đền thờ Nguyễn Quang Diêu";"Hằng năm";"Lễ tưởng niệm và hoạt động giáo dục truyền thống cách mạng.";56;281
+178;"Hoạt động văn hóa – du lịch tại Khu sinh thái Mỹ Hòa";"Hằng năm";"Lễ hội trái cây, hoạt động vui chơi dân gian và biểu diễn nghệ thuật.";56;282
+179;"Hoạt động văn hóa – du lịch tại Bảo tàng Đồng Tháp";"Quanh năm";"Trưng bày hiện vật lịch sử, văn hóa và tổ chức sự kiện giáo dục.";56;283
+180;"Hoạt động văn hóa – du lịch tại Đình Mỹ Long";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên cầu an, hát bội và các trò chơi dân gian.";56;284
+181;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Mỹ Trà";"Quanh năm";"Du lịch sinh thái, hội chợ ẩm thực và lễ hội trái cây.";56;285
+182;"Hoạt động văn hóa – du lịch tại Nhà thờ Chính Tòa Cao Lãnh";"Tháng 12";"Thánh lễ Giáng Sinh và các hoạt động cộng đồng Công giáo.";56;286
+183;"Hoạt động văn hóa – du lịch tại Đình Định Yên";"Tháng 2 (Âm lịch)";"Lễ hội Kỳ Yên truyền thống và trình diễn nghề chiếu Định Yên.";56;287
+184;"Lễ hội Bà Chúa Xứ Núi Sam";"Tháng 4 (Âm lịch)";"Lễ hội lớn nhất Nam Bộ, thu hút hàng triệu khách hành hương mỗi năm tại Châu Đốc.";57;273
+185;"Lễ hội Đua bò Bảy Núi";"Tháng 9 (Âm lịch)";"Môn thể thao truyền thống của đồng bào Khmer tại Tri Tôn – Tịnh Biên.";57;274
+186;"Nghi lễ cúng bái hằng năm tại Chùa Hang Châu Đốc";"Quanh năm";"Khách hành hương đến dâng hương cầu bình an quanh năm.";57;275
+187;"Hoạt động văn hóa – du lịch tại Khu du lịch Núi Sam";"Quanh năm";"Lễ hội hành hương, dâng hương và tham quan cảnh quan núi thiêng.";57;276
+188;"Hoạt động văn hóa – du lịch tại Miếu Bà Chúa Xứ";"Tháng 4 (Âm lịch)";"Lễ vía Bà, rước kiệu, dâng hương và các hoạt động tín ngưỡng dân gian.";57;277
+189;"Nghi lễ cúng bái hằng năm tại Chùa Tây An";"Quanh năm";"Lễ Phật Đản, Vu lan và các nghi lễ cầu an, cầu siêu của Phật giáo Nam Bộ.";57;278
+190;"Hoạt động văn hóa – du lịch tại Khu du lịch Núi Cấm";"Quanh năm";"Du lịch tâm linh, lễ hội hành hương và khám phá cảnh quan sinh thái.";57;279
+191;"Hoạt động văn hóa – du lịch tại Làng bè Châu Đốc";"Hằng năm";"Sự kiện du lịch sông nước và hội chợ ẩm thực cá linh, mắm Châu Đốc.";57;280
+192;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Trà Sư";"Quanh năm";"Lễ hội mùa nước nổi, tour sinh thái và du lịch rừng tràm Trà Sư.";57;281
+193;"Nghi lễ cúng bái hằng năm tại Đình Châu Phú";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an, hát bội và trò chơi dân gian.";57;282
+194;"Hoạt động văn hóa – du lịch tại Núi Sập";"Hằng năm";"Tổ chức hội chợ xuân, lễ hội văn hóa – du lịch và sự kiện cộng đồng.";57;283
+195;"Nghi lễ cúng bái hằng năm tại Chùa Giồng Thành";"Quanh năm";"Lễ cầu an, Vu lan và sinh hoạt tôn giáo truyền thống.";57;284
+196;"Hoạt động văn hóa – du lịch tại Khu du lịch núi Ba Thê";"Hằng năm";"Tổ chức hội xuân, lễ hội văn hóa Óc Eo và sự kiện khảo cổ.";57;285
+197;"Hoạt động văn hóa – du lịch tại Khu di tích Óc Eo";"Quanh năm";"Triển lãm di vật văn hóa Óc Eo và lễ hội truyền thống của người Khmer.";57;286
+198;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Núi Dài";"Quanh năm";"Tham quan sinh thái, dâng hương và các lễ hội địa phương.";57;287
+199;"Nghi lễ cúng bái hằng năm tại Chùa Koh Kas";"Quanh năm";"Các lễ hội Phật giáo Nam Tông Khmer như Chol Chnam Thmay, Ok Om Bok, Vu lan.";57;288
+200;"Hoạt động văn hóa – du lịch tại Đình Tân Châu";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, hát bội, cầu phúc và hội chợ xuân.";57;289
+201;"Hoạt động văn hóa – du lịch tại Chợ Châu Đốc";"Quanh năm";"Lễ hội ẩm thực, trưng bày mắm Châu Đốc và sản vật địa phương.";57;290
+202;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Tà Pạ";"Hằng năm";"Lễ hội chụp ảnh mùa nước nổi và trải nghiệm thiên nhiên Bảy Núi.";57;291
+203;"Nghi lễ cúng bái hằng năm tại Chùa Bửu Sơn";"Quanh năm";"Lễ rằm, cúng Phật và hoạt động công quả.";57;292
+204;"Hoạt động văn hóa – du lịch tại Khu du lịch văn hóa Núi Két";"Hằng năm";"Tổ chức lễ hội hành hương và du lịch sinh thái An Giang.";57;293
+205;"Hoạt động văn hóa – du lịch tại Bảo tàng An Giang";"Quanh năm";"Trưng bày, triển lãm văn hóa Óc Eo, Khmer và Chăm.";57;294
+206;"Hoạt động văn hóa – du lịch tại Khu du lịch Núi Cô Tô";"Hằng năm";"Tổ chức lễ hội hành hương, du lịch khám phá và trải nghiệm thiên nhiên.";57;295
+207;"Hoạt động văn hóa – du lịch tại Khu di tích Đền thờ Thoại Ngọc Hầu";"Tháng 3 (Âm lịch)";"Lễ tưởng niệm danh nhân Thoại Ngọc Hầu và hoạt động truyền thống.";57;296
+208;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Hồ Ô Tà Sóc";"Quanh năm";"Du lịch sinh thái, cắm trại và lễ hội thanh niên Bảy Núi.";57;297
+209;"Lễ hội Nghinh Ông Phú Quốc";"Tháng 8 (Âm lịch)";"Lễ cầu ngư, rước cá Ông tại Dinh Cậu – Phú Quốc.";58;284
+210;"Lễ hội Nguyễn Trung Trực Rạch Giá";"Tháng 8 (Âm lịch)";"Lễ tưởng niệm anh hùng Nguyễn Trung Trực, đền thờ tại TP. Rạch Giá.";58;285
+211;"Nghi lễ cúng bái hằng năm tại Chùa Hộ Quốc (Phú Quốc)";"Quanh năm";"Du khách viếng cảnh, dâng hương và hành hương quanh năm.";58;286
+212;"Hoạt động văn hóa – du lịch tại Dinh Cậu Phú Quốc";"Hằng năm";"Lễ cầu an, cúng biển và tổ chức hội chợ du lịch biển.";58;287
+213;"Hoạt động văn hóa – du lịch tại Khu du lịch Suối Tranh";"Quanh năm";"Du lịch sinh thái, tắm suối, picnic và lễ hội mùa mưa.";58;288
+214;"Hoạt động văn hóa – du lịch tại Khu du lịch Vinpearl Phú Quốc";"Quanh năm";"Sự kiện lễ hội du lịch biển, carnival và biểu diễn nghệ thuật.";58;289
+215;"Hoạt động văn hóa – du lịch tại Khu du lịch Bãi Sao";"Quanh năm";"Hoạt động du lịch biển, thể thao nước và hội chợ ẩm thực.";58;290
+216;"Hoạt động văn hóa – du lịch tại Khu du lịch Bãi Dài";"Quanh năm";"Du lịch nghỉ dưỡng, lễ hội âm nhạc biển và chương trình bảo tồn sinh thái.";58;291
+217;"Hoạt động văn hóa – du lịch tại Khu du lịch Nam Du";"Hằng năm";"Tổ chức lễ hội biển đảo, lễ cầu ngư và hoạt động cộng đồng ngư dân.";58;292
+218;"Nghi lễ cúng bái hằng năm tại Chùa Sùng Hưng Cổ Tự";"Quanh năm";"Lễ Phật Đản, Vu lan, cúng rằm – mồng một và hoạt động thiện nguyện.";58;293
+219;"Hoạt động văn hóa – du lịch tại Khu du lịch Hà Tiên";"Quanh năm";"Tổ chức lễ hội du lịch Hà Tiên, hội chợ và biểu diễn nghệ thuật.";58;294
+220;"Hoạt động văn hóa – du lịch tại Chùa Tam Bảo Rạch Giá";"Quanh năm";"Tụng kinh, cầu an và sinh hoạt tín ngưỡng cộng đồng.";58;295
+221;"Nghi lễ cúng bái hằng năm tại Đền thờ Nguyễn Trung Trực";"Tháng 8 (Âm lịch)";"Lễ tưởng niệm, dâng hương và hội chợ văn hóa truyền thống.";58;296
+222;"Hoạt động văn hóa – du lịch tại Khu du lịch Hòn Phụ Tử";"Quanh năm";"Tham quan di tích thiên nhiên, lễ hội cầu an và chụp ảnh phong cảnh.";58;297
+223;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Mũi Nai";"Quanh năm";"Tổ chức lễ hội du lịch biển và các hoạt động vui chơi dân gian.";58;298
+224;"Hoạt động văn hóa – du lịch tại Bảo tàng Kiên Giang";"Quanh năm";"Trưng bày, triển lãm lịch sử – văn hóa và giáo dục truyền thống.";58;299
+225;"Hoạt động văn hóa – du lịch tại Chợ Rạch Giá";"Quanh năm";"Tổ chức hội chợ xuân, quảng bá sản phẩm đặc sản địa phương.";58;300
+226;"Hoạt động văn hóa – du lịch tại Đình Vĩnh Hòa Hiệp";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, hát bội, cầu phúc và sinh hoạt cộng đồng.";58;301
+227;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chính Tòa Rạch Giá";"Tháng 12";"Thánh lễ Giáng Sinh và hoạt động cộng đồng Công giáo.";58;302
+228;"Hoạt động văn hóa – du lịch tại Làng chài Hòn Tre";"Hằng năm";"Lễ hội cầu ngư, hội đua thuyền và sinh hoạt văn hóa ngư dân.";58;303
+229;"Hoạt động văn hóa – du lịch tại Chùa Láng Cát";"Quanh năm";"Tụng kinh, cầu an và sinh hoạt Phật giáo truyền thống.";58;304
+230;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái rừng U Minh Thượng";"Quanh năm";"Du lịch sinh thái, bảo tồn và tổ chức lễ hội môi trường.";58;305
+231;"Hoạt động văn hóa – du lịch tại Đình Thứ Mười Một";"Tháng 2 (Âm lịch)";"Lễ Kỳ Yên truyền thống và biểu diễn nghệ thuật dân gian.";58;306
+232;"Hoạt động văn hóa – du lịch tại Khu di tích lịch sử Hòn Đất";"Hằng năm";"Lễ tưởng niệm anh hùng liệt sĩ và giáo dục truyền thống cách mạng.";58;307
+233;"Hoạt động văn hóa – du lịch tại Khu du lịch Rừng ngập mặn An Biên";"Quanh năm";"Tham quan sinh thái, lễ hội mùa nước nổi và trải nghiệm thiên nhiên.";58;308
+234;"Lễ hội Bánh dân gian Nam Bộ";"Tháng 4";"Giới thiệu hàng trăm món bánh dân gian đặc trưng Nam Bộ, diễn ra tại Cần Thơ.";59;295
+235;"Lễ hội Đờn ca tài tử Nam Bộ";"Tháng 12";"Sự kiện tôn vinh nghệ thuật Đờn ca tài tử – Di sản văn hóa phi vật thể UNESCO.";59;296
+236;"Lễ hội Chùa Ông Cần Thơ";"Tháng Giêng (Âm lịch)";"Lễ cúng Bổn mạng tại Chùa Ông, quận Ninh Kiều, TP. Cần Thơ.";59;297
+237;"Nghi lễ cúng bái hằng năm tại Thiền viện Trúc Lâm Phương Nam";"Quanh năm";"Tụng kinh, thiền hành, cầu an và lễ Phật đản.";59;298
+238;"Lễ hội Khai trương chợ nổi Ngã Bảy";"Tháng 1";"Sự kiện chào năm mới và lễ hội thương mại đặc trưng vùng sông nước Hậu Giang.";59;305
+239;"Hoạt động văn hóa – du lịch tại Bến Ninh Kiều";"Quanh năm";"Biểu tượng du lịch Cần Thơ, nơi tổ chức lễ hội ánh sáng, pháo hoa và sự kiện giao lưu văn hóa.";59;299
+240;"Hoạt động văn hóa – du lịch tại Vườn cò Bằng Lăng";"Hằng năm";"Tổ chức lễ hội mùa chim về, hoạt động bảo tồn thiên nhiên và du lịch sinh thái.";59;300
+241;"Hoạt động văn hóa – du lịch tại Thiền viện Trúc Lâm Phương Nam";"Quanh năm";"Tổ chức lễ hội Phật Đản, khóa tu và sự kiện văn hóa tâm linh.";59;301
+242;"Hoạt động văn hóa – du lịch tại Khu du lịch Mỹ Khánh";"Quanh năm";"Lễ hội trái cây, trò chơi dân gian và biểu diễn đờn ca tài tử.";59;302
+243;"Hoạt động văn hóa – du lịch tại Cồn Sơn";"Quanh năm";"Trải nghiệm du lịch cộng đồng, lễ hội ẩm thực và biểu diễn văn hóa dân gian.";59;303
+244;"Hoạt động văn hóa – du lịch tại Khu du lịch Lung Cột Cầu";"Hằng năm";"Lễ hội mùa nước nổi, các hoạt động câu cá, tát mương và du lịch sinh thái.";59;304
+245;"Nghi lễ cúng bái hằng năm tại Chùa Nam Nhã";"Quanh năm";"Lễ cầu an, rằm – mồng một và hoạt động Phật giáo địa phương.";59;306
+246;"Nghi lễ cúng bái hằng năm tại Đình Bình Thủy";"Tháng 4 (Âm lịch)";"Lễ Kỳ Yên, hát bội và dâng hương Thành Hoàng làng.";59;307
+247;"Hoạt động văn hóa – du lịch tại Nhà cổ Bình Thủy";"Quanh năm";"Tham quan di tích kiến trúc cổ và tổ chức lễ hội văn hóa – nghệ thuật.";59;308
+248;"Hoạt động văn hóa – du lịch tại Chợ nổi Cái Răng";"Quanh năm";"Tổ chức lễ hội sông nước, đua ghe và hội chợ thương mại vùng sông Hậu.";59;309
+249;"Hoạt động văn hóa – du lịch tại Cầu Cần Thơ";"Hằng năm";"Sự kiện kỷ niệm, biểu diễn ánh sáng và lễ hội giao lưu văn hóa.";59;310
+250;"Hoạt động văn hóa – du lịch tại Công viên Lưu Hữu Phước";"Quanh năm";"Tổ chức lễ hội âm nhạc, hội chợ và sự kiện văn hóa thanh niên.";59;311
+251;"Hoạt động văn hóa – du lịch tại Chùa Munir Ansay";"Quanh năm";"Tổ chức các lễ hội Phật giáo Nam Tông Khmer như Chol Chnam Thmay, Ok Om Bok.";59;312
+252;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chính Tòa Cần Thơ";"Tháng 12";"Thánh lễ Giáng Sinh và sinh hoạt cộng đồng Công giáo.";59;313
+253;"Hoạt động văn hóa – du lịch tại Bảo tàng Cần Thơ";"Quanh năm";"Trưng bày văn hóa sông nước và tổ chức lễ hội văn hóa truyền thống.";59;314
+254;"Hoạt động văn hóa – du lịch tại Chợ Cần Thơ";"Quanh năm";"Tổ chức hội chợ xuân, lễ hội trái cây và quảng bá sản phẩm địa phương.";59;315
+255;"Hoạt động văn hóa – du lịch tại Khu di tích Giàn Gừa";"Hằng năm";"Lễ hội cầu phúc và các hoạt động tâm linh, tham quan rừng cổ thụ Giàn Gừa.";59;316
+256;"Hoạt động văn hóa – du lịch tại Làng hoa Phó Thọ – Bà Bộ";"Tháng 12";"Lễ hội hoa xuân, hội chợ và trình diễn nghệ thuật dịp Tết.";59;317
+257;"Hoạt động văn hóa – du lịch tại Đình Thới Bình";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an và biểu diễn nghệ thuật dân gian.";59;318
+258;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Ông Đề";"Quanh năm";"Du lịch sinh thái, lễ hội trái cây và trò chơi dân gian vùng sông nước.";59;319
+259;"Lễ hội Khai trương chợ nổi Ngã Bảy";"Tháng 1";"Sự kiện chào năm mới và lễ hội thương mại đặc trưng vùng sông nước Hậu Giang.";60;305
+260;"Nghi lễ cúng bái hằng năm tại Chùa Quan Âm Phật Đài Hậu Giang";"Quanh năm";"Tụng kinh, lễ rằm – mồng một, cầu phúc và công quả.";60;306
+261;"Hoạt động văn hóa – du lịch tại Chợ nổi Ngã Bảy";"Quanh năm";"Lễ hội thương mại sông nước, đua ghe và giới thiệu đặc sản vùng Hậu Giang.";60;307
+262;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Tầm Vu";"Quanh năm";"Tổ chức lễ hội mùa nước nổi, trò chơi dân gian và hoạt động cộng đồng.";60;308
+263;"Hoạt động văn hóa – du lịch tại Khu du lịch Lung Ngọc Hoàng";"Quanh năm";"Du lịch sinh thái, bảo tồn rừng tràm và các lễ hội môi trường.";60;309
+264;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Tây Đô";"Quanh năm";"Tổ chức hội chợ xuân, ẩm thực dân gian và biểu diễn văn nghệ.";60;310
+265;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Hậu Giang";"Quanh năm";"Lễ hội trái cây, hoạt động trải nghiệm vườn cây ăn trái đặc sản.";60;311
+266;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Xẻo Quýt Hậu Giang";"Quanh năm";"Khám phá thiên nhiên, lễ hội tát mương bắt cá và du lịch cộng đồng.";60;312
+267;"Hoạt động văn hóa – du lịch tại Đình Long Mỹ";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an và biểu diễn nghệ thuật dân gian.";60;313
+268;"Nghi lễ cúng bái hằng năm tại Chùa Phước Hậu";"Quanh năm";"Lễ Phật Đản, Vu Lan, cầu an và sinh hoạt tôn giáo.";60;314
+269;"Hoạt động văn hóa – du lịch tại Bảo tàng Hậu Giang";"Quanh năm";"Trưng bày di sản văn hóa địa phương và tổ chức sự kiện truyền thống.";60;315
+270;"Hoạt động văn hóa – du lịch tại Quảng trường Hòa Bình";"Tháng 4";"Tổ chức lễ kỷ niệm, hội chợ và biểu diễn văn hóa nghệ thuật.";60;316
+271;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Mỹ Hòa";"Quanh năm";"Du lịch sông nước, tham quan vườn trái cây và tổ chức lễ hội mùa vụ.";60;317
+272;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Trà Sư Hậu Giang";"Hằng năm";"Tổ chức lễ hội mùa nước nổi, du lịch rừng ngập mặn và trải nghiệm thiên nhiên.";60;318
+273;"Nghi lễ cúng bái hằng năm tại Nhà thờ Chính Tòa Hậu Giang";"Tháng 12";"Thánh lễ Giáng Sinh và hoạt động cộng đồng Công giáo.";60;319
+274;"Hoạt động văn hóa – du lịch tại Làng nghề đan lát Ngã Bảy";"Hằng năm";"Giới thiệu sản phẩm thủ công, lễ hội làng nghề và trình diễn truyền thống.";60;320
+275;"Hoạt động văn hóa – du lịch tại Làng nghề làm bánh dân gian Long Mỹ";"Tháng 4";"Tổ chức hội thi bánh dân gian và giao lưu ẩm thực vùng sông nước.";60;321
+276;"Hoạt động văn hóa – du lịch tại Chợ Vị Thanh";"Quanh năm";"Hội chợ xuân, lễ hội thương mại và quảng bá sản vật địa phương.";60;322
+277;"Hoạt động văn hóa – du lịch tại Công viên Chiến Thắng";"Tháng 4";"Tổ chức các hoạt động văn hóa nghệ thuật, diễu hành và lễ kỷ niệm.";60;323
+278;"Nghi lễ cúng bái hằng năm tại Chùa Long Phú";"Quanh năm";"Tụng kinh, cúng rằm và sinh hoạt Phật giáo địa phương.";60;324
+279;"Hoạt động văn hóa – du lịch tại Khu di tích Chiến thắng 75";"Hằng năm";"Lễ tưởng niệm anh hùng liệt sĩ và giáo dục truyền thống cách mạng.";60;325
+280;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Long Mỹ";"Quanh năm";"Tổ chức lễ hội sông nước và hoạt động du lịch cộng đồng.";60;326
+281;"Hoạt động văn hóa – du lịch tại Làng hoa Phú Hữu";"Tháng 12";"Lễ hội hoa xuân, hội chợ và trình diễn nghệ thuật dịp Tết.";60;327
+282;"Hoạt động văn hóa – du lịch tại Đình Vị Thanh";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an, dâng hương và sinh hoạt văn hóa dân gian.";60;328
+283;"Hoạt động văn hóa – du lịch tại Trung tâm văn hóa Hậu Giang";"Quanh năm";"Tổ chức hội diễn văn nghệ, triển lãm và lễ hội thanh niên.";60;329
+284;"Lễ hội Ok Om Bok Sóc Trăng";"Tháng 10–11 (Âm lịch)";"Lễ hội lớn nhất của người Khmer Nam Bộ, có đua ghe ngo và thả đèn nước lung linh.";61;312
+285;"Lễ hội Nghinh Ông Mỹ Xuyên";"Tháng 7 (Âm lịch)";"Lễ cầu ngư của ngư dân vùng biển Sóc Trăng, cầu mưa thuận gió hòa.";61;313
+286;"Lễ hội Chol Chnam Thmay";"Tháng 4";"Tết cổ truyền của người Khmer, diễn ra tại các chùa Khmer trong tỉnh Sóc Trăng.";61;314
+287;"Nghi lễ cúng bái hằng năm tại Chùa Dơi";"Quanh năm";"Du khách hành hương, dâng hương cầu phúc và tham quan kiến trúc độc đáo.";61;315
+288;"Nghi lễ cúng bái hằng năm tại Chùa Som Rong";"Quanh năm";"Lễ Phật Đản, Vu Lan, tụng kinh cầu an và hoạt động công quả của người Khmer.";61;316
+289;"Nghi lễ cúng bái hằng năm tại Chùa Đất Sét";"Quanh năm";"Ngôi chùa nổi tiếng với tượng đất sét và nến khổng lồ, tổ chức lễ vía quanh năm.";61;317
+290;"Hoạt động văn hóa – du lịch tại Bảo tàng Khmer Sóc Trăng";"Quanh năm";"Trưng bày di sản văn hóa, trang phục và nhạc cụ truyền thống của người Khmer.";61;318
+291;"Hoạt động văn hóa – du lịch tại Chùa Chén Kiểu";"Quanh năm";"Tổ chức lễ hội Phật giáo, dâng hương và tham quan kiến trúc gốm sứ độc đáo.";61;319
+292;"Hoạt động văn hóa – du lịch tại Khu du lịch Hồ Bảy Mẫu";"Quanh năm";"Tổ chức lễ hội văn hóa ẩm thực và du lịch sinh thái ven hồ.";61;320
+293;"Hoạt động văn hóa – du lịch tại Làng nghề làm bánh Pía";"Hằng năm";"Giới thiệu nghề truyền thống, tổ chức lễ hội ẩm thực bánh Pía Sóc Trăng.";61;321
+294;"Nghi lễ cúng bái hằng năm tại Nhà thờ Sóc Trăng";"Tháng 12";"Thánh lễ Giáng Sinh và các hoạt động văn hóa của giáo dân địa phương.";61;322
+295;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Tân Long";"Quanh năm";"Du lịch sinh thái, thưởng thức trái cây và tham quan vườn cây ăn trái.";61;323
+296;"Hoạt động văn hóa – du lịch tại Đình Mỹ Xuyên";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an, hát bội và sinh hoạt văn hóa cộng đồng.";61;324
+297;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Cồn Mỹ Phước";"Hằng năm";"Tổ chức lễ hội trái cây, trò chơi dân gian và trải nghiệm sông nước.";61;325
+298;"Hoạt động văn hóa – du lịch tại Khu du lịch Hồ Nước Ngọt";"Quanh năm";"Tổ chức lễ hội xuân, hội chợ thương mại và biểu diễn nghệ thuật.";61;326
+299;"Hoạt động văn hóa – du lịch tại Công viên Trung tâm Sóc Trăng";"Tháng 4";"Tổ chức sự kiện văn hóa, lễ hội thanh niên và các chương trình nghệ thuật.";61;327
+300;"Nghi lễ cúng bái hằng năm tại Chùa Bôtum Vong Sa Som Rong";"Quanh năm";"Lễ cầu an, cầu siêu và các sự kiện văn hóa Khmer truyền thống.";61;328
+301;"Hoạt động văn hóa – du lịch tại Làng nghề dệt chiếu Tà Niên";"Hằng năm";"Trình diễn dệt chiếu, giới thiệu sản phẩm và tổ chức lễ hội làng nghề.";61;329
+302;"Hoạt động văn hóa – du lịch tại Khu du lịch Sân chim Hồ Bể";"Hằng năm";"Tổ chức lễ hội bảo tồn thiên nhiên và hoạt động giáo dục môi trường.";61;330
+303;"Hoạt động văn hóa – du lịch tại Đền thờ Bác Hồ";"Tháng 5";"Lễ dâng hương kỷ niệm sinh nhật Bác Hồ và sinh hoạt truyền thống cách mạng.";61;331
+304;"Hoạt động văn hóa – du lịch tại Nhà Bảo tàng Sóc Trăng";"Quanh năm";"Trưng bày cổ vật, hình ảnh và triển lãm văn hóa địa phương.";61;332
+305;"Hoạt động văn hóa – du lịch tại Chợ Sóc Trăng";"Quanh năm";"Hội chợ xuân, lễ hội thương mại và quảng bá sản vật địa phương.";61;333
+306;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Vĩnh Châu";"Hằng năm";"Tổ chức lễ hội mùa gió chướng và lễ hội tôm biển.";61;334
+307;"Hoạt động văn hóa – du lịch tại Công viên Hồ Nước Ngọt";"Tháng 12";"Tổ chức hội hoa xuân và sự kiện văn hóa cuối năm.";61;335
+308;"Nghi lễ cúng bái hằng năm tại Chùa Khleang";"Quanh năm";"Chùa cổ của người Khmer, tổ chức lễ hội Phật giáo và lễ rằm – mồng một.";61;336
+309;"Lễ hội Nghinh Ông Bạc Liêu";"Tháng 10 (Âm lịch)";"Lễ cầu ngư truyền thống, có rước kiệu và nghi thức tế cá Ông linh thiêng.";62;321
+310;"Lễ hội Dạ cổ hoài lang";"Tháng 9";"Kỷ niệm bài Dạ cổ hoài lang của cố nhạc sĩ Cao Văn Lầu, tổ chức tại trung tâm TP. Bạc Liêu.";62;322
+311;"Nghi lễ cúng bái hằng năm tại Chùa Xiêm Cán";"Quanh năm";"Lễ Phật Đản, Vu lan, lễ hội Ok Om Bok và sinh hoạt văn hóa Khmer.";62;323
+312;"Hoạt động văn hóa – du lịch tại Khu lưu niệm nhạc sĩ Cao Văn Lầu";"Tháng 9";"Tổ chức lễ giỗ nhạc sĩ Cao Văn Lầu và biểu diễn đờn ca tài tử.";62;324
+313;"Hoạt động văn hóa – du lịch tại Nhà Công tử Bạc Liêu";"Quanh năm";"Tham quan kiến trúc cổ và tổ chức lễ hội văn hóa – nghệ thuật địa phương.";62;325
+314;"Hoạt động văn hóa – du lịch tại Khu du lịch Nhà Mát";"Hằng năm";"Lễ hội biển, hội chợ du lịch và biểu diễn nghệ thuật dân gian.";62;326
+315;"Hoạt động văn hóa – du lịch tại Quảng trường Hùng Vương";"Tháng 4";"Tổ chức lễ kỷ niệm, hội chợ, biểu diễn văn nghệ và các sự kiện thanh niên.";62;327
+316;"Hoạt động văn hóa – du lịch tại Khu du lịch Vườn chim Bạc Liêu";"Quanh năm";"Lễ hội mùa chim về và hoạt động bảo tồn sinh thái, giáo dục môi trường.";62;328
+317;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Hồ Nam";"Quanh năm";"Tổ chức hội chợ ẩm thực và lễ hội giải trí cuối tuần.";62;329
+318;"Hoạt động văn hóa – du lịch tại Nhà thờ Tắc Sậy";"Tháng 12";"Thánh lễ Giáng Sinh, hành hương linh thiêng và sinh hoạt cộng đồng Công giáo.";62;330
+319;"Hoạt động văn hóa – du lịch tại Khu du lịch Bạc Liêu Bird Sanctuary";"Hằng năm";"Lễ hội bảo tồn thiên nhiên và du lịch sinh thái.";62;331
+320;"Hoạt động văn hóa – du lịch tại Bảo tàng Bạc Liêu";"Quanh năm";"Trưng bày hiện vật lịch sử, văn hóa Khmer và tổ chức sự kiện giáo dục.";62;332
+321;"Hoạt động văn hóa – du lịch tại Chợ Bạc Liêu";"Quanh năm";"Hội chợ xuân, quảng bá sản vật địa phương và lễ hội thương mại.";62;333
+322;"Nghi lễ cúng bái hằng năm tại Chùa Long Phước";"Quanh năm";"Tụng kinh, lễ rằm – mồng một và hoạt động Phật giáo địa phương.";62;334
+323;"Hoạt động văn hóa – du lịch tại Công viên Văn hóa Bạc Liêu";"Tháng 4";"Tổ chức lễ hội văn hóa, biểu diễn nghệ thuật và triển lãm truyền thống.";62;335
+324;"Hoạt động văn hóa – du lịch tại Khu điện gió Bạc Liêu";"Hằng năm";"Tổ chức lễ hội năng lượng xanh, du lịch trải nghiệm và chụp ảnh nghệ thuật.";62;336
+325;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Nhà Mát";"Quanh năm";"Tổ chức lễ hội biển và sự kiện du lịch thường niên.";62;337
+326;"Hoạt động văn hóa – du lịch tại Chùa Quan Âm Phật Đài";"Quanh năm";"Lễ Phật Đản, cầu an, cúng rằm và sinh hoạt tôn giáo.";62;338
+327;"Hoạt động văn hóa – du lịch tại Biển Nhà Mát";"Hằng năm";"Lễ hội tắm biển đầu năm và hội chợ du lịch biển Bạc Liêu.";62;339
+328;"Hoạt động văn hóa – du lịch tại Đình An Trạch";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an, hát bội và sinh hoạt văn hóa dân gian.";62;340
+329;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Vĩnh Hậu";"Quanh năm";"Du lịch sinh thái, trải nghiệm ẩm thực và lễ hội cộng đồng.";62;341
+330;"Nghi lễ cúng bái hằng năm tại Chùa Ghositaram";"Quanh năm";"Tụng kinh, cúng lễ Phật và tổ chức các sự kiện Phật giáo Khmer.";62;342
+331;"Hoạt động văn hóa – du lịch tại Trung tâm văn hóa tỉnh Bạc Liêu";"Tháng 4";"Tổ chức liên hoan nghệ thuật, lễ hội thanh niên và triển lãm văn hóa.";62;343
+332;"Hoạt động văn hóa – du lịch tại Đền thờ Chủ tịch Hồ Chí Minh";"Tháng 5";"Dâng hương tưởng niệm, sinh hoạt truyền thống và triển lãm tư liệu.";62;344
+333;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Vĩnh Mỹ A";"Hằng năm";"Tổ chức lễ hội mùa nước nổi và du lịch cộng đồng ven biển.";62;345
+334;"Lễ hội Nghinh Ông Cà Mau";"Tháng 8 (Âm lịch)";"Lễ cầu ngư, rước cá Ông và tế lễ ngư dân Cà Mau.";63;331
+335;"Lễ hội Thủy sản Sông Đốc";"Tháng 4";"Lễ hội tôn vinh nghề biển và cầu an cho mùa đánh bắt mới.";63;332
+336;"Nghi lễ cúng bái hằng năm tại Chùa Quan Âm Cà Mau";"Quanh năm";"Phật tử và du khách dâng hương, tụng kinh, cầu an quanh năm.";63;333
+337;"Hoạt động văn hóa – du lịch tại Mũi Cà Mau";"Tháng 12";"Tổ chức lễ hội 'Điểm cực Nam Tổ quốc', hội chợ du lịch và biểu diễn nghệ thuật.";63;334
+338;"Hoạt động văn hóa – du lịch tại Khu du lịch Quốc gia Mũi Cà Mau";"Quanh năm";"Du lịch sinh thái, lễ hội văn hóa và hoạt động trải nghiệm biển rừng.";63;335
+339;"Hoạt động văn hóa – du lịch tại Đất Mũi Cà Mau";"Quanh năm";"Lễ hội mừng năm mới, chụp ảnh cột mốc tọa độ GPS 0001 và du lịch cộng đồng.";63;336
+340;"Hoạt động văn hóa – du lịch tại Rừng U Minh Hạ";"Quanh năm";"Tổ chức lễ hội mùa nước nổi, trải nghiệm rừng tràm và bảo tồn sinh thái.";63;337
+341;"Hoạt động văn hóa – du lịch tại Hòn Đá Bạc";"Hằng năm";"Lễ hội cầu bình an, tham quan di tích lịch sử và danh thắng biển đảo.";63;338
+342;"Hoạt động văn hóa – du lịch tại Biển Khai Long";"Tháng 4";"Tổ chức lễ hội tắm biển đầu năm và hội chợ du lịch biển.";63;339
+343;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Đất Mũi";"Hằng năm";"Du lịch sinh thái, cắm trại và lễ hội môi trường vùng cực Nam.";63;340
+344;"Hoạt động văn hóa – du lịch tại Đền Hùng Cà Mau";"Tháng 3 (Âm lịch)";"Lễ Giỗ Tổ Hùng Vương và hoạt động tưởng nhớ công đức vua Hùng.";63;341
+345;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Hòn Khoai";"Hằng năm";"Tham quan đảo, lễ hội truyền thống và các sự kiện bảo tồn thiên nhiên.";63;342
+346;"Hoạt động văn hóa – du lịch tại Công viên Văn hóa Cà Mau";"Tháng 4";"Tổ chức lễ hội văn hóa, hội chợ và biểu diễn nghệ thuật địa phương.";63;343
+347;"Hoạt động văn hóa – du lịch tại Nhà thờ Cà Mau";"Tháng 12";"Thánh lễ Giáng Sinh, thắp sáng hang đá và sinh hoạt cộng đồng giáo dân.";63;344
+348;"Hoạt động văn hóa – du lịch tại Chợ Cà Mau";"Quanh năm";"Hội chợ xuân, lễ hội thương mại và quảng bá sản vật địa phương.";63;345
+349;"Hoạt động văn hóa – du lịch tại Bảo tàng Cà Mau";"Quanh năm";"Trưng bày văn hóa biển rừng, cổ vật và tổ chức triển lãm lịch sử địa phương.";63;346
+350;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Rừng ngập mặn Cà Mau";"Quanh năm";"Tổ chức lễ hội môi trường, tham quan rừng đước và bảo tồn sinh thái.";63;347
+351;"Hoạt động văn hóa – du lịch tại Làng nghề làm tôm khô Rạch Gốc";"Hằng năm";"Giới thiệu quy trình làm tôm khô, tổ chức lễ hội nghề truyền thống.";63;348
+352;"Hoạt động văn hóa – du lịch tại Cột mốc tọa độ quốc gia GPS 0001";"Tháng 12";"Sự kiện mừng năm mới và hoạt động du lịch biểu tượng cực Nam Tổ quốc.";63;349
+353;"Hoạt động văn hóa – du lịch tại Đình Tân Hưng Đông";"Tháng 3 (Âm lịch)";"Lễ Kỳ Yên, cầu an và biểu diễn nghệ thuật dân gian.";63;350
+354;"Hoạt động văn hóa – du lịch tại Cồn Ông Trang";"Hằng năm";"Lễ hội đánh bắt thủy sản, tham quan sinh thái và trải nghiệm vùng cửa biển.";63;351
+355;"Hoạt động văn hóa – du lịch tại Khu du lịch Hòn Chuối";"Hằng năm";"Tham quan đảo, du lịch biển và hoạt động tình nguyện xanh.";63;352
+356;"Nghi lễ cúng bái hằng năm tại Chùa Monivongsa Bopharam";"Quanh năm";"Lễ hội Phật giáo Khmer như Chol Chnam Thmay, Ok Om Bok và Vu Lan.";63;353
+357;"Hoạt động văn hóa – du lịch tại Trung tâm Văn hóa tỉnh Cà Mau";"Tháng 4";"Tổ chức liên hoan văn nghệ, lễ hội thanh niên và triển lãm văn hóa.";63;354
+358;"Hoạt động văn hóa – du lịch tại Khu du lịch sinh thái Sông Đốc";"Hằng năm";"Tổ chức lễ hội thủy sản, hội chợ ẩm thực và du lịch biển đảo.";63;355

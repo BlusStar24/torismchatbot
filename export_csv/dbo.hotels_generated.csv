@@ -1,0 +1,1381 @@
+hotel_id;name;address;latitude;longitude;province_id;destination_id
+1;Nhà Nghỉ Thành Trung;Phường Bồ Đề, Thành phố Hà Nội;21.047236;105.877535;1;1
+2;KS Ngọc Lan 1;Phường Đống Đa, Thành phố Hà Nội;21.015777;105.824717;1;1
+3;KS Little Hanoi;Phường Hoàn Kiếm, Thành phố Hà Nội;21.027204;105.850976;1;1
+4;KS Đại Dương;Phường Yên Hòa, Thành phố Hà Nội;21.020659;105.800657;1;1
+5;KS Grandiose;Phường Ngọc Hà, Thành phố Hà Nội;21.03499;105.814632;1;1
+6;Prince Hotel;Phường Hoàn Kiếm, Thành phố Hà Nội;21.032676;105.850112;1;1
+7;KS Sammy Luxury;Phường Ngọc Hà, Thành phố Hà Nội;21.034624;105.814707;1;1
+8;Nhà Nghỉ Royal House;Phường Bạch Mai, Thành phố Hà Nội;21.00807;105.859028;1;1
+9;Nhà Nghỉ Thành Luân;Phường Hồng Hà, Thành phố Hà Nội;21.022387;105.861565;1;1
+10;Nhà Nghỉ Hai Hương;Phường Yên Hòa, Thành phố Hà Nội;21.015592;105.795314;1;1
+11;Khu Du Linh Suối Kháng Nóng Núi Thần Tài;Xã Hòa Vang, Thành phố Đà Nẵng;15.967972;108.019402;32;2
+12;Hotel de Marseille;Xã Bà Nà, Thành phố Đà Nẵng;15.996947;107.988035;32;2
+13;Mercure Hotels;Xã Bà Nà, Thành phố Đà Nẵng;15.997398;107.988232;32;2
+14;Hotel de Paris;Xã Bà Nà, Thành phố Đà Nẵng;15.997521;107.987915;32;2
+15;Hotel de Strasbourg;Xã Hòa Vang, Thành phố Đà Nẵng;15.997268;107.986789;32;2
+16;KS Hoa Rừng;Xã Bà Nà, Thành phố Đà Nẵng;15.996114;108.000627;32;2
+17;La Mai Sơn Homestay & Coffee;Phường Cam Ly - Đà Lạt, Tỉnh Lâm Đồng;11.942858;108.428294;44;3
+18;Hotel Minh Ánh;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.948616;108.440048;44;3
+19;KS White Star;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.941268;108.435713;44;3
+20;CS Lưu Trú DL Ngọc Trung;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.938318;108.432092;44;3
+21;KS Hạnh Phúc Tây Đô;Phường Lâm Viên - Đà Lạt, Tỉnh Lâm Đồng;11.95041;108.455599;44;3
+22;An Villa;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.932561;108.425853;44;3
+23;Hotel Cattleya;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.945976;108.435616;44;3
+24;Hotel Bông Lúa Vàng;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.941499;108.4523;44;3
+25;Vệt Phố Hotel;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.934351;108.4367;44;3
+26;Nhà Nghỉ Khánh Hương;Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng;11.941084;108.436062;44;3
+27;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;4
+28;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;4
+29;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;4
+30;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;4
+31;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;4
+32;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;4
+33;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;4
+34;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;4
+35;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;4
+36;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;4
+37;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;5
+38;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;5
+39;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;5
+40;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;5
+41;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;5
+42;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;5
+43;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;5
+44;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;5
+45;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;5
+46;Room For Rent Phong;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767976;106.694342;50;5
+47;Nhà Nghỉ 117;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.862947;106.79809;50;7
+48;KS Ngọc Châu 2;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.853943;106.790221;50;7
+49;KS Ngôi Sao 39;Phường Thủ Đức, Thành phố Hồ Chí Minh;10.847337;106.771987;50;7
+50;Nhà Nghỉ Nhị Báo-Biên Hòa Đồng Nai;Phường Long Hưng, Tỉnh Đồng Nai;10.902567;106.853971;50;7
+51;KS Thành Trung;Phường Phước Long, Thành phố Hồ Chí Minh;10.830092;106.768119;50;7
+52;Nhà Nghỉ;Phường Dĩ An, Thành phố Hồ Chí Minh;10.917606;106.783338;50;7
+53;KS Ánh Sáng Bình Minh;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.853748;106.790966;50;7
+54;KS Phong Phú;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.834239;106.776611;50;7
+55;Khu Biệt Thự Merita Khang Điền;Phường Phước Long, Thành phố Hồ Chí Minh;10.805954;106.789904;50;7
+56;Nhà Nghỉ Tâm Thuận;Phường Biên Hòa, Tỉnh Đồng Nai;10.933355;106.810455;50;7
+57;Khu Nhà 352 Trịnh Đình Trọng;Phường Tân Phú, Thành phố Hồ Chí Minh;10.776345;106.635398;50;8
+58;KS Ngọc Trinh;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.782674;106.666893;50;8
+59;KS Hoàng Vân;Phường Tân Bình, Thành phố Hồ Chí Minh;10.793424;106.640414;50;8
+60;DNTN KS Hoa Diên Vỹ;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.771965;106.665777;50;8
+61;KS Trung Mai;Phường Bảy Hiền, Thành phố Hồ Chí Minh;10.796649;106.651341;50;8
+62;Căn Hộ DV Phúc Yên 2;Phường Tân Hòa, Thành phố Hồ Chí Minh;10.7869;106.653407;50;8
+63;KS Thùy Lâm;Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh;10.78104;106.633059;50;8
+64;KS Kiều Oanh;Phường Tân Phú, Thành phố Hồ Chí Minh;10.770274;106.637812;50;8
+65;Nhà Trọ Kiêm Vân;Phường Tân Hòa, Thành phố Hồ Chí Minh;10.773531;106.651588;50;8
+66;Chung Cư Trung Đông Plaza;Phường Tân Phú, Thành phố Hồ Chí Minh;10.774932;106.635264;50;8
+67;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;9
+68;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;9
+69;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;9
+70;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;9
+71;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;9
+72;KS Indochine;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773309;106.698983;50;9
+73;KS Lavender;Phường Bến Thành, Thành phố Hồ Chí Minh;10.772197;106.695035;50;9
+74;Nhà Nghỉ Samoa Uyên;Phường Xuân Hòa, Thành phố Hồ Chí Minh;10.787032;106.691687;50;9
+75;Khách Sạn Alagon City;56-58 Đường Phạm Hồng Thái, Phường Bến Thành, Thành phố Hồ Chí Minh;10.771373;106.694329;50;9
+76;KS Lai;Phường Cầu Kiệu, Thành phố Hồ Chí Minh;10.793081;106.685475;50;9
+77;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;10
+78;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;10
+79;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;10
+80;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;10
+81;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;10
+82;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;10
+83;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;10
+84;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;10
+85;Sky Center Hostel;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.760124;106.693146;50;10
+86;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;10
+87;Nhà Nghỉ Hoa Đào;Phường Bình Trị Đông, Thành phố Hồ Chí Minh;10.763091;106.613184;50;11
+88;Nhà Nghỉ Minh Thanh;Phường Bình Trị Đông, Thành phố Hồ Chí Minh;10.775349;106.611811;50;11
+89;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;11
+90;Phòng Cho Thuê Phú Hiệp;Phường An Lạc, Thành phố Hồ Chí Minh;10.751396;106.607439;50;11
+91;Minh Tam Hotel And Spa;Phường Tân Bình, Thành phố Hồ Chí Minh;10.802102;106.64698;50;11
+92;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;11
+93;KS C'lavie;Phường Nhiêu Lộc, Thành phố Hồ Chí Minh;10.785862;106.6667;50;11
+94;KS Vy Vy;Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh;10.800543;106.662526;50;11
+95;KS Quỳnh Thanh;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.771359;106.670283;50;11
+96;KS Thiên Hương;Phường Phú Nhuận, Thành phố Hồ Chí Minh;10.792818;106.6684;50;11
+97;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;12
+98;KS Song Long;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.807962;106.663025;50;12
+99;Nhà Nghỉ Hoa Đào;Phường Bình Trị Đông, Thành phố Hồ Chí Minh;10.763091;106.613184;50;12
+100;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;12
+101;KS Cường Quốc;Phường Tân Tạo, Thành phố Hồ Chí Minh;10.75206;106.596774;50;12
+102;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;12
+103;Nhà Nghỉ Minh Thanh;Phường Bình Trị Đông, Thành phố Hồ Chí Minh;10.775349;106.611811;50;12
+104;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;12
+105;Phòng Cho Thuê Phú Hiệp;Phường An Lạc, Thành phố Hồ Chí Minh;10.751396;106.607439;50;12
+106;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;12
+107;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;13
+108;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;13
+109;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;13
+110;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;13
+111;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;13
+112;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;13
+113;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;13
+114;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;13
+115;Sky Center Hostel;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.760124;106.693146;50;13
+116;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;13
+117;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;14
+118;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;14
+119;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;14
+120;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;14
+121;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;14
+122;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;14
+123;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;14
+124;Sky Center Hostel;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.760124;106.693146;50;14
+125;Minh Tâm Hotel;206 Đường 3 Tháng 2, Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.774382;106.678188;50;14
+126;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;14
+127;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;15
+128;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;15
+129;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;15
+130;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;15
+131;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;15
+132;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;15
+133;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;15
+134;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;15
+135;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;15
+136;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;15
+137;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;16
+138;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;16
+139;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;16
+140;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;16
+141;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;16
+142;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;16
+143;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;16
+144;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;16
+145;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;16
+146;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;16
+147;KS Cây Dù Vàng 1;Xã Nhuận Đức, Thành phố Hồ Chí Minh;10.998811;106.484454;50;17
+148;KS Thiên Phú;Phường Bình Phú, Thành phố Hồ Chí Minh;10.744988;106.624541;50;18
+149;KS Bảo Khang;Phường Bình Tây, Thành phố Hồ Chí Minh;10.74952;106.641653;50;18
+150;KS Ngọc Vân;Phường Phú Thạnh, Thành phố Hồ Chí Minh;10.762817;106.624058;50;18
+151;Phòng Cho Thuê Tân Đạt;Phường Bình Tây, Thành phố Hồ Chí Minh;10.751518;106.649909;50;18
+152;Phòng Cho Thuê Xuân Lộc;Phường Bình Tây, Thành phố Hồ Chí Minh;10.750063;106.647474;50;18
+153;KS Tuấn Phát;Phường Tân Phú, Thành phố Hồ Chí Minh;10.769146;106.631858;50;18
+154;KS Kiều Oanh;Phường Tân Phú, Thành phố Hồ Chí Minh;10.770274;106.637812;50;18
+155;KS Minh Anh;Phường An Lạc, Thành phố Hồ Chí Minh;10.751502;106.622475;50;18
+156;KS Xông Hơi Massage Toàn Thịnh Ohats;Phường Bình Phú, Thành phố Hồ Chí Minh;10.745314;106.631713;50;18
+157;Linh Đan Hotel;1-3 Đường Bùi Cầm Hổ, Phường Tân Phú, Thành phố Hồ Chí Minh;10.766751;106.632338;50;18
+158;KS Toàn Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.810075;106.709261;50;19
+159;KS Nghi Trân;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.80763;106.705388;50;19
+160;KS Thiên Thần Nhỏ;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.81086;106.709239;50;19
+161;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;19
+162;KS Như Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.808657;106.702818;50;19
+163;KS Duy Hưng;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.817251;106.706321;50;19
+164;Nhà Nghỉ Samoa Uyên;Phường Xuân Hòa, Thành phố Hồ Chí Minh;10.787032;106.691687;50;19
+165;KS Xanh Sài Gòn;Phường Đức Nhuận, Thành phố Hồ Chí Minh;10.808663;106.678523;50;19
+166;KS Hải Âu;Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh;10.804284;106.711568;50;19
+167;KS Lai;Phường Cầu Kiệu, Thành phố Hồ Chí Minh;10.793081;106.685475;50;19
+168;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;20
+169;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;20
+170;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;20
+171;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;20
+172;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;20
+173;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;20
+174;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;20
+175;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;20
+176;Sky Center Hostel;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.760124;106.693146;50;20
+177;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;20
+178;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;21
+179;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;21
+180;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;21
+181;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;21
+182;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;21
+183;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;21
+184;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;21
+185;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;21
+186;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;21
+187;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;21
+188;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;22
+189;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;22
+190;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;22
+191;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;22
+192;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;22
+193;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;22
+194;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;22
+195;KS C'lavie;Phường Nhiêu Lộc, Thành phố Hồ Chí Minh;10.785862;106.6667;50;22
+196;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;22
+197;KS Toàn Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.810075;106.709261;50;22
+198;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;23
+199;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;23
+200;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;23
+201;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;23
+202;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;23
+203;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;23
+204;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;23
+205;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;23
+206;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;23
+207;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;23
+208;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;24
+209;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;24
+210;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;24
+211;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;24
+212;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;24
+213;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;24
+214;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;24
+215;KS C'lavie;Phường Nhiêu Lộc, Thành phố Hồ Chí Minh;10.785862;106.6667;50;24
+216;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;24
+217;KS Toàn Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.810075;106.709261;50;24
+218;Nhà Nghỉ 117;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.862947;106.79809;50;25
+219;KS Ngọc Châu 2;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.853943;106.790221;50;25
+220;KS Ngôi Sao 39;Phường Thủ Đức, Thành phố Hồ Chí Minh;10.847337;106.771987;50;25
+221;Nhà Nghỉ Nhị Báo-Biên Hòa Đồng Nai;Phường Long Hưng, Tỉnh Đồng Nai;10.902567;106.853971;50;25
+222;KS Thành Trung;Phường Phước Long, Thành phố Hồ Chí Minh;10.830092;106.768119;50;25
+223;Nhà Nghỉ;Phường Dĩ An, Thành phố Hồ Chí Minh;10.917606;106.783338;50;25
+224;KS Ánh Sáng Bình Minh;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.853748;106.790966;50;25
+225;KS Phong Phú;Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh;10.834239;106.776611;50;25
+226;Khu Biệt Thự Merita Khang Điền;Phường Phước Long, Thành phố Hồ Chí Minh;10.805954;106.789904;50;25
+227;Nhà Nghỉ Tâm Thuận;Phường Biên Hòa, Tỉnh Đồng Nai;10.933355;106.810455;50;25
+228;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;26
+229;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;26
+230;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;26
+231;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;26
+232;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;26
+233;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;26
+234;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;26
+235;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;26
+236;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;26
+237;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;26
+238;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;28
+239;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;28
+240;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;28
+241;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;28
+242;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;28
+243;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;28
+244;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;28
+245;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;28
+246;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;28
+247;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;28
+248;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;29
+249;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;29
+250;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;29
+251;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;29
+252;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;29
+253;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;29
+254;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;29
+255;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;29
+256;KS Toàn Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.810075;106.709261;50;29
+257;KS Nghi Trân;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.80763;106.705388;50;29
+258;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;30
+259;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;30
+260;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;30
+261;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;30
+262;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;30
+263;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;30
+264;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;30
+265;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;30
+266;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;30
+267;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;30
+268;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;31
+269;KS Song Long;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.807962;106.663025;50;31
+270;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;31
+271;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;31
+272;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;31
+273;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;31
+274;KS Dinh Dinh;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.805991;106.661437;50;31
+275;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;31
+276;Minh Tam Hotel And Spa;Phường Tân Bình, Thành phố Hồ Chí Minh;10.802102;106.64698;50;31
+277;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;31
+278;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;32
+279;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;32
+280;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;32
+281;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;32
+282;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;32
+283;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;32
+284;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;32
+285;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;32
+286;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;32
+287;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;32
+288;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;33
+289;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;33
+290;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;33
+291;KS Thảo Nhi;Phường Bến Thành, Thành phố Hồ Chí Minh;10.768456;106.693946;50;33
+292;KS Blessing Central;Phường Bến Thành, Thành phố Hồ Chí Minh;10.77186;106.695694;50;33
+293;KS Lê Duyên;Phường Bến Thành, Thành phố Hồ Chí Minh;10.773994;106.697009;50;33
+294;Phòng Cho Thuê Khánh Toàn;Phường Bến Thành, Thành phố Hồ Chí Minh;10.770579;106.692717;50;33
+295;KS Ngọc Linh;Phường Bến Thành, Thành phố Hồ Chí Minh;10.767338;106.69121;50;33
+296;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;33
+297;KS Thiên Thai;Phường Bàn Cờ, Thành phố Hồ Chí Minh;10.773088;106.687122;50;33
+298;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;34
+299;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;34
+300;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;34
+301;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;34
+302;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;34
+303;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;34
+304;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;34
+305;KS C'lavie;Phường Nhiêu Lộc, Thành phố Hồ Chí Minh;10.785862;106.6667;50;34
+306;KS Nhật Hoàng;Phường Xóm Chiếu, Thành phố Hồ Chí Minh;10.762843;106.708124;50;34
+307;KS Toàn Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.810075;106.709261;50;34
+308;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;35
+309;KS Song Long;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.807962;106.663025;50;35
+310;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;35
+311;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;35
+312;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;35
+313;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;35
+314;KS Dinh Dinh;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.805991;106.661437;50;35
+315;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;35
+316;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;35
+317;KS C'lavie;Phường Nhiêu Lộc, Thành phố Hồ Chí Minh;10.785862;106.6667;50;35
+318;Chung Cư Cao Gia Trang;Phường Diên Hồng, Thành phố Hồ Chí Minh;10.767518;106.665916;50;36
+319;KS Bảo Khang;Phường Bình Tây, Thành phố Hồ Chí Minh;10.74952;106.641653;50;36
+320;Dong A Hotel;Phường Chợ Lớn, Thành phố Hồ Chí Minh;10.750685;106.655552;50;36
+321;KS Thanh Danh;Phường Chợ Lớn, Thành phố Hồ Chí Minh;10.753299;106.658857;50;36
+322;Cho Thuê Phòng Trọ Vĩnh Bình;Phường Chợ Lớn, Thành phố Hồ Chí Minh;10.754443;106.665514;50;36
+323;Phòng Cho Thuê Tân Đạt;Phường Bình Tây, Thành phố Hồ Chí Minh;10.751518;106.649909;50;36
+324;Phòng Cho Thuê Xuân Lộc;Phường Bình Tây, Thành phố Hồ Chí Minh;10.750063;106.647474;50;36
+325;KS Ly Na;Phường Minh Phụng, Thành phố Hồ Chí Minh;10.758917;106.652591;50;36
+326;KS Văn Hoa Quận 5;Phường Chợ Lớn, Thành phố Hồ Chí Minh;10.751602;106.664608;50;36
+327;KS Tân Thủ Đô;Phường Chợ Lớn, Thành phố Hồ Chí Minh;10.754021;106.658304;50;36
+328;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;37
+329;KS Song Long;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.807962;106.663025;50;37
+330;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;37
+331;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;37
+332;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;37
+333;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;37
+334;KS Dinh Dinh;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.805991;106.661437;50;37
+335;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;37
+336;Minh Tam Hotel And Spa;Phường Tân Bình, Thành phố Hồ Chí Minh;10.802102;106.64698;50;37
+337;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;37
+338;KS Nghi Trân;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.80763;106.705388;50;38
+339;KS Hồng Hà;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.790963;106.704782;50;38
+340;KS Như Ý;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.808657;106.702818;50;38
+341;Nhà Nghỉ Samoa Uyên;Phường Xuân Hòa, Thành phố Hồ Chí Minh;10.787032;106.691687;50;38
+342;KS Hải Âu;Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh;10.804284;106.711568;50;38
+343;KS Lai;Phường Cầu Kiệu, Thành phố Hồ Chí Minh;10.793081;106.685475;50;38
+344;KS Hoàng Kỳ;Phường Bình Thạnh, Thành phố Hồ Chí Minh;10.80568;106.696263;50;38
+345;AT Home;Phường Đức Nhuận, Thành phố Hồ Chí Minh;10.802782;106.681237;50;38
+346;KS Hồng Linh;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.79199;106.702947;50;38
+347;KS Hạnh Phúc;Phường Phú Nhuận, Thành phố Hồ Chí Minh;10.796685;106.679542;50;38
+348;Bel Ami Hotel;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.77675;106.704648;50;40
+349;KS Song Long;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.807962;106.663025;50;40
+350;KS Khải Hoàn;Xã Bình Hưng, Thành phố Hồ Chí Minh;10.737461;106.692443;50;40
+351;KS Majestic Sài Gòn;Phường Sài Gòn, Thành phố Hồ Chí Minh;10.772276;106.706015;50;40
+352;KS Phượng Nhi 3;Phường Hòa Hưng, Thành phố Hồ Chí Minh;10.770068;106.67053;50;40
+353;KS Xuân Quỳnh;Phường Khánh Hội, Thành phố Hồ Chí Minh;10.760266;106.698666;50;40
+354;KS Dinh Dinh;Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh;10.805991;106.661437;50;40
+355;Guest House Ngọc Phan;Phường Bến Thành, Thành phố Hồ Chí Minh;10.766859;106.693769;50;40
+356;Minh Tam Hotel And Spa;Phường Tân Bình, Thành phố Hồ Chí Minh;10.802102;106.64698;50;40
+357;JinJoo Home;Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh;10.757873;106.684724;50;40
+358;Nhà Trọ Thành Lợi Kiến Tuờng;Phường Kiến Tường, Tỉnh Tây Ninh;10.765926;105.948715;51;41
+359;cafe camping chill1989;612 Quốc lộ 62, Phường Kiến Tường, Tỉnh Tây Ninh;10.76664;105.947898;51;41
+360;Hotel Phụng Kim Thảo;Xã Mỹ Lộc, Tỉnh Tây Ninh;10.558085;106.630635;51;43
+361;KS Hương Phát;Xã Tân Lân, Tỉnh Tây Ninh;10.535297;106.61717;51;43
+362;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;45
+363;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;45
+364;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;45
+365;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;45
+366;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;45
+367;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;45
+368;Nhà Trọ Thanh Hà;Phường Long An, Tỉnh Tây Ninh;10.551288;106.41653;51;45
+369;Nhà Nghỉ Hoàn Mỹ;Phường Long An, Tỉnh Tây Ninh;10.530688;106.417925;51;45
+370;KS Trường Diểm;Phường Long An, Tỉnh Tây Ninh;10.543108;106.402663;51;45
+371;Phòng Trọ T&T;Phường Long An, Tỉnh Tây Ninh;10.540814;106.401536;51;45
+372;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;46
+373;Phòng Trọ Song Quỳnh;Phường Long An, Tỉnh Tây Ninh;10.548081;106.39445;51;46
+374;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;46
+375;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;46
+376;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;46
+377;Nhà Trọ SV 710;Phường Long An, Tỉnh Tây Ninh;10.522123;106.390282;51;46
+378;Nhà Nghỉ 433;Phường Long An, Tỉnh Tây Ninh;10.526189;106.393098;51;46
+379;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;46
+380;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;46
+381;Nhà Trọ Bảo Ngọc;Phường Long An, Tỉnh Tây Ninh;10.524127;106.392444;51;46
+382;Nhà Nghỉ 187;Phường Khánh Hậu, Tỉnh Tây Ninh;10.553666;106.366137;51;47
+383;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;47
+384;Phòng Trọ Song Quỳnh;Phường Long An, Tỉnh Tây Ninh;10.548081;106.39445;51;47
+385;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;47
+386;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;47
+387;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;47
+388;Nhà Trọ SV 710;Phường Long An, Tỉnh Tây Ninh;10.522123;106.390282;51;47
+389;Nhà Nghỉ 433;Phường Long An, Tỉnh Tây Ninh;10.526189;106.393098;51;47
+390;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;47
+391;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;47
+392;Nhà Trọ Lam Thành;Phường Tân An, Tỉnh Tây Ninh;10.509971;106.422576;51;48
+393;Nhà Trọ Gia Mẫn;Phường Tân An, Tỉnh Tây Ninh;10.506426;106.412705;51;48
+394;Nhà Trọ Thanh Xuân;Phường Tân An, Tỉnh Tây Ninh;10.513452;106.409336;51;48
+395;Nhà Trọ Minh Anh;Phường Tân An, Tỉnh Tây Ninh;10.506189;106.421664;51;48
+396;Nhà Trọ Í Chà 2;Phường Tân An, Tỉnh Tây Ninh;10.517355;106.413032;51;48
+397;Nhà Trọ Hương Giang;Phường Tân An, Tỉnh Tây Ninh;10.505224;106.422742;51;48
+398;Phòng Trọ Cát Tường;Phường Tân An, Tỉnh Tây Ninh;10.509738;106.405946;51;48
+399;Nhà Nghỉ Nguyệt Nga 2;Phường Long An, Tỉnh Tây Ninh;10.518473;106.401097;51;48
+400;Nhà Nghỉ Tina 2;Phường Khánh Hậu, Tỉnh Tây Ninh;10.497792;106.392632;51;48
+401;Nhà Nghỉ 334;Phường Tân An, Tỉnh Tây Ninh;10.507576;106.422774;51;48
+402;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;49
+403;Phòng Trọ Song Quỳnh;Phường Long An, Tỉnh Tây Ninh;10.548081;106.39445;51;49
+404;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;49
+405;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;49
+406;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;49
+407;Nhà Nghỉ 433;Phường Long An, Tỉnh Tây Ninh;10.526189;106.393098;51;49
+408;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;49
+409;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;49
+410;Nhà Trọ Bảo Ngọc;Phường Long An, Tỉnh Tây Ninh;10.524127;106.392444;51;49
+411;Nhà Nghỉ Hoàn Mỹ;Phường Long An, Tỉnh Tây Ninh;10.530688;106.417925;51;49
+412;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;51
+413;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;51
+414;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;51
+415;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;51
+416;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;51
+417;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;51
+418;Nhà Trọ Thanh Hà;Phường Long An, Tỉnh Tây Ninh;10.551288;106.41653;51;51
+419;Nhà Nghỉ Hoàn Mỹ;Phường Long An, Tỉnh Tây Ninh;10.530688;106.417925;51;51
+420;KS Trường Diểm;Phường Long An, Tỉnh Tây Ninh;10.543108;106.402663;51;51
+421;Phòng Trọ T&T;Phường Long An, Tỉnh Tây Ninh;10.540814;106.401536;51;51
+422;Hotel Phụng Kim Thảo;Xã Mỹ Lộc, Tỉnh Tây Ninh;10.558085;106.630635;51;54
+423;Nhà Nghỉ Tina 2;Phường Khánh Hậu, Tỉnh Tây Ninh;10.497792;106.392632;51;59
+424;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;60
+425;Phòng Trọ Song Quỳnh;Phường Long An, Tỉnh Tây Ninh;10.548081;106.39445;51;60
+426;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;60
+427;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;60
+428;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;60
+429;Nhà Nghỉ 433;Phường Long An, Tỉnh Tây Ninh;10.526189;106.393098;51;60
+430;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;60
+431;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;60
+432;Nhà Trọ Thanh Hà;Phường Long An, Tỉnh Tây Ninh;10.551288;106.41653;51;60
+433;Nhà Nghỉ Hoàn Mỹ;Phường Long An, Tỉnh Tây Ninh;10.530688;106.417925;51;60
+434;Nhà Nghỉ An Thành;Xã Tân Lân, Tỉnh Tây Ninh;10.515909;106.614472;51;61
+435;Hotel Phụng Kim Thảo;Xã Mỹ Lộc, Tỉnh Tây Ninh;10.558085;106.630635;51;61
+436;KS Hương Phát;Xã Tân Lân, Tỉnh Tây Ninh;10.535297;106.61717;51;61
+437;Hotel Phụng Kim Thảo;Xã Mỹ Lộc, Tỉnh Tây Ninh;10.558085;106.630635;51;62
+438;Nhà Nghỉ Thanh Thúy;Xã Bình Đức, Tỉnh Tây Ninh;10.626687;106.460427;51;66
+439;Nhà Nghỉ Thiên Kim;Xã Bình Đức, Tỉnh Tây Ninh;10.619923;106.455948;51;66
+440;Nhà Nghỉ Vạn Ngọc 2;Xã Bình Đức, Tỉnh Tây Ninh;10.632418;106.464375;51;66
+441;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;67
+442;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;67
+443;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;67
+444;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;67
+445;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;67
+446;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;67
+447;Nhà Nghỉ Hoàn Mỹ;Phường Long An, Tỉnh Tây Ninh;10.530688;106.417925;51;67
+448;KS Trường Diểm;Phường Long An, Tỉnh Tây Ninh;10.543108;106.402663;51;67
+449;Phòng Trọ T&T;Phường Long An, Tỉnh Tây Ninh;10.540814;106.401536;51;67
+450;Nhà Nghỉ Lý Tưởng;Phường Long An, Tỉnh Tây Ninh;10.54094;106.397948;51;67
+451;KS Phú Quý;Xã Bến Lức, Tỉnh Tây Ninh;10.637922;106.500092;51;68
+452;Hotel Phương Quyên;Xã Bến Lức, Tỉnh Tây Ninh;10.6401;106.497629;51;68
+453;KHÁCH SẠN RUBY;đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, Xã Bến Lức, Tỉnh Tây Ninh;10.639879;106.499374;51;68
+454;Nhà Nghỉ Thành Đạt;Xã Bến Lức, Tỉnh Tây Ninh;10.631822;106.493558;51;68
+455;Nha nghi khoi nguyen;Xã Bến Lức, Tỉnh Tây Ninh;10.624233;106.488017;51;68
+456;KS Trí Tâm;Xã Bến Lức, Tỉnh Tây Ninh;10.639193;106.494196;51;68
+457;KS Thanh Bình;Xã Bến Lức, Tỉnh Tây Ninh;10.635429;106.482212;51;68
+458;Nhà Nghỉ Mai Huỳnh;Xã Bến Lức, Tỉnh Tây Ninh;10.625221;106.495618;51;68
+459;KS Lê Meo;Xã Bến Lức, Tỉnh Tây Ninh;10.626271;106.485742;51;68
+460;KS Danh Nhân;Xã Bến Lức, Tỉnh Tây Ninh;10.641739;106.49573;51;68
+461;KS Phú Quý;Xã Bến Lức, Tỉnh Tây Ninh;10.637922;106.500092;51;69
+462;Nhà Nghỉ Xuân Mai;Xã Bến Lức, Tỉnh Tây Ninh;10.645024;106.477518;51;69
+463;Hotel Phương Quyên;Xã Bến Lức, Tỉnh Tây Ninh;10.6401;106.497629;51;69
+464;KHÁCH SẠN RUBY;đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, Xã Bến Lức, Tỉnh Tây Ninh;10.639879;106.499374;51;69
+465;Nhà Nghỉ Thành Đạt;Xã Bến Lức, Tỉnh Tây Ninh;10.631822;106.493558;51;69
+466;Nha nghi khoi nguyen;Xã Bến Lức, Tỉnh Tây Ninh;10.624233;106.488017;51;69
+467;KS Trí Tâm;Xã Bến Lức, Tỉnh Tây Ninh;10.639193;106.494196;51;69
+468;KS Thanh Bình;Xã Bến Lức, Tỉnh Tây Ninh;10.635429;106.482212;51;69
+469;Nhà Nghỉ Mai Huỳnh;Xã Bến Lức, Tỉnh Tây Ninh;10.625221;106.495618;51;69
+470;KS Lê Meo;Xã Bến Lức, Tỉnh Tây Ninh;10.626271;106.485742;51;69
+471;KS Phú Quý;Xã Bến Lức, Tỉnh Tây Ninh;10.637922;106.500092;51;71
+472;Hotel Phương Quyên;Xã Bến Lức, Tỉnh Tây Ninh;10.6401;106.497629;51;71
+473;KHÁCH SẠN RUBY;đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, Xã Bến Lức, Tỉnh Tây Ninh;10.639879;106.499374;51;71
+474;Nhà Nghỉ Thành Đạt;Xã Bến Lức, Tỉnh Tây Ninh;10.631822;106.493558;51;71
+475;Nha nghi khoi nguyen;Xã Bến Lức, Tỉnh Tây Ninh;10.624233;106.488017;51;71
+476;KS Trí Tâm;Xã Bến Lức, Tỉnh Tây Ninh;10.639193;106.494196;51;71
+477;KS Thanh Bình;Xã Bến Lức, Tỉnh Tây Ninh;10.635429;106.482212;51;71
+478;Nhà Nghỉ Mai Huỳnh;Xã Bến Lức, Tỉnh Tây Ninh;10.625221;106.495618;51;71
+479;KS Lê Meo;Xã Bến Lức, Tỉnh Tây Ninh;10.626271;106.485742;51;71
+480;KS Danh Nhân;Xã Bến Lức, Tỉnh Tây Ninh;10.641739;106.49573;51;71
+481;Nhà Nghỉ Thanh Thúy;Xã Bình Đức, Tỉnh Tây Ninh;10.626687;106.460427;51;72
+482;Nhà Nghỉ Xuân Mai;Xã Bến Lức, Tỉnh Tây Ninh;10.645024;106.477518;51;72
+483;Nhà Nghỉ Vạn Ngọc 2;Xã Bình Đức, Tỉnh Tây Ninh;10.632418;106.464375;51;72
+484;Nhà Nghỉ Thành Đạt;Xã Bến Lức, Tỉnh Tây Ninh;10.631822;106.493558;51;72
+485;Nha nghi khoi nguyen;Xã Bến Lức, Tỉnh Tây Ninh;10.624233;106.488017;51;72
+486;KS Thanh Bình;Xã Bến Lức, Tỉnh Tây Ninh;10.635429;106.482212;51;72
+487;KS Lê Meo;Xã Bến Lức, Tỉnh Tây Ninh;10.626271;106.485742;51;72
+488;KS Hòa Hưng;Xã Bình Đức, Tỉnh Tây Ninh;10.609472;106.448373;51;73
+489;Nhà Nghỉ Phượng;Xã Bình Đức, Tỉnh Tây Ninh;10.612462;106.450728;51;73
+490;Nhà Nghỉ Thiên Kim;Xã Bình Đức, Tỉnh Tây Ninh;10.619923;106.455948;51;73
+491;KS Phú Quý;Xã Bến Lức, Tỉnh Tây Ninh;10.637922;106.500092;51;79
+492;Nhà Nghỉ Xuân Mai;Xã Bến Lức, Tỉnh Tây Ninh;10.645024;106.477518;51;79
+493;Hotel Phương Quyên;Xã Bến Lức, Tỉnh Tây Ninh;10.6401;106.497629;51;79
+494;KHÁCH SẠN RUBY;đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, đường số 2,khu dân cư Trung Tâm,tt Bến Lức,Bến Lức,Long An 206, Bến Lức, Xã Bến Lức, Tỉnh Tây Ninh;10.639879;106.499374;51;79
+495;Nhà Nghỉ Thành Đạt;Xã Bến Lức, Tỉnh Tây Ninh;10.631822;106.493558;51;79
+496;KS Trí Tâm;Xã Bến Lức, Tỉnh Tây Ninh;10.639193;106.494196;51;79
+497;KS Thanh Bình;Xã Bến Lức, Tỉnh Tây Ninh;10.635429;106.482212;51;79
+498;KS Danh Nhân;Xã Bến Lức, Tỉnh Tây Ninh;10.641739;106.49573;51;79
+499;Nhà Nghỉ Thanh Thúy;Xã Bình Đức, Tỉnh Tây Ninh;10.626687;106.460427;51;89
+500;Nhà Nghỉ Phượng;Xã Bình Đức, Tỉnh Tây Ninh;10.612462;106.450728;51;89
+501;Nhà Nghỉ Thiên Kim;Xã Bình Đức, Tỉnh Tây Ninh;10.619923;106.455948;51;89
+502;Nhà Nghỉ Vạn Ngọc 2;Xã Bình Đức, Tỉnh Tây Ninh;10.632418;106.464375;51;89
+503;Nhà Nghỉ Thanh Thúy;Xã Bình Đức, Tỉnh Tây Ninh;10.626687;106.460427;51;90
+504;Nhà Nghỉ Thiên Kim;Xã Bình Đức, Tỉnh Tây Ninh;10.619923;106.455948;51;90
+505;Nhà Nghỉ Vạn Ngọc 2;Xã Bình Đức, Tỉnh Tây Ninh;10.632418;106.464375;51;90
+506;Nhà Trọ Võ Thắng;Phường Long An, Tỉnh Tây Ninh;10.530018;106.415918;51;93
+507;Phòng Trọ Song Quỳnh;Phường Long An, Tỉnh Tây Ninh;10.548081;106.39445;51;93
+508;Phòng Trọ Gia Nghi;Phường Long An, Tỉnh Tây Ninh;10.529026;106.409562;51;93
+509;Nhà Trọ 90/17;Phường Long An, Tỉnh Tây Ninh;10.531331;106.402475;51;93
+510;Nhà Nghỉ Ngọc Anh;Phường Long An, Tỉnh Tây Ninh;10.541689;106.409894;51;93
+511;Nhà Trọ SV 710;Phường Long An, Tỉnh Tây Ninh;10.522123;106.390282;51;93
+512;Nhà Nghỉ 433;Phường Long An, Tỉnh Tây Ninh;10.526189;106.393098;51;93
+513;Nhà Trọ Mai Nguyên;Phường Long An, Tỉnh Tây Ninh;10.52833;106.405533;51;93
+514;Phòng Trọ 227;Phường Tân An, Tỉnh Tây Ninh;10.527871;106.409932;51;93
+515;Nhà Trọ Bảo Ngọc;Phường Long An, Tỉnh Tây Ninh;10.524127;106.392444;51;93
+516;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;97
+517;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;97
+518;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;97
+519;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;97
+520;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;97
+521;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;97
+522;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;97
+523;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;97
+524;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;97
+525;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;97
+526;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;98
+527;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;98
+528;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;98
+529;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;98
+530;Nhà Nghỉ Tường Mỹ;Phường Trung An, Tỉnh Đồng Tháp;10.375971;106.343445;52;98
+531;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;98
+532;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;98
+533;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;98
+534;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;98
+535;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;98
+536;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;99
+537;KS 228;Phường Trung An, Tỉnh Đồng Tháp;10.343782;106.319295;52;99
+538;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;99
+539;KS Quê Hương;Xã Chợ Gạo, Tỉnh Đồng Tháp;10.35051;106.418075;52;99
+540;Nhà Nghỉ Nguyễn Hoàng Việt;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.384045;106.351229;52;99
+541;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;99
+542;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;99
+543;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;99
+544;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;52;99
+545;KS Mini 3979;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.353914;106.410527;52;99
+546;Nhà Nghỉ Hải Âu;Phường Phú Tân, Tỉnh Vĩnh Long;10.278654;106.356277;52;100
+547;Nhà Nghỉ 79;Phường Phú Tân, Tỉnh Vĩnh Long;10.278606;106.356524;52;100
+548;Trạm dừng nghỉ;Xã Phú Túc, Tỉnh Vĩnh Long;10.30657;106.349882;52;100
+549;KS 228;Phường Trung An, Tỉnh Đồng Tháp;10.343782;106.319295;52;101
+550;Khu nghỉ dưỡng Forever Green;883, Xã Phú Túc, Tỉnh Vĩnh Long;10.307042;106.256031;52;101
+551;KS Hoàng Lan;Xã Kim Sơn, Tỉnh Đồng Tháp;10.339254;106.299972;52;101
+552;The Island Lodge;Phường Thới Sơn, Tỉnh Đồng Tháp;10.329058;106.298169;52;101
+553;Thói Hòa Homestay;254 Thói Hòa, Phường Thới Sơn, Tỉnh Đồng Tháp;10.328342;106.31828;52;101
+554;Nhà Nghỉ Sang Sang;Phường Trung An, Tỉnh Đồng Tháp;10.344837;106.322127;52;101
+555;La villa de Coco Bến Tre;Ấp Phú Khương, Xã Phú Túc, Tỉnh Vĩnh Long;10.30446;106.264152;52;101
+556;KS Khang Huy;Phường Trung An, Tỉnh Đồng Tháp;10.342014;106.313683;52;101
+557;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;52;102
+558;Nhà Nghỉ Song Nhân;Xã An Bình, Tỉnh Vĩnh Long;10.294119;105.995107;52;102
+559;KS A Tiên;Xã Bình Phú, Tỉnh Đồng Tháp;10.351149;106.03645;52;102
+560;Nhà Nghỉ Ngọc Phát;Xã Mỹ Đức Tây, Tỉnh Đồng Tháp;10.356816;105.955614;52;102
+561;Mekong Lodge;Xã Cái Bè, Tỉnh Đồng Tháp;10.324298;106.045489;52;102
+562;KS Ban Mai Mekong;Xã Bình Phú, Tỉnh Đồng Tháp;10.361407;106.038719;52;102
+563;Mekong Riverside Boutique Resort & Spa;Xã Cái Bè, Tỉnh Đồng Tháp;10.324572;106.018142;52;102
+564;KS Xuân Hoa;Xã Bình Phú, Tỉnh Đồng Tháp;10.353186;106.036938;52;102
+565;KS Mekong Rustic Lodge;Xã Hiệp Đức, Tỉnh Đồng Tháp;10.317906;106.052184;52;102
+566;KS Yến Nga;Xã Cái Bè, Tỉnh Đồng Tháp;10.343629;106.034691;52;102
+567;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;103
+568;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;103
+569;Nhà Nghỉ Nguyễn Hoàng Việt;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.384045;106.351229;52;103
+570;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;103
+571;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;103
+572;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;103
+573;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;52;103
+574;KS Mini 3979;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.353914;106.410527;52;103
+575;KS Thành Thành Đạt;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.374953;106.368497;52;103
+576;Nhà Nghỉ Tường Mỹ;Phường Trung An, Tỉnh Đồng Tháp;10.375971;106.343445;52;103
+577;KS 228;Phường Trung An, Tỉnh Đồng Tháp;10.343782;106.319295;52;104
+578;Nhà Nghỉ Phương Nam;Phường Thới Sơn, Tỉnh Đồng Tháp;10.353133;106.340924;52;104
+579;Nhà Nghỉ Phúc An Khang;Phường Trung An, Tỉnh Đồng Tháp;10.363814;106.338354;52;104
+580;KS Mini Thiên Quang;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355154;106.342222;52;104
+581;KS Lan Ngọc;Phường Trung An, Tỉnh Đồng Tháp;10.363951;106.338939;52;104
+582;Nhà Trọ Thảo Trang;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355122;106.3405;52;104
+583;KS Châu Quý;Phường Trung An, Tỉnh Đồng Tháp;10.372293;106.330077;52;104
+584;Hotel Cát Tường;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.361497;106.340645;52;104
+585;KS Karaoke Thành Đạt;Phường Trung An, Tỉnh Đồng Tháp;10.351333;106.327105;52;104
+586;Khách sạn Nhựt Nguyệt;Lê Thị Hồng Gấm, Phường Thới Sơn, Tỉnh Đồng Tháp;10.349229;106.340189;52;104
+587;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;105
+588;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;52;105
+589;Nhà Nghỉ 9999;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.352347;106.387128;52;105
+590;Nhà Nghỉ Trang Ngân;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.371581;106.380352;52;105
+591;KS Minh Châu;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.364009;106.395099;52;105
+592;KS Phương Đông;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.355845;106.381463;52;105
+593;777;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.351238;106.379072;52;105
+594;KS 9H2O;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.353318;106.386371;52;105
+595;KS Hồng Trúc;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.354357;106.387128;52;105
+596;KS Mai Xuân;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.374399;106.374055;52;105
+597;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;106
+598;Nhà Nghỉ Ngọc Như;Phường Sơn Qui, Tỉnh Đồng Tháp;10.378114;106.678399;52;106
+599;Nhà Nghỉ Chí Thành;Xã Tân Hòa, Tỉnh Đồng Tháp;10.322356;106.704288;52;106
+600;KS Tigôn;Phường Gò Công, Tỉnh Đồng Tháp;10.352922;106.684756;52;106
+601;Nhà Trọ Chí Lập;Phường Sơn Qui, Tỉnh Đồng Tháp;10.386561;106.686505;52;106
+602;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;106
+603;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;106
+604;Hotel Á Châu;Phường Sơn Qui, Tỉnh Đồng Tháp;10.371977;106.680197;52;106
+605;Nhà Trọ Phúc Khang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.375887;106.682552;52;106
+606;Nhà Trọ Tuấn Sang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.373977;106.681859;52;106
+607;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;107
+608;Nhà Nghỉ Ngọc Như;Phường Sơn Qui, Tỉnh Đồng Tháp;10.378114;106.678399;52;107
+609;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;107
+610;KS Tigôn;Phường Gò Công, Tỉnh Đồng Tháp;10.352922;106.684756;52;107
+611;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;107
+612;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;107
+613;Hotel Á Châu;Phường Sơn Qui, Tỉnh Đồng Tháp;10.371977;106.680197;52;107
+614;Nhà Trọ Phúc Khang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.375887;106.682552;52;107
+615;Nhà Nghỉ Đức Thịnh;Phường Gò Công, Tỉnh Đồng Tháp;10.344056;106.662934;52;107
+616;Nhà Trọ Tuấn Sang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.373977;106.681859;52;107
+617;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;108
+618;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;108
+619;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;108
+620;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;108
+621;Hotel Á Châu;Phường Sơn Qui, Tỉnh Đồng Tháp;10.371977;106.680197;52;108
+622;Nhà Trọ Tuấn Sang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.373977;106.681859;52;108
+623;Nhà Trọ Tran Van Thien;Phường Bình Xuân, Tỉnh Đồng Tháp;10.367618;106.660198;52;108
+624;Nhà Nghỉ Kim Loan;Phường Gò Công, Tỉnh Đồng Tháp;10.352721;106.666415;52;108
+625;Nhà Nghỉ Yến Bình;Phường Long Thuận, Tỉnh Đồng Tháp;10.356584;106.677847;52;108
+626;Nhà Nghỉ Hoàng Phúc;Phường Gò Công, Tỉnh Đồng Tháp;10.352236;106.666399;52;108
+627;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;110
+628;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;110
+629;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;110
+630;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;110
+631;Nhà Nghỉ Đức Thịnh;Phường Gò Công, Tỉnh Đồng Tháp;10.344056;106.662934;52;110
+632;Nhà Trọ Tran Van Thien;Phường Bình Xuân, Tỉnh Đồng Tháp;10.367618;106.660198;52;110
+633;Nhà Nghỉ Kim Loan;Phường Gò Công, Tỉnh Đồng Tháp;10.352721;106.666415;52;110
+634;Nhà Nghỉ Yến Bình;Phường Long Thuận, Tỉnh Đồng Tháp;10.356584;106.677847;52;110
+635;Nhà Nghỉ Hoàng Phúc;Phường Gò Công, Tỉnh Đồng Tháp;10.352236;106.666399;52;110
+636;Nhà Trọ Lan Thanh;Phường Gò Công, Tỉnh Đồng Tháp;10.355392;106.660316;52;110
+637;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;111
+638;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;111
+639;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;111
+640;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;111
+641;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;111
+642;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;111
+643;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;111
+644;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;111
+645;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;111
+646;Nhà Nghỉ Hoàng Hoa 2;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.369734;106.351111;52;111
+647;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;112
+648;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;112
+649;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;112
+650;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;112
+651;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;112
+652;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;112
+653;KS Phú Tài Phát;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366489;106.355547;52;112
+654;KS Cửu Long;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352663;106.367183;52;112
+655;Trung Lương Homestay;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.360273;106.360118;52;112
+656;KS Chương Dương 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.353924;106.365675;52;112
+657;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;113
+658;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;113
+659;Nhà Trọ Tran Van Thien;Phường Bình Xuân, Tỉnh Đồng Tháp;10.367618;106.660198;52;113
+660;Nhà Nghỉ Kim Loan;Phường Gò Công, Tỉnh Đồng Tháp;10.352721;106.666415;52;113
+661;Nhà Nghỉ Yến Bình;Phường Long Thuận, Tỉnh Đồng Tháp;10.356584;106.677847;52;113
+662;Nhà Nghỉ Hoàng Phúc;Phường Gò Công, Tỉnh Đồng Tháp;10.352236;106.666399;52;113
+663;Nhà Trọ Lan Thanh;Phường Gò Công, Tỉnh Đồng Tháp;10.355392;106.660316;52;113
+664;KS Thượng Hải;Phường Gò Công, Tỉnh Đồng Tháp;10.356231;106.666871;52;113
+665;KS Tuyet Anh;Phường Long Thuận, Tỉnh Đồng Tháp;10.363201;106.677659;52;113
+666;Nhà Nghỉ Như Hồng;Phường Long Thuận, Tỉnh Đồng Tháp;10.363386;106.677992;52;113
+667;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;114
+668;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;114
+669;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;114
+670;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;114
+671;Nhà Nghỉ Đức Thịnh;Phường Gò Công, Tỉnh Đồng Tháp;10.344056;106.662934;52;114
+672;Nhà Trọ Tran Van Thien;Phường Bình Xuân, Tỉnh Đồng Tháp;10.367618;106.660198;52;114
+673;Nhà Nghỉ Kim Loan;Phường Gò Công, Tỉnh Đồng Tháp;10.352721;106.666415;52;114
+674;Nhà Nghỉ Yến Bình;Phường Long Thuận, Tỉnh Đồng Tháp;10.356584;106.677847;52;114
+675;Nhà Nghỉ Hoàng Phúc;Phường Gò Công, Tỉnh Đồng Tháp;10.352236;106.666399;52;114
+676;Nhà Trọ Lan Thanh;Phường Gò Công, Tỉnh Đồng Tháp;10.355392;106.660316;52;114
+677;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;115
+678;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;115
+679;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;115
+680;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;115
+681;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;115
+682;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;115
+683;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;115
+684;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;115
+685;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;115
+686;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;115
+687;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;52;118
+688;Homestay Thuy An;Xã An Bình, Tỉnh Vĩnh Long;10.323701;105.983316;52;118
+689;Happy Family Guesthouse;Xã An Bình, Tỉnh Vĩnh Long;10.323851;105.983203;52;118
+690;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;52;119
+691;Homestay Thuy An;Xã An Bình, Tỉnh Vĩnh Long;10.323701;105.983316;52;119
+692;Happy Family Guesthouse;Xã An Bình, Tỉnh Vĩnh Long;10.323851;105.983203;52;119
+693;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;120
+694;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;52;120
+695;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;120
+696;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;120
+697;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;120
+698;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;120
+699;KS Chí Tâm;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.349988;106.411917;52;120
+700;KS Cửu Long;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352663;106.367183;52;120
+701;KS Chương Dương 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.353924;106.365675;52;120
+702;Nhà Khách Chương Dương;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354183;106.365343;52;120
+703;KS Hoàng Lan;Xã Kim Sơn, Tỉnh Đồng Tháp;10.339254;106.299972;52;121
+704;The Island Lodge;Phường Thới Sơn, Tỉnh Đồng Tháp;10.329058;106.298169;52;121
+705;KS Khang Huy;Phường Trung An, Tỉnh Đồng Tháp;10.342014;106.313683;52;121
+706;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;52;122
+707;Homestay Thuy An;Xã An Bình, Tỉnh Vĩnh Long;10.323701;105.983316;52;122
+708;Happy Family Guesthouse;Xã An Bình, Tỉnh Vĩnh Long;10.323851;105.983203;52;122
+709;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;123
+710;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;123
+711;Nhà Nghỉ Nguyễn Hoàng Việt;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.384045;106.351229;52;123
+712;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;123
+713;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;123
+714;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;123
+715;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;52;123
+716;KS Thành Thành Đạt;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.374953;106.368497;52;123
+717;Nhà Nghỉ Tường Mỹ;Phường Trung An, Tỉnh Đồng Tháp;10.375971;106.343445;52;123
+718;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;123
+719;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;124
+720;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;124
+721;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;124
+722;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;124
+723;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;124
+724;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;124
+725;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;124
+726;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;124
+727;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;124
+728;Nhà Nghỉ Hoàng Hoa 2;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.369734;106.351111;52;124
+729;Vođep1986;Xã An Lục Long, Tỉnh Tây Ninh;10.438051;106.473259;52;125
+730;Nhà Nghỉ Thanh Thanh Huệ;Xã An Lục Long, Tỉnh Tây Ninh;10.436447;106.486042;52;125
+731;Nhà Trọ Tám Sơn;Xã Tầm Vu, Tỉnh Tây Ninh;10.441364;106.46856;52;125
+732;Vođep1986;Xã An Lục Long, Tỉnh Tây Ninh;10.438051;106.473259;52;126
+733;Vođep1986;Xã An Lục Long, Tỉnh Tây Ninh;10.438051;106.473259;52;127
+734;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;52;129
+735;KS A Tiên;Xã Bình Phú, Tỉnh Đồng Tháp;10.351149;106.03645;52;129
+736;Mekong Lodge;Xã Cái Bè, Tỉnh Đồng Tháp;10.324298;106.045489;52;129
+737;KS Ban Mai Mekong;Xã Bình Phú, Tỉnh Đồng Tháp;10.361407;106.038719;52;129
+738;Mekong Riverside Boutique Resort & Spa;Xã Cái Bè, Tỉnh Đồng Tháp;10.324572;106.018142;52;129
+739;KS Xuân Hoa;Xã Bình Phú, Tỉnh Đồng Tháp;10.353186;106.036938;52;129
+740;KS Mekong Rustic Lodge;Xã Hiệp Đức, Tỉnh Đồng Tháp;10.317906;106.052184;52;129
+741;KS Yến Nga;Xã Cái Bè, Tỉnh Đồng Tháp;10.343629;106.034691;52;129
+742;Tan Phong Island Travel;Xã Hiệp Đức, Tỉnh Đồng Tháp;10.315695;106.051449;52;129
+743;Homestay Thuy An;Xã An Bình, Tỉnh Vĩnh Long;10.323701;105.983316;52;129
+744;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;131
+745;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;52;131
+746;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;52;131
+747;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;52;131
+748;KS Thành Thành Đạt;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.374953;106.368497;52;131
+749;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;131
+750;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;131
+751;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;131
+752;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;131
+753;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;131
+754;Nhà Trọ Bi Bi;Phường Long Thuận, Tỉnh Đồng Tháp;10.364573;106.682718;52;132
+755;Nhà Nghỉ Ngọc Như;Phường Sơn Qui, Tỉnh Đồng Tháp;10.378114;106.678399;52;132
+756;KS Sao Mai;Phường Bình Xuân, Tỉnh Đồng Tháp;10.359961;106.656727;52;132
+757;KS Tigôn;Phường Gò Công, Tỉnh Đồng Tháp;10.352922;106.684756;52;132
+758;Nhà Trọ Chí Lập;Phường Sơn Qui, Tỉnh Đồng Tháp;10.386561;106.686505;52;132
+759;KS Hoàng Kim;Phường Gò Công, Tỉnh Đồng Tháp;10.354732;106.681725;52;132
+760;Nhà Nghỉ 65;Phường Gò Công, Tỉnh Đồng Tháp;10.352795;106.671908;52;132
+761;Hotel Á Châu;Phường Sơn Qui, Tỉnh Đồng Tháp;10.371977;106.680197;52;132
+762;Nhà Trọ Phúc Khang;Phường Sơn Qui, Tỉnh Đồng Tháp;10.375887;106.682552;52;132
+763;Nhà Nghỉ Đức Thịnh;Phường Gò Công, Tỉnh Đồng Tháp;10.344056;106.662934;52;132
+764;Vođep1986;Xã An Lục Long, Tỉnh Tây Ninh;10.438051;106.473259;52;134
+765;Nhà Trọ Tám Sơn;Xã Tầm Vu, Tỉnh Tây Ninh;10.441364;106.46856;52;134
+766;Nhà Nghỉ Lê Minh Cương;Xã Chợ Gạo, Tỉnh Đồng Tháp;10.384308;106.430531;52;136
+767;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;52;137
+768;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;137
+769;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;137
+770;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;137
+771;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;137
+772;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;137
+773;KS Cửu Long;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352663;106.367183;52;137
+774;Trung Lương Homestay;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.360273;106.360118;52;137
+775;KS Chương Dương 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.353924;106.365675;52;137
+776;Nhà Khách Chương Dương;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354183;106.365343;52;137
+777;KS Hữu Nghị 1;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408258;106.113306;52;140
+778;KS Quỳnh Duy;Phường Cai Lậy, Tỉnh Đồng Tháp;10.400496;106.119491;52;140
+779;KS Hữu Nghĩ;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408448;106.113285;52;140
+780;KS Cửu Long;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.40581;106.118687;52;140
+781;Nhà Trọ 629;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409408;106.11241;52;140
+782;KS Hữu Nghị 3;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409951;106.110485;52;140
+783;nha cau hanh;Phường Cai Lậy, Tỉnh Đồng Tháp;10.404565;106.118991;52;140
+784;KS Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405467;106.118644;52;140
+785;Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405444;106.118554;52;140
+786;KS Hữu Nghị 1;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408258;106.113306;52;141
+787;KS Quỳnh Duy;Phường Cai Lậy, Tỉnh Đồng Tháp;10.400496;106.119491;52;141
+788;KS Hữu Nghĩ;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408448;106.113285;52;141
+789;KS Cửu Long;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.40581;106.118687;52;141
+790;Nhà Trọ 629;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409408;106.11241;52;141
+791;KS Hữu Nghị 3;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409951;106.110485;52;141
+792;nha cau hanh;Phường Cai Lậy, Tỉnh Đồng Tháp;10.404565;106.118991;52;141
+793;KS Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405467;106.118644;52;141
+794;KS Phong Lan;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.416193;106.123595;52;141
+795;Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405444;106.118554;52;141
+796;KS Hữu Nghị 1;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408258;106.113306;52;142
+797;KS Quỳnh Duy;Phường Cai Lậy, Tỉnh Đồng Tháp;10.400496;106.119491;52;142
+798;KS Hữu Nghĩ;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408448;106.113285;52;142
+799;KS Cửu Long;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.40581;106.118687;52;142
+800;Nhà Trọ 629;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409408;106.11241;52;142
+801;KS Hữu Nghị 3;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409951;106.110485;52;142
+802;nha cau hanh;Phường Cai Lậy, Tỉnh Đồng Tháp;10.404565;106.118991;52;142
+803;KS Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405467;106.118644;52;142
+804;KS Phong Lan;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.416193;106.123595;52;142
+805;Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405444;106.118554;52;142
+806;KS Hữu Nghị 1;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408258;106.113306;52;143
+807;KS Quỳnh Duy;Phường Cai Lậy, Tỉnh Đồng Tháp;10.400496;106.119491;52;143
+808;KS Hữu Nghĩ;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.408448;106.113285;52;143
+809;KS Phương Nam;Phường Cai Lậy, Tỉnh Đồng Tháp;10.385886;106.121932;52;143
+810;KS Cửu Long;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.40581;106.118687;52;143
+811;Nhà Trọ 629;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409408;106.11241;52;143
+812;KS Hữu Nghị 3;Phường Thanh Hòa, Tỉnh Đồng Tháp;10.409951;106.110485;52;143
+813;nha cau hanh;Phường Cai Lậy, Tỉnh Đồng Tháp;10.404565;106.118991;52;143
+814;KS Gia Khang;Phường Mỹ Phước Tây, Tỉnh Đồng Tháp;10.405467;106.118644;52;143
+815;Tan Phong Island Travel Tien Giang;Xã Bình Phú, Tỉnh Đồng Tháp;10.416488;106.082177;52;143
+816;Nhà Nghỉ 777;Xã Bình Phú, Tỉnh Đồng Tháp;10.408843;106.058423;52;144
+817;Nhà Nghỉ Thiên Phúc;Xã Mỹ Thành, Tỉnh Đồng Tháp;10.408147;106.056637;52;144
+818;KS Bình Dân;Xã Mỹ Thành, Tỉnh Đồng Tháp;10.409672;106.059271;52;144
+819;KS Phú Châu;Xã Long Hưng, Tỉnh Đồng Tháp;10.392371;106.304038;52;145
+820;KS Ngọc Tuyết;Xã Long Hưng, Tỉnh Đồng Tháp;10.394587;106.294983;52;145
+821;ngọc thanh;Quốc Lộ 1A, Xã Long Hưng, Tỉnh Đồng Tháp;10.392829;106.300985;52;145
+822;KS Sang Cần Rượu;Xã Long Hưng, Tỉnh Đồng Tháp;10.394091;106.295332;52;145
+823;nhà nghỉ;Quốc Lộ 1A, Xã Long Hưng, Tỉnh Đồng Tháp;10.392912;106.300685;52;145
+824;KS Pha Lê;Xã Long Hưng, Tỉnh Đồng Tháp;10.394524;106.293422;52;145
+825;KS Thanh Duy;Xã Long Hưng, Tỉnh Đồng Tháp;10.393521;106.304998;52;145
+826;Nhà Nghỉ Thiên Trang;Phường Trung An, Tỉnh Đồng Tháp;10.385179;106.305621;52;145
+827;Khách Sạn Cafe Kim Phú;Xã Châu Thành, Tỉnh Đồng Tháp;10.427531;106.340683;52;146
+828;KS Thu Danh;Xã Châu Thành, Tỉnh Đồng Tháp;10.415897;106.33984;52;146
+829;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;52;147
+830;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;52;147
+831;Nhà Nghỉ Hoa Cúc;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354447;106.346363;52;147
+832;Nhà Nghỉ Huỳnh Hương;Phường Thới Sơn, Tỉnh Đồng Tháp;10.355117;106.348112;52;147
+833;Nhà Nghỉ Hưng Thành;Phường Thới Sơn, Tỉnh Đồng Tháp;10.354426;106.346262;52;147
+834;KS Tây Hồ;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.356009;106.363063;52;147
+835;Nhà Nghỉ Hồng Trúc;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.354473;106.36803;52;147
+836;KS Thanh Thông;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.353914;106.359528;52;147
+837;KS Cửu Long;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352663;106.367183;52;147
+838;Trung Lương Homestay;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.360273;106.360118;52;147
+839;Nhà Nghỉ Hải Nguyên;Phường Sơn Đông, Tỉnh Vĩnh Long;10.255962;106.359882;53;151
+840;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;53;151
+841;KS 228;Phường Trung An, Tỉnh Đồng Tháp;10.343782;106.319295;53;151
+842;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;53;151
+843;KS Quê Hương;Xã Chợ Gạo, Tỉnh Đồng Tháp;10.35051;106.418075;53;151
+844;Nhà Nghỉ Nguyễn Hoàng Việt;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.384045;106.351229;53;151
+845;Nhà Trọ Thành Đạt;Phường Thới Sơn, Tỉnh Đồng Tháp;10.358331;106.34403;53;151
+846;KS Mini Thu Trang;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.364283;106.350719;53;151
+847;KS Nguyễn Phú Hưng;Phường Phú Khương, Tỉnh Vĩnh Long;10.257825;106.385888;53;151
+848;Nhà Nghỉ 550;Phường Phú Khương, Tỉnh Vĩnh Long;10.257635;106.385266;53;151
+849;KS Sen Vàng;Phường Thới Sơn, Tỉnh Đồng Tháp;10.352257;106.34638;53;152
+850;Nhà Trọ Phương Nghi;Xã Bình Ninh, Tỉnh Đồng Tháp;10.347476;106.4612;53;152
+851;Nhà Trọ Nữ;Phường Đạo Thạnh, Tỉnh Đồng Tháp;10.366552;106.354222;53;152
+852;KS Quê Hương;Xã Chợ Gạo, Tỉnh Đồng Tháp;10.35051;106.418075;53;152
+853;Nhà Nghỉ Kim Liên;Xã Chợ Gạo, Tỉnh Đồng Tháp;10.381032;106.429968;53;152
+854;KS Mai Ngân;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.36051;106.37965;53;152
+855;KS Ngọc Dung;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.361328;106.384601;53;152
+856;KS Mini 3979;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.353914;106.410527;53;152
+857;KS Thành Thành Đạt;Phường Mỹ Phong, Tỉnh Đồng Tháp;10.374953;106.368497;53;152
+858;KS Tấn Lộc 2;Phường Mỹ Tho, Tỉnh Đồng Tháp;10.352975;106.362231;53;152
+859;Nhà Nghỉ Hải Nguyên;Phường Sơn Đông, Tỉnh Vĩnh Long;10.255962;106.359882;53;153
+860;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;153
+861;Nhà Nghỉ Kim Star;Phường Bến Tre, Tỉnh Vĩnh Long;10.241693;106.355751;53;153
+862;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;153
+863;Nguyệt Quế Homestay;Phường Phú Khương, Tỉnh Vĩnh Long;10.226985;106.405957;53;153
+864;KS Hùng Long;Xã Lương Hòa, Tỉnh Vĩnh Long;10.218248;106.438476;53;153
+865;Nhà Nghỉ Anh Huy;Phường Phú Khương, Tỉnh Vĩnh Long;10.243868;106.403076;53;153
+866;KS Nguyễn Phú Hưng;Phường Phú Khương, Tỉnh Vĩnh Long;10.257825;106.385888;53;153
+867;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;153
+868;Mango Home Riverside;Xã Lương Phú, Tỉnh Vĩnh Long;10.225555;106.41587;53;153
+869;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;159
+870;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;159
+871;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;159
+872;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;159
+873;Nhà Nghỉ Minh Anh;Phường Bến Tre, Tỉnh Vĩnh Long;10.236372;106.358283;53;159
+874;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;159
+875;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;159
+876;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;159
+877;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;159
+878;Nhà Trọ Vườn Ươm;Phường Phú Khương, Tỉnh Vĩnh Long;10.248909;106.379564;53;159
+879;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;160
+880;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;160
+881;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;160
+882;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;160
+883;Nhà Nghỉ Minh Anh;Phường Bến Tre, Tỉnh Vĩnh Long;10.236372;106.358283;53;160
+884;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;160
+885;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;160
+886;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;160
+887;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;160
+888;Nhà Trọ Vườn Ươm;Phường Phú Khương, Tỉnh Vĩnh Long;10.248909;106.379564;53;160
+889;Nhà Nghỉ Hải Nguyên;Phường Sơn Đông, Tỉnh Vĩnh Long;10.255962;106.359882;53;161
+890;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;161
+891;Nhà Nghỉ Kim Star;Phường Bến Tre, Tỉnh Vĩnh Long;10.241693;106.355751;53;161
+892;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;161
+893;Nguyệt Quế Homestay;Phường Phú Khương, Tỉnh Vĩnh Long;10.226985;106.405957;53;161
+894;Nhà Nghỉ Anh Huy;Phường Phú Khương, Tỉnh Vĩnh Long;10.243868;106.403076;53;161
+895;KS Nguyễn Phú Hưng;Phường Phú Khương, Tỉnh Vĩnh Long;10.257825;106.385888;53;161
+896;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;161
+897;Mango Home Riverside;Xã Lương Phú, Tỉnh Vĩnh Long;10.225555;106.41587;53;161
+898;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;161
+899;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;162
+900;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;162
+901;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;162
+902;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;162
+903;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;162
+904;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;162
+905;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;162
+906;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;162
+907;Nhà Trọ Vườn Ươm;Phường Phú Khương, Tỉnh Vĩnh Long;10.248909;106.379564;53;162
+908;Nhà Nghỉ Hướng Dương;Phường Sơn Đông, Tỉnh Vĩnh Long;10.243393;106.363063;53;162
+909;Nhà Trọ Sake An Bình An Hiệp;Xã Phú Túc, Tỉnh Vĩnh Long;10.27753;106.285906;53;164
+910;Nhà Nghỉ Hải Nguyên;Phường Sơn Đông, Tỉnh Vĩnh Long;10.255962;106.359882;53;165
+911;Nhà Nghỉ 679;Phường Sơn Đông, Tỉnh Vĩnh Long;10.266508;106.340205;53;165
+912;Nhà Nghỉ Cát Phượng;Phường Sơn Đông, Tỉnh Vĩnh Long;10.257355;106.36037;53;165
+913;Nhà Nghỉ Huỳnh Đậm;Phường Sơn Đông, Tỉnh Vĩnh Long;10.255159;106.359184;53;165
+914;Nhà Nghỉ 789;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265759;106.342946;53;165
+915;Nhà Trọ Cho Thuê Phương Thành;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265885;106.356722;53;165
+916;Nhà Nghỉ Khánh Hòa;Phường Sơn Đông, Tỉnh Vĩnh Long;10.264772;106.34624;53;165
+917;Nhà Nghỉ Hải Âu;Phường Phú Tân, Tỉnh Vĩnh Long;10.278654;106.356277;53;165
+918;Nhà Nghỉ Ngọc Mai;Phường Phú Tân, Tỉnh Vĩnh Long;10.268456;106.358594;53;165
+919;Nhà Nghỉ An Khang;Phường Phú Tân, Tỉnh Vĩnh Long;10.278184;106.358718;53;165
+920;Nhà Nghỉ 679;Phường Sơn Đông, Tỉnh Vĩnh Long;10.266508;106.340205;53;166
+921;Nhà Nghỉ Cát Phượng;Phường Sơn Đông, Tỉnh Vĩnh Long;10.257355;106.36037;53;166
+922;Nhà Nghỉ 789;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265759;106.342946;53;166
+923;Nhà Trọ Cho Thuê Phương Thành;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265885;106.356722;53;166
+924;Nhà Nghỉ Khánh Hòa;Phường Sơn Đông, Tỉnh Vĩnh Long;10.264772;106.34624;53;166
+925;Nhà Nghỉ Hải Âu;Phường Phú Tân, Tỉnh Vĩnh Long;10.278654;106.356277;53;166
+926;Nhà Nghỉ Ngọc Mai;Phường Phú Tân, Tỉnh Vĩnh Long;10.268456;106.358594;53;166
+927;Nhà Nghỉ An Khang;Phường Phú Tân, Tỉnh Vĩnh Long;10.278184;106.358718;53;166
+928;Nhà Nghỉ 79;Phường Phú Tân, Tỉnh Vĩnh Long;10.278606;106.356524;53;166
+929;Nhà Nghỉ Trà Giang;Phường Sơn Đông, Tỉnh Vĩnh Long;10.263827;106.349727;53;166
+930;KS Mỹ Thành;Xã Ba Tri, Tỉnh Vĩnh Long;10.04758;106.58552;53;167
+931;KS Rạng Đông;Xã Ba Tri, Tỉnh Vĩnh Long;10.037945;106.601093;53;167
+932;Nhà cô tư(Anh Cường GĐV);RAI_50_BTRI_013, Xã Ba Tri, Tỉnh Vĩnh Long;10.056735;106.629538;53;167
+933;Nhà Nghỉ Trọ Gia Phát;Xã An Hiệp, Tỉnh Vĩnh Long;10.06303;106.554304;53;167
+934;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;168
+935;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;168
+936;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;168
+937;Nhà Nghỉ Hoa Phượng;Phường An Hội, Tỉnh Vĩnh Long;10.224129;106.35824;53;168
+938;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;168
+939;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;168
+940;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;168
+941;Nhà Nghỉ Hương Quê;Phường An Hội, Tỉnh Vĩnh Long;10.225185;106.363068;53;168
+942;Nhà Nghỉ Lê Thị Mỹ Linh;Phường Sơn Đông, Tỉnh Vĩnh Long;10.239492;106.36737;53;168
+943;KS Quê Hương;Phường An Hội, Tỉnh Vĩnh Long;10.239138;106.377702;53;168
+944;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;169
+945;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;169
+946;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;169
+947;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;169
+948;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;169
+949;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;169
+950;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;169
+951;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;169
+952;Nhà Nghỉ Hương Quê;Phường An Hội, Tỉnh Vĩnh Long;10.225185;106.363068;53;169
+953;Nhà Nghỉ Lê Thị Mỹ Linh;Phường Sơn Đông, Tỉnh Vĩnh Long;10.239492;106.36737;53;169
+954;Nhà Nghỉ Ngọc Dung;Xã Tân Thành Bình, Tỉnh Vĩnh Long;10.153718;106.330233;53;171
+955;Nam Binh (correct);Phường An Hội, Tỉnh Vĩnh Long;10.182345;106.370788;53;171
+956;KS Ẩm Thực Ánh Hồng;Xã Mỏ Cày, Tỉnh Vĩnh Long;10.142344;106.331761;53;171
+957;KS Tấn Lợi;Xã Mỏ Cày, Tỉnh Vĩnh Long;10.131038;106.333532;53;171
+958;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;173
+959;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;173
+960;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;173
+961;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;173
+962;Nhà Nghỉ Minh Anh;Phường Bến Tre, Tỉnh Vĩnh Long;10.236372;106.358283;53;173
+963;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;173
+964;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;173
+965;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;173
+966;Nhà Nghỉ Việt Hoa 2;Phường An Hội, Tỉnh Vĩnh Long;10.239407;106.380197;53;173
+967;Nhà Trọ Vườn Ươm;Phường Phú Khương, Tỉnh Vĩnh Long;10.248909;106.379564;53;173
+968;Nhà Trọ Sake An Bình An Hiệp;Xã Phú Túc, Tỉnh Vĩnh Long;10.27753;106.285906;53;176
+969;Nam Hien Gite Homestay;Xã Chợ Lách, Tỉnh Vĩnh Long;10.251454;106.125827;53;181
+970;Nam Hien;Xã Chợ Lách, Tỉnh Vĩnh Long;10.252957;106.126054;53;181
+971;Karaoke SƠN CA;Xã Chợ Lách, Tỉnh Vĩnh Long;10.255203;106.126069;53;181
+972;Nam Hien Gite Homestay;Xã Chợ Lách, Tỉnh Vĩnh Long;10.251454;106.125827;53;182
+973;Nam Hien;Xã Chợ Lách, Tỉnh Vĩnh Long;10.252957;106.126054;53;182
+974;Karaoke SƠN CA;Xã Chợ Lách, Tỉnh Vĩnh Long;10.255203;106.126069;53;182
+975;Nam Hien Gite Homestay;Xã Chợ Lách, Tỉnh Vĩnh Long;10.251454;106.125827;53;185
+976;Nam Hien;Xã Chợ Lách, Tỉnh Vĩnh Long;10.252957;106.126054;53;185
+977;Karaoke SƠN CA;Xã Chợ Lách, Tỉnh Vĩnh Long;10.255203;106.126069;53;185
+978;Nam Hien Gite Homestay;Xã Chợ Lách, Tỉnh Vĩnh Long;10.251454;106.125827;53;188
+979;Nam Hien;Xã Chợ Lách, Tỉnh Vĩnh Long;10.252957;106.126054;53;188
+980;Karaoke SƠN CA;Xã Chợ Lách, Tỉnh Vĩnh Long;10.255203;106.126069;53;188
+981;Nhà Nghỉ Saly Good;Xã Giao Long, Tỉnh Vĩnh Long;10.307472;106.374596;53;189
+982;The Island Lodge;Phường Thới Sơn, Tỉnh Đồng Tháp;10.329058;106.298169;53;190
+983;Thói Hòa Homestay;254 Thói Hòa, Phường Thới Sơn, Tỉnh Đồng Tháp;10.328342;106.31828;53;190
+984;Chalet Suisse Guest House;Xã Phú Túc, Tỉnh Vĩnh Long;10.314212;106.344813;53;191
+985;Ben Tre Garden Farmstay;Xã Phú Túc, Tỉnh Vĩnh Long;10.310196;106.332001;53;191
+986;KS Trúc Giang;Xã Phú Túc, Tỉnh Vĩnh Long;10.320477;106.347479;53;191
+987;Trạm dừng nghỉ;Xã Phú Túc, Tỉnh Vĩnh Long;10.30657;106.349882;53;191
+988;Nha chi tu;Xã Phú Túc, Tỉnh Vĩnh Long;10.309168;106.363899;53;191
+989;KS An Khánh;Xã Phú Túc, Tỉnh Vĩnh Long;10.319078;106.347447;53;191
+990;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;192
+991;Nhà Nghỉ Kim Star;Phường Bến Tre, Tỉnh Vĩnh Long;10.241693;106.355751;53;192
+992;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;192
+993;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;192
+994;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;192
+995;KS Huỳnh Thảo;Phường Bến Tre, Tỉnh Vĩnh Long;10.242353;106.355553;53;192
+996;Nhà Nghỉ Minh Anh;Phường Bến Tre, Tỉnh Vĩnh Long;10.236372;106.358283;53;192
+997;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;192
+998;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;192
+999;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;192
+1000;Nhà Phân Phối Khuê Hưng;Phường Sơn Đông, Tỉnh Vĩnh Long;10.270058;106.324502;53;193
+1001;Nhà Nghỉ Thanh Bình;Phường Sơn Đông, Tỉnh Vĩnh Long;10.269174;106.328242;53;193
+1002;Nhà Trọ Cho Thuê Phương Thành;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265885;106.356722;53;195
+1003;Nhà Nghỉ Hải Âu;Phường Phú Tân, Tỉnh Vĩnh Long;10.278654;106.356277;53;195
+1004;Nhà Nghỉ Ngọc Mai;Phường Phú Tân, Tỉnh Vĩnh Long;10.268456;106.358594;53;195
+1005;Nhà Nghỉ An Khang;Phường Phú Tân, Tỉnh Vĩnh Long;10.278184;106.358718;53;195
+1006;Nhà Trọ Tư Nhân;Phường Phú Tân, Tỉnh Vĩnh Long;10.267018;106.370425;53;195
+1007;Nhà Nghỉ 79;Phường Phú Tân, Tỉnh Vĩnh Long;10.278606;106.356524;53;195
+1008;Nhà Nghỉ Thư Thư;Phường Phú Tân, Tỉnh Vĩnh Long;10.273497;106.357409;53;195
+1009;Nhà Nghỉ 315B;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265363;106.359345;53;195
+1010;KS Hoa Dừa;Phường Sơn Đông, Tỉnh Vĩnh Long;10.266783;106.360322;53;195
+1011;Nhà Trọ 124A1;Phường Phú Tân, Tỉnh Vĩnh Long;10.260955;106.362532;53;195
+1012;KS Đại An;Phường Bến Tre, Tỉnh Vĩnh Long;10.230982;106.363567;53;203
+1013;Nhà Nghỉ Kim Star;Phường Bến Tre, Tỉnh Vĩnh Long;10.241693;106.355751;53;203
+1014;Nhà Nghỉ Thư Thư;Phường An Hội, Tỉnh Vĩnh Long;10.242575;106.375138;53;203
+1015;Nhà Nghỉ Thanh Trúc;Phường An Hội, Tỉnh Vĩnh Long;10.242284;106.379988;53;203
+1016;KS Việt Úc;Phường An Hội, Tỉnh Vĩnh Long;10.234487;106.375068;53;203
+1017;KS Huỳnh Thảo;Phường Bến Tre, Tỉnh Vĩnh Long;10.242353;106.355553;53;203
+1018;Nhà Nghỉ Minh Anh;Phường Bến Tre, Tỉnh Vĩnh Long;10.236372;106.358283;53;203
+1019;KS Oasis;Phường An Hội, Tỉnh Vĩnh Long;10.229435;106.364973;53;203
+1020;KS Hùng Vương;Phường An Hội, Tỉnh Vĩnh Long;10.23436;106.373609;53;203
+1021;Nhà Nghỉ Trúc Giang 2;Phường An Hội, Tỉnh Vĩnh Long;10.240062;106.375412;53;203
+1022;Nhà Nghỉ 679;Phường Sơn Đông, Tỉnh Vĩnh Long;10.266508;106.340205;53;204
+1023;Nhà Nghỉ Cát Phượng;Phường Sơn Đông, Tỉnh Vĩnh Long;10.257355;106.36037;53;204
+1024;Nhà Nghỉ 789;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265759;106.342946;53;204
+1025;Nhà Trọ Cho Thuê Phương Thành;Phường Sơn Đông, Tỉnh Vĩnh Long;10.265885;106.356722;53;204
+1026;Nhà Nghỉ Khánh Hòa;Phường Sơn Đông, Tỉnh Vĩnh Long;10.264772;106.34624;53;204
+1027;Nhà Nghỉ Hải Âu;Phường Phú Tân, Tỉnh Vĩnh Long;10.278654;106.356277;53;204
+1028;Nhà Nghỉ Ngọc Mai;Phường Phú Tân, Tỉnh Vĩnh Long;10.268456;106.358594;53;204
+1029;Nhà Nghỉ An Khang;Phường Phú Tân, Tỉnh Vĩnh Long;10.278184;106.358718;53;204
+1030;Nhà Phân Phối Khuê Hưng;Phường Sơn Đông, Tỉnh Vĩnh Long;10.270058;106.324502;53;204
+1031;Nhà Nghỉ 79;Phường Phú Tân, Tỉnh Vĩnh Long;10.278606;106.356524;53;204
+1032;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;206
+1033;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;206
+1034;Nhà Nghỉ Thiên Phúc;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.916773;106.319182;54;206
+1035;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;206
+1036;KS Ngọc Quý;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.913513;106.313404;54;206
+1037;Nhà Nghỉ Hồng Nhung;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.914511;106.315008;54;206
+1038;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;206
+1039;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;206
+1040;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;206
+1041;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;206
+1042;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;207
+1043;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;207
+1044;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;207
+1045;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;207
+1046;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;207
+1047;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;207
+1048;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;207
+1049;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;207
+1050;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;207
+1051;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;207
+1052;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;208
+1053;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;208
+1054;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;208
+1055;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;208
+1056;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;208
+1057;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;208
+1058;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;208
+1059;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;208
+1060;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;208
+1061;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;208
+1062;Nhà Nghỉ Phát Thành;Xã Tập Sơn, Tỉnh Vĩnh Long;9.760586;106.311387;54;210
+1063;Nhà Trọ Phọng Bở;Xã Châu Thành, Tỉnh Vĩnh Long;9.806683;106.34675;54;210
+1064;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;211
+1065;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;211
+1066;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;211
+1067;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;211
+1068;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;211
+1069;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;211
+1070;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;211
+1071;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;211
+1072;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;211
+1073;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;211
+1074;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;212
+1075;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;212
+1076;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;212
+1077;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;212
+1078;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;212
+1079;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;212
+1080;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;212
+1081;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;212
+1082;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;212
+1083;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;212
+1084;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;213
+1085;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;213
+1086;Nhà Nghỉ Thiên Phúc;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.916773;106.319182;54;213
+1087;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;213
+1088;KS Ngọc Quý;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.913513;106.313404;54;213
+1089;Nhà Nghỉ Hồng Nhung;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.914511;106.315008;54;213
+1090;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;213
+1091;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;213
+1092;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;213
+1093;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;213
+1094;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;214
+1095;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;214
+1096;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;214
+1097;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;214
+1098;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;214
+1099;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;214
+1100;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;214
+1101;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;214
+1102;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;214
+1103;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;214
+1104;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;215
+1105;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;215
+1106;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;215
+1107;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;215
+1108;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;215
+1109;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;215
+1110;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;215
+1111;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;215
+1112;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;215
+1113;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;215
+1114;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;216
+1115;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;216
+1116;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;216
+1117;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;216
+1118;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;216
+1119;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;216
+1120;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;216
+1121;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;216
+1122;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;216
+1123;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;216
+1124;Nhà Trọ Phọng Bở;Xã Châu Thành, Tỉnh Vĩnh Long;9.806683;106.34675;54;218
+1125;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;220
+1126;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;220
+1127;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;220
+1128;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;220
+1129;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;220
+1130;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;220
+1131;KS Thư Thái;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.925952;106.344459;54;220
+1132;Nhà Trọ Phước Lợi;Phường Trà Vinh, Tỉnh Vĩnh Long;9.922591;106.339996;54;220
+1133;Nhà Trọ Hoa Mai;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.92685;106.347967;54;220
+1134;Nhà Trọ Gia Đình;Phường Trà Vinh, Tỉnh Vĩnh Long;9.921518;106.334546;54;220
+1135;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;221
+1136;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;221
+1137;Nhà Nghỉ Thiên Phúc;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.916773;106.319182;54;221
+1138;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;221
+1139;KS Ngọc Quý;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.913513;106.313404;54;221
+1140;Nhà Nghỉ Hồng Nhung;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.914511;106.315008;54;221
+1141;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;221
+1142;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;221
+1143;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;221
+1144;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;221
+1145;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;222
+1146;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;222
+1147;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;222
+1148;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;222
+1149;Nhà Nghỉ Huệ Mai;Phường Long Đức, Tỉnh Vĩnh Long;9.955166;106.336659;54;222
+1150;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;222
+1151;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;222
+1152;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;222
+1153;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;222
+1154;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;222
+1155;Nhà Nghỉ Nhà Nghỉ Minh Nhung;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.859888;106.405774;54;223
+1156;Nhà Trọ Qua Đêm Hoa Nghĩa Tiền;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.761786;106.443647;54;229
+1157;Nhà Nghỉ Anh Thương;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.754014;106.442268;54;229
+1158;Nhà Trọ Bưu Điện Cầu Ngang;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789567;106.4509;54;229
+1159;Thanh Dung Renting House;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786035;106.450428;54;229
+1160;Nhà Trọ ViViAn 2;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.810997;106.453115;54;229
+1161;Nhà Nghỉ Cẩm Quyên;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.805822;106.459875;54;229
+1162;Nhà Trọ Trần Chí;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789688;106.451007;54;229
+1163;Nhà Trọ Tuấn Đạt;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.772454;106.446276;54;229
+1164;Nhà Trọ Mẫn Mẫn;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.80552;106.452402;54;229
+1165;Nhà Trọ Gia Hân;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786236;106.45031;54;229
+1166;Nhà Trọ Qua Đêm Hoa Nghĩa Tiền;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.761786;106.443647;54;231
+1167;Nhà Nghỉ Anh Thương;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.754014;106.442268;54;231
+1168;Nhà Trọ Bưu Điện Cầu Ngang;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789567;106.4509;54;231
+1169;Thanh Dung Renting House;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786035;106.450428;54;231
+1170;Nhà Trọ ViViAn 2;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.810997;106.453115;54;231
+1171;Nhà Nghỉ Cẩm Quyên;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.805822;106.459875;54;231
+1172;Nhà Trọ Trần Chí;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789688;106.451007;54;231
+1173;Nhà Trọ Tuấn Đạt;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.772454;106.446276;54;231
+1174;Nhà Trọ Mẫn Mẫn;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.80552;106.452402;54;231
+1175;Nhà Trọ Gia Hân;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786236;106.45031;54;231
+1176;Nhà Trọ Bưu Điện Cầu Ngang;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789567;106.4509;54;232
+1177;Thanh Dung Renting House;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786035;106.450428;54;232
+1178;Nhà Trọ Trần Chí;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.789688;106.451007;54;232
+1179;Nhà Trọ Tuấn Đạt;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.772454;106.446276;54;232
+1180;Nhà Trọ Gia Hân;Xã Cầu Ngang, Tỉnh Vĩnh Long;9.786236;106.45031;54;232
+1181;Nhà Nghỉ Thanh Thủy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.894689;106.342523;54;233
+1182;KS Toàn Vinh;Phường Duyên Hải, Tỉnh Vĩnh Long;9.642268;106.49867;54;237
+1183;Nhà Trọ Cửu Long;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.692025;106.504222;54;237
+1184;Nhà Trọ Thanh Thúy 1;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.660609;106.508374;54;237
+1185;Nhà Nghỉ Minh Thư;Phường Duyên Hải, Tỉnh Vĩnh Long;9.634838;106.493332;54;237
+1186;Nhà Nghỉ Ngọc Dung 2;Phường Duyên Hải, Tỉnh Vĩnh Long;9.641607;106.499056;54;237
+1187;KS Hải Dương;Phường Duyên Hải, Tỉnh Vĩnh Long;9.637149;106.491712;54;237
+1188;KS Hồng Tươi;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.654162;106.571015;54;237
+1189;Nhà Nghỉ A Đông;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.633357;106.565039;54;237
+1190;Nhà Trọ Lâm Nguyên;Phường Duyên Hải, Tỉnh Vĩnh Long;9.639735;106.503004;54;237
+1191;KS Đồi Dương;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.625387;106.561788;54;237
+1192;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;238
+1193;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;238
+1194;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;238
+1195;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;238
+1196;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;238
+1197;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;238
+1198;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;238
+1199;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;238
+1200;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;238
+1201;Nhà Nghỉ 72;Phường Trà Vinh, Tỉnh Vĩnh Long;9.944694;106.33961;54;238
+1202;Nhà Trọ Cửu Long;Phường Trường Long Hòa, Tỉnh Vĩnh Long;9.692025;106.504222;54;239
+1203;Nhà Nghỉ Kim Ngọc-Duyên Hải-Trà Vinh;Xã Long Hữu, Tỉnh Vĩnh Long;9.688096;106.497737;54;239
+1204;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;243
+1205;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;243
+1206;Nhà Nghỉ Phú Quý;Phường Trà Vinh, Tỉnh Vĩnh Long;9.902806;106.333891;54;243
+1207;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;243
+1208;Nhà Trọ Phước Lợi;Phường Trà Vinh, Tỉnh Vĩnh Long;9.922591;106.339996;54;243
+1209;Nhà Trọ Gia Đình;Phường Trà Vinh, Tỉnh Vĩnh Long;9.921518;106.334546;54;243
+1210;KTX Trường ĐH Trà Vinh;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.921497;106.348767;54;243
+1211;Nhà Trọ Sao Vàng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.910189;106.344261;54;243
+1212;Nhà Nghỉ Thanh Thủy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.894689;106.342523;54;243
+1213;KS Sanh Phúc;Phường Trà Vinh, Tỉnh Vĩnh Long;9.915954;106.343692;54;243
+1214;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;245
+1215;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;245
+1216;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;245
+1217;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;245
+1218;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;245
+1219;KS Thư Thái;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.925952;106.344459;54;245
+1220;Nhà Trọ Bạch Đằng;Phường Long Đức, Tỉnh Vĩnh Long;9.944007;106.344384;54;245
+1221;Nhà Trọ Hoa Mai;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.92685;106.347967;54;245
+1222;KTX Trường ĐH Trà Vinh;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.921497;106.348767;54;245
+1223;Nhà Trọ Huỳnh Thơ;Phường Long Đức, Tỉnh Vĩnh Long;9.946374;106.345596;54;245
+1224;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;246
+1225;Nhà Trọ Sao Vàng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.910189;106.344261;54;246
+1226;Nhà Nghỉ Thanh Thủy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.894689;106.342523;54;246
+1227;Nhà Trọ Quan Phát;Phường Trà Vinh, Tỉnh Vĩnh Long;9.908545;106.344454;54;246
+1228;Nhà Trọ Năm Dương;Phường Trà Vinh, Tỉnh Vĩnh Long;9.910469;106.344223;54;246
+1229;Nhà Trọ Tha Thương;Phường Trà Vinh, Tỉnh Vĩnh Long;9.901559;106.345151;54;246
+1230;Nhà Trọ Kim Yến;Phường Trà Vinh, Tỉnh Vĩnh Long;9.905269;106.34219;54;246
+1231;Nhà Trọ Cường Thịnh;Phường Trà Vinh, Tỉnh Vĩnh Long;9.902584;106.342571;54;246
+1232;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;248
+1233;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;248
+1234;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;248
+1235;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;248
+1236;KS Hoàn Kim Mỹ;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.926327;106.333891;54;248
+1237;Nhà Nghỉ Hoàng Mai;Phường Trà Vinh, Tỉnh Vĩnh Long;9.91662;106.343531;54;248
+1238;Nhà Khách Vĩnh Trà;Phường Trà Vinh, Tỉnh Vĩnh Long;9.93782;106.337442;54;248
+1239;KS Huynh Huy;Phường Trà Vinh, Tỉnh Vĩnh Long;9.94928;106.341643;54;248
+1240;Khu Nhà Ở Việt Can;Phường Hòa Thuận, Tỉnh Vĩnh Long;9.933851;106.348075;54;248
+1241;KS Tuyết Linh;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.932113;106.334615;54;248
+1242;Nhà Trọ Qua Đêm Hai Thành;Xã Tập Sơn, Tỉnh Vĩnh Long;9.731872;106.259599;54;249
+1243;Nhà nghĩ trọ Hải Hà;Xã Tập Sơn, Tỉnh Vĩnh Long;9.732454;106.259959;54;249
+1244;Nhà Nghỉ Phát Thành;Xã Tập Sơn, Tỉnh Vĩnh Long;9.760586;106.311387;54;249
+1245;Nhà Nghỉ Phát Đạt 2;Xã Tập Sơn, Tỉnh Vĩnh Long;9.737619;106.255876;54;249
+1246;Nhà Nghỉ Thành Phát;Xã Trà Cú, Tỉnh Vĩnh Long;9.7001;106.259261;54;249
+1247;Nhà Trọ Phọng Bở;Xã Châu Thành, Tỉnh Vĩnh Long;9.806683;106.34675;54;249
+1248;Nhà Nghỉ Trọ Thanh Phong;Xã Trà Cú, Tỉnh Vĩnh Long;9.715487;106.259251;54;249
+1249;Nhà Nghỉ Thiên Thanh;Xã Tập Sơn, Tỉnh Vĩnh Long;9.737762;106.256338;54;249
+1250;Nhà Nghỉ Phát Thành;Xã Tập Sơn, Tỉnh Vĩnh Long;9.760586;106.311387;54;253
+1251;Nhà Nghỉ Anh Thương;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.754014;106.442268;54;255
+1252;Nhà Nghỉ Anh Thương;Xã Hiệp Mỹ, Tỉnh Vĩnh Long;9.754014;106.442268;54;256
+1253;Nhà Trọ Hiệp Nguyên;Phường Trà Vinh, Tỉnh Vĩnh Long;9.923621;106.343236;54;260
+1254;Nhà Trọ Thanh Phương;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.924794;106.357806;54;260
+1255;Nhà Nghỉ Thiên Phúc;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.916773;106.319182;54;260
+1256;Nhà Trọ Thành Công;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.927172;106.326703;54;260
+1257;KS Ngọc Quý;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.913513;106.313404;54;260
+1258;Nhà Nghỉ Hồng Nhung;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.914511;106.315008;54;260
+1259;Nhà Nghỉ Phước Lợi;Xã Hưng Mỹ, Tỉnh Vĩnh Long;9.92517;106.35927;54;260
+1260;Nhà Nghỉ Hoa Hồng;Phường Trà Vinh, Tỉnh Vĩnh Long;9.907557;106.344566;54;260
+1261;Nhà Nghỉ 79;Phường Trà Vinh, Tỉnh Vĩnh Long;9.932234;106.339931;54;260
+1262;Nhà Trọ Kim An;Phường Nguyệt Hóa, Tỉnh Vĩnh Long;9.924927;106.336391;54;260
+1263;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;261
+1264;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;261
+1265;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;261
+1266;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;261
+1267;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;261
+1268;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;261
+1269;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;261
+1270;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;261
+1271;Nhà Trọ Kim Năm;Phường Phước Hậu, Tỉnh Vĩnh Long;10.245119;105.96999;55;261
+1272;Nhà Trọ Kỳ Duyên;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.242696;105.957014;55;261
+1273;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;262
+1274;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;262
+1275;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;262
+1276;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;262
+1277;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;262
+1278;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;262
+1279;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;262
+1280;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;262
+1281;Nhà Trọ Kim Năm;Phường Phước Hậu, Tỉnh Vĩnh Long;10.245119;105.96999;55;262
+1282;Nhà Trọ Kỳ Duyên;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.242696;105.957014;55;262
+1283;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;263
+1284;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;263
+1285;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;263
+1286;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;263
+1287;Nhà Trọ Phương Anh;Phường Long Châu, Tỉnh Vĩnh Long;10.250825;105.957148;55;263
+1288;Nhà Trọ Tô Văn Thêm;Phường Long Châu, Tỉnh Vĩnh Long;10.250577;105.957148;55;263
+1289;Nhà Khách Công Đoàn;Phường Long Châu, Tỉnh Vĩnh Long;10.256305;105.961091;55;263
+1290;Nhà Trọ Nguyễn Thị Hồng Phấn;Phường Long Châu, Tỉnh Vĩnh Long;10.255819;105.949343;55;263
+1291;Nhà Trọ Nguyễn Chí Tùng;Phường Long Châu, Tỉnh Vĩnh Long;10.25802;105.956016;55;263
+1292;KS Ngũ Long;Phường Long Châu, Tỉnh Vĩnh Long;10.254948;105.97006;55;263
+1293;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;264
+1294;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;264
+1295;Happy Family Guest House;Xã An Bình, Tỉnh Vĩnh Long;10.323791;105.983466;55;264
+1296;Nhà Nghỉ Tiến Phong;Phường Phước Hậu, Tỉnh Vĩnh Long;10.237459;105.967732;55;264
+1297;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;264
+1298;Nhà Nghỉ Ánh Khoa;Phường Thanh Đức, Tỉnh Vĩnh Long;10.23994;105.988685;55;264
+1299;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;264
+1300;Nhà Trọ 919;Phường Phước Hậu, Tỉnh Vĩnh Long;10.232687;105.96534;55;264
+1301;Nhà Trọ 29;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.222303;105.951923;55;264
+1302;Nhà Trọ Thanh Nguyên;Phường Phước Hậu, Tỉnh Vĩnh Long;10.236213;105.984018;55;264
+1303;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;265
+1304;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;265
+1305;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;265
+1306;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;265
+1307;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;265
+1308;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;265
+1309;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;265
+1310;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;265
+1311;Nhà Trọ Kim Năm;Phường Phước Hậu, Tỉnh Vĩnh Long;10.245119;105.96999;55;265
+1312;Nhà Trọ Kỳ Duyên;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.242696;105.957014;55;265
+1313;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;266
+1314;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;266
+1315;Nhà Nghỉ Tiến Phong;Phường Phước Hậu, Tỉnh Vĩnh Long;10.237459;105.967732;55;266
+1316;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;266
+1317;Nhà Nghỉ Ánh Khoa;Phường Thanh Đức, Tỉnh Vĩnh Long;10.23994;105.988685;55;266
+1318;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;266
+1319;Nhà Trọ 919;Phường Phước Hậu, Tỉnh Vĩnh Long;10.232687;105.96534;55;266
+1320;Nhà Trọ 29;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.222303;105.951923;55;266
+1321;Nhà Trọ Thanh Nguyên;Phường Phước Hậu, Tỉnh Vĩnh Long;10.236213;105.984018;55;266
+1322;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;266
+1323;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;267
+1324;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;267
+1325;Nhà Nghỉ Tiến Phong;Phường Phước Hậu, Tỉnh Vĩnh Long;10.237459;105.967732;55;267
+1326;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;267
+1327;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;267
+1328;Nhà Trọ 919;Phường Phước Hậu, Tỉnh Vĩnh Long;10.232687;105.96534;55;267
+1329;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;267
+1330;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;267
+1331;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;267
+1332;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;267
+1333;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;269
+1334;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;269
+1335;Nhà Nghỉ Tiến Phong;Phường Phước Hậu, Tỉnh Vĩnh Long;10.237459;105.967732;55;269
+1336;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;269
+1337;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;269
+1338;Nhà Trọ 919;Phường Phước Hậu, Tỉnh Vĩnh Long;10.232687;105.96534;55;269
+1339;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;269
+1340;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;269
+1341;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;269
+1342;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;269
+1343;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;271
+1344;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;271
+1345;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;271
+1346;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;271
+1347;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;271
+1348;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;271
+1349;Nhà Nghỉ Thiên Kim;Phường Thanh Đức, Tỉnh Vĩnh Long;10.251992;105.979995;55;271
+1350;Nhà Trọ Kim Năm;Phường Phước Hậu, Tỉnh Vĩnh Long;10.245119;105.96999;55;271
+1351;Nhà Nghỉ Trần Thị Thôi;Phường Phước Hậu, Tỉnh Vĩnh Long;10.247579;105.96829;55;271
+1352;Nhà Trọ Phương Anh;Phường Long Châu, Tỉnh Vĩnh Long;10.250825;105.957148;55;271
+1353;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;272
+1354;Nhà Nghỉ Ngô Văn Quẩn;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.241682;105.950759;55;272
+1355;Nhà Trọ Nguyễn Thị Cương;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.244179;105.953248;55;272
+1356;KS Ngọc Yến;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.241799;105.945325;55;272
+1357;Nhà Trọ Nguyễn Thị Hồng Phấn;Phường Long Châu, Tỉnh Vĩnh Long;10.255819;105.949343;55;272
+1358;Nhà Nghỉ Thảo Nguyên;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.240938;105.952084;55;272
+1359;Nhà Nghỉ San San;Phường Long Châu, Tỉnh Vĩnh Long;10.244818;105.938571;55;272
+1360;Nhà Nghỉ Nguyễn Văn Thọ;Phường Tân Hạnh, Tỉnh Vĩnh Long;10.236314;105.951172;55;272
+1361;Nhà Nghỉ Khánh Ly;Phường Long Châu, Tỉnh Vĩnh Long;10.250752;105.948066;55;272
+1362;Nhà Trọ Nguyễn Hoàng Phúc;Phường Long Châu, Tỉnh Vĩnh Long;10.259514;105.949209;55;272
+1363;Nhà Trọ Lê Nhựt Trường;Phường Long Châu, Tỉnh Vĩnh Long;10.250915;105.957304;55;273
+1364;Nhà Trọ Lê Quốc Kiệt;Phường Long Châu, Tỉnh Vĩnh Long;10.259504;105.949241;55;273
+1365;Nhà Nghỉ Tiến Phong;Phường Phước Hậu, Tỉnh Vĩnh Long;10.237459;105.967732;55;273
+1366;Nhà Trọ Tháng 58/79;Phường Phước Hậu, Tỉnh Vĩnh Long;10.240716;105.968719;55;273
+1367;Nhà Trọ Cô Tám;Phường Phước Hậu, Tỉnh Vĩnh Long;10.249712;105.968333;55;273
+1368;Nhà Trọ 919;Phường Phước Hậu, Tỉnh Vĩnh Long;10.232687;105.96534;55;273
+1369;Nhà Trọ Phượng Hồng;Phường Long Châu, Tỉnh Vĩnh Long;10.256854;105.9599;55;273
+1370;Nhà Trọ Phạm Như Hảo;Phường Long Châu, Tỉnh Vĩnh Long;10.248978;105.958318;55;273
+1371;Nhà Nghỉ Minh Trang;Phường Phước Hậu, Tỉnh Vĩnh Long;10.24779;105.970479;55;273
+1372;Nhà Trọ Nguyễn Oa Ni;Phường Long Châu, Tỉnh Vĩnh Long;10.250942;105.957202;55;273
+1373;Nhà Nghỉ Phong Phú;Xã Long Hồ, Tỉnh Vĩnh Long;10.190842;106.00884;55;274
+1374;Nhà Trọ Thanh Loan;Xã Bình Phước, Tỉnh Vĩnh Long;10.20354;106.008534;55;274
+1375;Nhà Trọ Diễm Thúy;Xã Bình Phước, Tỉnh Vĩnh Long;10.213096;106.003899;55;274
+1376;Nhà Trọ Bảo Yến;Xã Bình Phước, Tỉnh Vĩnh Long;10.20619;106.007037;55;274
+1377;Nhà Trọ CVK 154;Xã Bình Phước, Tỉnh Vĩnh Long;10.2061;106.007064;55;274
+1378;Ba Hung Homestay;Xã Long Hồ, Tỉnh Vĩnh Long;10.193382;106.011275;55;274
+1379;Nhà Trọ Cẩm Huyền;Xã Long Hồ, Tỉnh Vĩnh Long;10.206544;105.998052;55;274
+1380;Hotel Nguyễn Văn Hậu;Xã Cái Ngang, Tỉnh Vĩnh Long;10.10768;105.965833;55;277
